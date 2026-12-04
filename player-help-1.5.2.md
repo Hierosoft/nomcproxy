@@ -48,3 +48,20 @@ Start here: [Blightfall – Technic Platform](https://www.technicpack.net/modpac
 Getting-started and quest notes: [Getting Started – Blightfall Wikia](https://blightfall.fandom.com/wiki/Getting_Started).
 
 For server-specific commands (homes, locks, Towny, etc.) see [player-commands.md](player-commands.md).
+
+## Screenshots (Hexxit)
+
+Press **F2** to take a screenshot (same as vanilla). Press **F1** first to hide the HUD if desired. <br>
+The chat confirms with “Saved screenshot as …”.
+
+Files are stored in the Technic pack directory, not the vanilla `.minecraft` folder:
+
+| OS | Default path |
+|----|--------------|
+| Windows | `%appdata%\.technic\modpacks\hexxit\screenshots` |
+| Linux | `~/.technic/modpacks/hexxit/screenshots` |
+
+Some older installs used `.techniclauncher/hexxit/screenshots`. <br>
+If the folder is missing, open the Resource Packs folder in-game and go up one level, or check the Technic launcher’s install path (gear icon).
+
+This differs from modern vanilla Minecraft (`%appdata%\.minecraft\screenshots` on Windows, `~/.minecraft/screenshots` on Linux).

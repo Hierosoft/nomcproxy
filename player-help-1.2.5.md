@@ -106,7 +106,7 @@ For everyday play, hunting hostile mobs is the practical way to gain levels for 
 ## Book
 
 In Minecraft 1.2.5 a book is crafted with 3 paper in a vertical column (no leather). <br>
-The leather requirement and shapeless recipe arrived later (1.3.1).
+The leather requirement and shapeless recipe arrived in 1.3.1 (snapshot 12w17a).
 
 | | | |
 |---|---|---|
@@ -115,6 +115,11 @@ The leather requirement and shapeless recipe arrived later (1.3.1).
 | | 📄 | |
 
 **Emoji key:** 📄 Paper
+
+## Animals
+
+Chickens follow and can be bred with wheat (the same item used for cows and sheep) until 1.4.2 (snapshot 12w36a). <br>
+After that they switch to seeds (wheat seeds, melon seeds, pumpkin seeds, etc.).
 
 ## Tekkit Classic
 
@@ -244,3 +249,21 @@ Full recipes and more machines: [Tekkit Classic Wiki](https://tekkitclassic.fand
 - IndustrialCraft² and Railcraft have their own pages on the same wiki.
 
 For server-specific commands (homes, locks, Towny, etc.) see [player-commands.md](player-commands.md).
+
+## Screenshots (Tekkit Classic)
+
+Press **F2** to take a screenshot (same as vanilla). Press **F1** first to hide the HUD if desired. <br>
+The chat confirms with “Saved screenshot as …”.
+
+Files are **not** stored in the normal vanilla `.minecraft` folder. <br>
+They go in the Technic pack directory:
+
+| OS | Default path |
+|----|--------------|
+| Windows | `%appdata%\.technic\modpacks\tekkit\screenshots` |
+| Linux | `~/.technic/modpacks/tekkit/screenshots` |
+
+Older Technic installs used `.techniclauncher/tekkit/screenshots` instead. <br>
+If the folder is empty, check both locations, or open the Resource Packs folder in-game and go up one level.
+
+This differs from modern vanilla Minecraft (`%appdata%\.minecraft\screenshots` on Windows, `~/.minecraft/screenshots` on Linux).

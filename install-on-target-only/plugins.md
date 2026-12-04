@@ -349,3 +349,59 @@ See [permissionsex.md](permissionsex.md) for the PermissionsEx install and basic
 
 Player-facing commands for this are listed in [../player-commands.md](../player-commands.md).
 
+## Essentials Protect (blacklist, fire, lava, TNT)
+
+In the Essentials 2.9.2 build that ships with Tekkit Classic / CraftBukkit 1.2.5, the `protect:` section of `plugins/Essentials/config.yml` contains a blacklist and physics toggles that can override vanilla behavior.
+
+Item IDs used in that era (and documented in the config itself):
+
+- `10` = lava
+- `11` = still lava
+- `46` = TNT
+- `327` = lava bucket
+
+### Blacklist (blocks placement and use)
+
+Under `protect.blacklist`:
+
+```yaml
+blacklist:
+  placement: 10,11,46,327   # lava, still lava, TNT, lava bucket
+  usage: 327                 # lava bucket
+```
+
+When these numbers are present:
+
+- Players cannot place TNT (`46`).
+- Lava placed from a bucket disappears (`327` blocked for both placement and usage; `10`/`11` also blocked).
+- This applies even in wilderness and is independent of Towny or WorldGuard settings.
+
+To restore vanilla placement, clear the lists:
+
+```yaml
+blacklist:
+  placement:
+  usage:
+```
+
+Then `/ess reload` (or restart).
+
+### Fire spread
+
+Under `protect.prevent`, the key is named so that `true` **prevents** the action:
+
+```yaml
+prevent:
+  fire-spread: true          # true = fire does not spread
+  lava-fire-spread: true     # true = lava does not start fires
+```
+
+To allow vanilla fire spread (including onto leaves) and lava-started fires, set both to `false`.
+
+Related toggles in the same section:
+
+- `tnt-explosion: true` prevents TNT from damaging blocks.
+- `flint-fire: true` can affect flint-and-steel behavior.
+
+After editing, run `/ess reload` or restart. These settings are independent of the Towny world `.txt` `firespread` flag and of WorldGuard’s global config.
+

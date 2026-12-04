@@ -41,3 +41,18 @@ More notes are in [player-help-1.2.5.md](https://github.com/Hierosoft/nomcproxy/
 ## Homes
 
 To go back to your last-used bed, type `/home bed`.
+
+## Screenshots
+
+Press **F2** (default) to take a screenshot. The chat shows “Saved screenshot as …”. <br>
+Press **F1** first if you want to hide the HUD.
+
+Where the files go depends on the pack and launcher:
+
+- **Tekkit Classic** (Technic): usually `%appdata%\.technic\modpacks\tekkit\screenshots` (Windows) or `~/.technic/modpacks/tekkit/screenshots` (Linux). Older installs used `.techniclauncher/tekkit/screenshots`.
+- **Hexxit** (Technic): usually `%appdata%\.technic\modpacks\hexxit\screenshots` (Windows) or `~/.technic/modpacks/hexxit/screenshots` (Linux).
+- Modern vanilla Minecraft uses `%appdata%\.minecraft\screenshots` (Windows) or `~/.minecraft/screenshots` (Linux) instead.
+
+On Windows you can paste the path into the Run dialog (Win+R) or File Explorer address bar. On Linux the leading dot means the folder is hidden in most file managers (Ctrl+H to show).
+
+More notes are in the version-specific player help files.
