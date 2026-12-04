@@ -1359,3 +1359,59 @@ The book recipe is different in 1.2.5 (3 paper vertically) so emoji grid the rec
 provide AGENTS.md
 
 Mention in the 1.2.5 doc which version changed the book recipe. Mention that chickens follow wheat until what version. If a player joins a town, do they get taxed automatically? How do I turn that off?
+
+## install-on-target-only/LuckPerms.md, install-on-target-only/Tekxit-4.md
+- 2026-12-03 https://grok.com/project/b8272a8f-a09e-43d8-ad63-47993cc1b213?chat=8a7d7d2b-8471-4302-a449-a47460e280e2
+
+Explain why this modpack is more like Tekkit than Tekxit, as it has magic and maybe they aren't faithful to Tekkit: https://www.technicpack.net/modpack/tc-redux.786294
+
+What successors to Tekkit Classic are known to be both reliable (popularity isn't overly important, but stability and each of the mods working as intended is) and more faithful than "Adding modern magic mods (Thaumcraft, Botania, Blood Magic) expands that side".
+
+Lets install Tekxit 4 on pterodactyl
+
+Tekxit 4 is based on Minecraft 1.19.2. Should I install Fabric 1.19.2, and for loader when getting the egg from https://eggs.pterodactyl.io/egg/games-fabric#var-FABRIC_VERSION can I say "latest"?
+
+How can we find the exact loader version?
+- attach console log of unzip
+- answer: 0.20.1 (is in filename of loader)
+
+I got this egg. Do I have to edit anything before importing, it or after I do that can I change the port, Java version, and RAM/
+- attach egg-fabric.json
+
+Shouldn't I put Fab_Serv_LaunchWithBatOrSh.jar for the server jar file though?
+- answer: yes
+
+the linux launch script is just "java -Xmx4G -jar Fab_Serv_LaunchWithBatOrSh.jar nogui"
+
+If the default is 4G and I only have 5 players at a time, why more than 8G? And do I need any swap?
+- "4 GB	Works, but frequent lag/stuttering under load"
+- "6 GB	Comfortable for light play"
+- "8 GB	Smooth for most groups"
+- "10 GB+	Very comfortable, extra headroom for builds/automation"
+- "Swap?"
+  - "Not required if you give the server 6–8 GB."
+  - "A small amount of swap (2–4 GB) on the host can act as a safety net so the container doesn’t get OOM-killed during rare spikes."
+  - "Avoid relying on swap for normal operation — Minecraft becomes laggy when it starts paging."
+
+How about 5 players + automation (factory and/or quarry if that's still a thing--you tell me what kind of things like that are in there, I don't know), and some swap, and should I turn on OOM kill?
+- answer: same recommendation (esp. use 10+ for 5 players + automation), and enable OOM kill, `java -Xms128M -Xmx$(({{SERVER_MEMORY}}-1024))M -jar {{SERVER_JARFILE}} nogui`
+
+Add all of the instructions (concisely, with the options we landed on, but with all steps including manual download, extract etc) to a new Tekxit-4.md in the install on target only folder.
+
+Show me what to do next, I messed up moving the world once, and I don't want to mess it up again. The world is named ___:
+- paste console output of move commands after unzipping server folder and world folder
+- answer:
+  - `mv /opt/Tekxit4/worlds/___/* /var/lib/pterodactyl/volumes/768c3143-c1e0-42b6-933e-15d1722af912/___/`
+  - server.properties lines to change:
+    - `level-name=___`
+    - `server-port=25568`
+
+So we can avoid whitelisting, lets use LuckPerms or Essentials so that whoever joins is Guest until assigned a group. I need a certain player to be the same as Member except with one additional permission: Assign player to group. This player will be top moderator, and I will be Member--I can do other stuff using the server console..
+- answer is documented in LuckPerms.md
+
+Are there any default groups? How do I check?
+- answer is documented in LuckPerms.md
+
+Document this in a LuckPerms.md in the target server folder.
+
+Place "## Moderator Instructions" at the top, with the one command there they need to know. Place "## Op Instructions" next, with the command to make someone moderator.
