@@ -65,4 +65,6 @@ There is no classic BuildCraft quarry; use the options above instead.
   Replacing the egg’s files with the pack is the reliable method.
 - The included `ServerLinux.sh` hardcodes `-Xmx4G`; the startup command above is preferred so Pterodactyl controls memory.
 - After changes to `server.properties` or configs, restart the server.  
-  See [mc-settings.md](mc-settings.md) for general `server.properties` options.
+  See [mc-settings.md](mc-settings.md) for general `server.properties` options. <br>
+For groups and permissions see [LuckPerms.md](LuckPerms.md). <br>
+For players coming from classic Tekkit / Hexxit see [Tekxit-4-for-classic-players.md](Tekxit-4-for-classic-players.md).

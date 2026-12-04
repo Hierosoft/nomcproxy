@@ -314,3 +314,34 @@ Admin / plugin control:
 
 Full 1.x command and permission reference: https://wiki.citizensnpcs.co/index.php?title=1.x/Commands_and_Permissions <br>
 (Modern Citizens 2.x documentation does not apply to this version.)
+
+## Fabric daily use (LuckPerms / OpenPAC / Essential Commands)
+
+Everyday commands for moderators and builders on Fabric servers (such as Tekxit 4). <br>
+These assume first-time setup is finished. See [install-on-target-only/LuckPerms.md](install-on-target-only/LuckPerms.md) and [install-on-target-only/plugins.md#fabric-such-as-tekxit-4](install-on-target-only/plugins.md#fabric-such-as-tekxit-4).
+
+### Moderator
+
+Assign a player to a group:
+
+```
+/lp user <playername> parent set <group>
+```
+
+Remove a player from members (reverts them to Guest):
+
+```
+/lp user <playername> parent set default
+```
+
+### Builder / moderator (spawn build)
+
+Toggle OpenPAC admin mode to work inside the protected spawn build:
+
+```
+/oclaims admin-mode
+```
+
+Run the same command again to turn it off. Admin mode does not persist across logins.
+
+

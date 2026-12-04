@@ -1415,3 +1415,108 @@ Are there any default groups? How do I check?
 Document this in a LuckPerms.md in the target server folder.
 
 Place "## Moderator Instructions" at the top, with the one command there they need to know. Place "## Op Instructions" next, with the command to make someone moderator.
+
+
+## Texkit-4-for-classic-players.md, *.md
+
+Make a Texkit-4-for-classic-players.md which explains what was added, removed and changed for players knowledgeable about Tekkit Classic and Hexxit (Minecraft 1.5.2).
+
+Also link it from player-help.md.
+
+According to permission check, Example does not have luckperms.user.parent.set, and does not inherit it, but that is resolved by lp group moderator permission set luckperms.user.parent.set true.  Also, default can dig and place. The config says don't touch this, please clarify what to do:
+- paste default config/styled-chat.json
+
+Can we make a separate guest group that explicitly blocks build/place, and pickup and use door etc if possible, and make it the default group for new players, or can we apply all that to the default group and make other groups override that?
+- answer: You can't, vanilla allows all that, and if you block minecraft.* you can't override it with another group
+
+Ok, how can I make a claim or preferably worldguard area around spawn that only member or higher can have those perms on?
+
+Ok, document all this, and add a command to remove a player from members (make sure they revert to default) to the moderator instructions.
+
+Ok I did /oclaims server claim, now lets make members or higher (not guests) able to have normal permissions there
+
+"/oparties create Builders" says "Builders" is incorrect
+
+Ok, lets do it the luckperms way after all--note any drawbacks.
+
+"/oparties create builders" is still a bad command. Focus on 0.33.0
+
+See if we can make a builders group in luckperms and have only them build and break around spawn, but all members can use doors
+
+Can the moderator also be a builder, or should we set it to inherit from that?
+
+how do i rename the builders group to builder?
+
+Someone added to builder still cannot build/break (or use water close to) server claim
+
+The moderator and builder cannot do anything in a server claim:
+```
+lp user Example permission check luckperms.user.parent.set
+[22:44:24] [luckperms-command-executor/INFO]: [LP] Permission information for luckperms.user.parent.set:
+[22:44:24] [luckperms-command-executor/INFO]: [LP] - seineroe does not have luckperms.user.parent.set set.
+[22:44:24] [luckperms-command-executor/INFO]: [LP] - seineroe inherits luckperms.user.parent.set set to true from moderator in context global.
+[22:44:24] [luckperms-command-executor/INFO]: [LP] - seineroe inherits luckperms.user.parent.set set to true from moderator in context global.
+[22:44:24] [luckperms-command-executor/INFO]: [LP] 
+[22:44:24] [luckperms-command-executor/INFO]: [LP] Permission check for luckperms.user.parent.set:
+[22:44:24] [luckperms-command-executor/INFO]: [LP]     Result: true
+[22:44:24] [luckperms-command-executor/INFO]: [LP]     Processor: common.DirectProcessor
+[22:44:24] [luckperms-command-executor/INFO]: [LP]     Cause: moderator has luckperms.user.parent.set set to true in context global
+[22:44:24] [luckperms-command-executor/INFO]: [LP]     Context: (gamemode=survival) (world=overworld)
+lp group builder permission check xaero.pac_claims_admin_mode
+[22:46:05] [luckperms-command-executor/INFO]: [LP] Permission information for xaero.pac_claims_admin_mode:
+[22:46:05] [luckperms-command-executor/INFO]: [LP] - builder (Builder) has xaero.pac_claims_admin_mode set to true in context global.
+[22:46:05] [luckperms-command-executor/INFO]: [LP] - builder (Builder) does not inherit xaero.pac_claims_admin_mode.
+[22:46:05] [luckperms-command-executor/INFO]: [LP] - builder (Builder) has xaero.pac_claims_admin_mode set to true in context global.
+[22:46:05] [luckperms-command-executor/INFO]: [LP] 
+[22:46:05] [luckperms-command-executor/INFO]: [LP] Permission check for xaero.pac_claims_admin_mode:
+[22:46:05] [luckperms-command-executor/INFO]: [LP]     Result: true
+[22:46:05] [luckperms-command-executor/INFO]: [LP]     Processor: common.DirectProcessor
+[22:46:05] [luckperms-command-executor/INFO]: [LP]     Cause: builder has xaero.pac_claims_admin_mode set to true in context global
+[22:46:05] [luckperms-command-executor/INFO]: [LP]     Context: None
+```
+
+Ok good. But do they have to toggle it every time they log in, or can we do that automatically on login?
+
+What is a good different and compatible way to protect spawn (or even the whole world) from guests that doesn't require toggle, or helps us do the toggle automatically?
+
+explain if radius is units or chunks. I want to protect at least 128 units radius. Is there any way to set spawn-protection live without restart?
+
+Yes, lets see if we can get a compatible version of that.
+
+We already did an override for the spawn protection. What do you mean Essential Permissions?
+
+Yes
+
+Ok, I'll try that. Now is there any way to remove all server claims so there are none?
+
+explain what the 4 coordinates are
+
+I want to unclaim everything in a 128 block radius of 0,0,0
+
+I have decided we should protect a 4096 radius with vanilla, and document that and Essential Permissions versioning and download, allow members to override it, and protect the spawn build itself using oclaims server claim with a 64 radius (builder group can work on spawn after toggle). Complete and move the moderator add/remove commands in a Moderator section of player-commands.md in a section:
+```
+## Fabric Protection Mods
+### Moderator
+(for Fabric servers such as Tekxit 4, with LuckPerms. This section assumes Op has already done the steps in the Fabric section of plugins.md)
+```
+And for builders, the toggle:
+```
+### Builder
+(also applies to moderator)
+```
+Then show the toggle command there.
+Give install steps for LuckPerms, Essentials Protect, and vanilla protection radius in plugins.md in a new Fabric section, and relative link to LuckPerms.md for first-time setup steps we decided on (groups and permissions) in a "## Open Parties and Claims" "### OpenPAC 0.33.0" "(This section assumes you have installed LuckPerms)" subsection. Note in commands.md in a new section that first-time setup is required for LuckPerms if using Fabric and link to that, and add everyday commands for moderator in a document structure similar to what I've been describing. Only any remaining extra stuff can be left in LuckPerms.md, which should link to other documents.
+
+You said "Vanilla commands `/gamemode`, `/tp`, etc.) are not permission-checked by default on Fabric. <br>
+LuckPerms mainly controls commands from mods that implement the Fabric Permissions API. <br>
+For pure vanilla command control an extra mod (e.g. Player Roles) is required." Does that mean all players (non-op even) can use creative mode or what??
+
+How can I allow players to invite tp and accept tp? Do I need that mod?
+
+Ok, good. Now lets fill in all the luckperms placeholders in chat styles. I only did Guest so far. I want to fill it all out so I can set prefixes with luckperms commands from then on.
+
+Ok, document all the new stuff in appropriate documents. Refactor md file(s) as necessary so players and moderators have minimal information, and daily use tasks are near the top and refer to setup section(s)/md(s) [assume headings are named anchors in github-generated named anchor style such as spaces converted to hyphens] to note prerequisites.
+
+Is there a straightforward way without messing anything else up to allow guests to tpaccept [tpdeny presumably would be ok too unless allowing it is hard] (but preferably not initiate [tpa/tpahere])?
+
+ok, i did the setting. Document that in first time setup as well.

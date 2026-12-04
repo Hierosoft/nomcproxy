@@ -1,11 +1,54 @@
 # Player commands (non-OP)
 
-Commands available to regular players on the Tekkit Classic / Towny server. <br>
-These do not require operator status. Some need specific permissions that are granted by default or by group. <br>
+Commands available to regular players. <br>
 Placeholders use `<angle brackets>`.
 
-Admin / OP commands are documented separately in [commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
-Plugin settings are in [install-on-target-only/plugins.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/plugins.md).
+Admin / OP commands are in [commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
+Setup and plugin settings are in [install-on-target-only/plugins.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/plugins.md).
+
+## Fabric daily use (Tekxit 4)
+
+These commands assume the server owner has finished the setup in [install-on-target-only/plugins.md#fabric-such-as-tekxit-4](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/plugins.md#fabric-such-as-tekxit-4) and [install-on-target-only/LuckPerms.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/LuckPerms.md).
+
+### Member (and higher)
+
+Teleport request (Essential Commands):
+
+```
+/tpa <player>
+/tpahere <player>
+/tpaccept
+/tpdeny
+```
+
+### Moderator
+
+Assign a player to a group:
+
+```
+/lp user <playername> parent set <group>
+```
+
+Example: `/lp user Steve parent set member`
+
+Remove a player from members (reverts them to Guest):
+
+```
+/lp user <playername> parent set default
+```
+
+### Builder
+
+(also applies to moderator)
+
+Toggle OpenPAC admin mode so you can work on the protected spawn build:
+
+```
+/oclaims admin-mode
+```
+
+Run the same command again to turn it off. <br>
+Admin mode does not persist across logins; run it once after each join.
 
 ## Jobs (professions)
 
@@ -97,7 +140,6 @@ Server-wide daily taxes can be disabled in the Towny config (`daily_taxes: false
 ## Essentials homes
 
 Teleport to your home:
-
 ```
 /home
 ```
@@ -127,7 +169,6 @@ Lock a chest: hold a sign and right-click the chest. The sign becomes:
 ```
 
 Add another player to an existing lock (right-click the sign first):
-
 ```
 /lockette <line> <player>
 ```
