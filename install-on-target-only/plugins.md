@@ -405,3 +405,126 @@ Related toggles in the same section:
 
 After editing, run `/ess reload` or restart. These settings are independent of the Towny world `.txt` `firespread` flag and of WorldGuard’s global config.
 
+## Fabric (such as Tekxit 4)
+
+On Fabric servers (Tekxit 4 is Minecraft 1.19.2 Fabric) there is no Bukkit `plugins` folder. Mods go in the `mods/` directory. <br>
+First-time group and permission setup is in [LuckPerms.md](LuckPerms.md). <br>
+Everyday player and moderator commands are in [../player-commands.md](../player-commands.md) and [../commands.md](../commands.md).
+
+### LuckPerms
+
+1. Download **LuckPerms-Fabric-5.4.46.jar** (the 1.19.2 build) from  
+   https://modrinth.com/plugin/luckperms/version/v5.4.46-fabric  
+   (or the matching CurseForge file).
+2. Place it in the server’s `mods/` folder.
+3. Restart the server.
+
+### Essential Permissions
+
+Essential Permissions adds permission checks to vanilla features so LuckPerms groups can bypass them (operators always bypass).
+
+1. Download **vanilla-permissions-0.2.0+1.19.2.jar** from  
+   https://legacy.curseforge.com/minecraft/mc-mods/essential-permissions/files/4538609
+2. Place it in the server’s `mods/` folder.
+3. Restart the server.
+
+After install, grant the spawn-protection bypass to the member group (higher groups inherit it):
+
+```
+lp group member permission set minecraft.bypass.spawn-protection true
+```
+
+### Essential Commands (TPA)
+
+Server-side mod that adds `/tpa`, `/tpahere`, `/tpaccept`, and `/tpdeny`.
+
+1. Download **0.33.2-mc1.19.2** from  
+   https://modrinth.com/mod/essential-commands/version/G1pSbE8U
+2. Place it in the server’s `mods/` folder.
+3. Restart once so it generates `config/EssentialCommands.properties`.
+4. In that file set:
+   ```
+   use_permissions_api=true
+   ```
+5. Restart again (or run `/essentialcommands config reload`).
+
+Grant the commands to the member group (higher groups inherit them).  
+Guests (default group) can accept or deny but cannot start a request:
+
+```
+lp group member permission set essentialcommands.tpa true
+lp group member permission set essentialcommands.tpahere true
+lp group member permission set essentialcommands.tpaccept true
+lp group member permission set essentialcommands.tpdeny true
+
+lp group default permission set essentialcommands.tpaccept true
+lp group default permission set essentialcommands.tpdeny true
+```
+
+### StyledChat prefixes
+
+Edit `config/styled-chat.json` so the default style uses the LuckPerms prefix:
+
+```json
+"default": {
+  "display_name": "%luckperms:prefix%${default}",
+  "message_formats": {
+    "chat": "<${display_name}> ${message}",
+```
+
+(If the chat line still says `<${player}>`, change it to `<${display_name}>`.)  
+Save and run `/styledchat reload` (or restart).
+
+Set the prefixes with LuckPerms (change these any time later; no further JSON edit needed):
+
+```
+lp group default meta setprefix "<gray>Guest </gray>"
+lp group member meta setprefix ""
+lp group builder meta setprefix "<blue>[B] </blue>"
+lp group moderator meta setprefix "<gold>[M] </gold>"
+```
+
+Empty prefix on `member` means no tag. Higher groups override lower ones because of inheritance weights.
+
+### Vanilla spawn protection
+
+Set a large radius in `server.properties` so guests cannot build near world spawn:
+
+```
+spawn-protection=4096
+```
+
+This is a square of 4096 blocks in each direction from the world spawn point (total size 8193 × 8193 blocks). <br>
+The server only reads this value at startup; a restart is required after changing it. <br>
+Operators always bypass it. With Essential Permissions installed, the `minecraft.bypass.spawn-protection` permission (granted to `member` above) also bypasses it for non-operators. <br>
+Guests (the default group) cannot build inside this radius.
+
+## Open Parties and Claims
+
+### OpenPAC 0.33.0
+
+(This section assumes you have installed LuckPerms)
+
+Tekxit 4 includes Open Parties and Claims 0.33.0. Commands use the short form `/oclaims` and `/oparties`. <br>
+First-time group and permission setup is in [LuckPerms.md](LuckPerms.md).
+
+To protect the spawn build itself (separate from the large vanilla radius), claim a 64-block radius as a server claim:
+
+```
+/oclaims server-claim-mode
+/oclaims server claim -64 -64 64 64
+/oclaims server-claim-mode
+```
+
+(Or stand in each chunk and run `/oclaims server claim`.)
+
+Only the builder group (and groups that inherit from it, such as moderator) can work inside this claim, and only after toggling admin mode. Grant the permission:
+
+```
+lp group builder permission set xaero.pac_claims_admin_mode true
+```
+
+Builders then run `/oclaims admin-mode` once per login. The player-facing toggle is in [../player-commands.md](../player-commands.md).
+
+
+

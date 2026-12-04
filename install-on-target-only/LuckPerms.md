@@ -4,62 +4,20 @@ LuckPerms provides groups and permissions on the Tekxit 4 server. <br>
 Essentials is Bukkit/Spigot only and is not used. <br>
 New players join as Guest (the `default` group) without a whitelist.
 
-## Moderator Instructions
-
-To assign a player to a group:
-
-```
-/lp user <playername> parent set <group>
-```
-
-Example: `/lp user Steve parent set member`
-
-## Op Instructions
-
-To make someone a moderator (run from console or as op):
-
-```
-lp user <playername> parent set moderator
-```
-
-## Install
-
-1. Download **LuckPerms-Fabric-5.4.46.jar** (the 1.19.2 build) from  
-   https://modrinth.com/plugin/luckperms/version/v5.4.46-fabric  
-   (or the matching CurseForge file).
-2. Upload it to the server’s `mods/` folder.
-3. Restart the server.
-
-**Fabric limitation:**  
-Vanilla commands (`/gamemode`, `/tp`, etc.) are not permission-checked by default on Fabric. <br>
-LuckPerms mainly controls commands from mods that implement the Fabric Permissions API. <br>
-For pure vanilla command control an extra mod (e.g. Player Roles) is required.
-
-## Default group
-
-LuckPerms has exactly one built-in group: `default`.
-
-- Every new player is automatically placed in `default`.
-- The internal name cannot be changed or deleted.
-- Display name can be changed (used below as “Guest”).
-
-Check groups:
-
-```
-lp listgroups
-lp group default info
-lp user <playername> info
-```
+Install steps for LuckPerms, Essential Permissions, Essential Commands (TPA), StyledChat prefixes, and the vanilla spawn-protection radius are in [plugins.md#fabric-such-as-tekxit-4](plugins.md#fabric-such-as-tekxit-4). <br>
+Everyday player and moderator commands are in [../player-commands.md](../player-commands.md) and [../commands.md](../commands.md).
 
 ## Groups used on this server
 
 | Group | Purpose |
 |-------|---------|
 | `default` (display: Guest) | Everyone who joins |
-| `member` | Regular trusted players |
-| `moderator` | Same as Member + ability to assign players to groups |
+| `member` | Regular trusted players; can bypass the large vanilla spawn-protection radius and use TPA |
+| `builder` | Same as member + can work on the OpenPAC spawn-build claim after toggling admin mode |
+| `moderator` | Same as builder + ability to assign players to groups |
 
-The server owner stays in `member` and uses the Pterodactyl console for all other admin work.
+The server owner stays in `member` and uses the Pterodactyl console for all other admin work. <br>
+Inheritance: `moderator` → `builder` → `member` → `default`.
 
 ## Setup commands
 
@@ -69,13 +27,27 @@ Run from the server console (or as an operator):
 lp group default setdisplayname Guest
 
 lp creategroup member
+lp creategroup builder
 lp creategroup moderator
 
 lp group member parent add default
-lp group moderator parent add member
+lp group builder parent add member
+lp group moderator parent add builder
 
 lp group member setweight 10
+lp group builder setweight 15
 lp group moderator setweight 20
+
+lp group member permission set minecraft.bypass.spawn-protection true
+lp group builder permission set xaero.pac_claims_admin_mode true
+
+lp group member permission set essentialcommands.tpa true
+lp group member permission set essentialcommands.tpahere true
+lp group member permission set essentialcommands.tpaccept true
+lp group member permission set essentialcommands.tpdeny true
+
+lp group default permission set essentialcommands.tpaccept true
+lp group default permission set essentialcommands.tpdeny true
 
 lp group moderator permission set luckperms.user.parent.set true
 lp group moderator permission set luckperms.user.parent.add true
@@ -84,10 +56,24 @@ lp group moderator permission set luckperms.group.listmembers true
 lp group moderator permission set luckperms.user.info true
 ```
 
+## Chat prefixes
+
+After the StyledChat change in [plugins.md#styledchat-prefixes](plugins.md#styledchat-prefixes), set prefixes with:
+
+```
+lp group default meta setprefix "<gray>Guest </gray>"
+lp group member meta setprefix ""
+lp group builder meta setprefix "<blue>[B] </blue>"
+lp group moderator meta setprefix "<gold>[M] </gold>"
+```
+
+Change these any time later with the same commands; no further JSON edit is needed.
+
 ## Assign players
 
 ```
 lp user <playername> parent set member
+lp user <playername> parent set builder
 lp user <moderatorname> parent set moderator
 ```
 
@@ -106,3 +92,25 @@ lp user <moderatorname> parent set moderator
 | `lp editor` | Open web editor (paste the returned command after saving) |
 
 After changes, permissions apply immediately (no restart required).
+
+## Notes
+
+**Fabric limitation:**  
+Vanilla commands (`/gamemode`, `/tp`, etc.) are not permission-checked by default on Fabric. <br>
+LuckPerms mainly controls commands from mods that implement the Fabric Permissions API. <br>
+For pure vanilla command control an extra mod (e.g. Player Roles) is required. <br>
+Non-op players cannot run those commands unless such a mod is installed and permissions are granted.
+
+LuckPerms has exactly one built-in group: `default`.
+
+- Every new player is automatically placed in `default`.
+- The internal name cannot be changed or deleted.
+- Display name can be changed (used above as “Guest”).
+
+Check groups:
+
+```
+lp listgroups
+lp group default info
+lp user <playername> info
+```
