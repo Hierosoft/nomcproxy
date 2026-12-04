@@ -78,6 +78,22 @@ The player then accepts with:
 
 `/towny invite` reports that the invite is not registered and does not work. <br>
 Use the full `/town` or `/towny` form; the short `/t` alias is often intercepted by the Citizens NPC plugin.
+
+### Taxes
+
+Joining a town does not charge you immediately. <br>
+Town taxes (if the mayor has set any) are collected once per Towny day (default 24 real hours) from resident balances into the town bank. <br>
+Check the next collection with `/towny time` and your own taxes with `/res tax`.
+
+To turn taxes off for your town, the mayor (or assistant) sets them to zero:
+
+```
+/town set taxes 0
+```
+
+(You can also switch between flat and percentage with `/town toggle taxpercent`.) <br>
+Server-wide daily taxes can be disabled in the Towny config (`daily_taxes: false`), but that requires a config edit and `/ta reload`.
+
 ## Essentials homes
 
 Teleport to your home:
