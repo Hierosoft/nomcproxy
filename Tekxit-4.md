@@ -16,7 +16,7 @@ There is no classic BuildCraft quarry; use the options above instead.
 ## Server notes
 
 - Recommended server RAM: **8 GB** for ~5 players with automation (factories, AE2, chunk-loaded mining). Light play can use 6 GB; heavy automation may need 10 GB+.
-- Official server pack and Pterodactyl installation steps are in [install-on-target-only/Tekxit-4.md](install-on-target-only/Tekxit-4.md).
+- Official server pack and Pterodactyl installation steps are in [install-on-target-only/Tekxit-4-Server.md](install-on-target-only/Tekxit-4-Server.md).
 - Groups and permissions use LuckPerms (see [install-on-target-only/LuckPerms.md](install-on-target-only/LuckPerms.md)).
 
 Pack site: https://tekxit.lol/ <br>

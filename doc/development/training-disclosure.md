@@ -1564,3 +1564,16 @@ The correct command is `/opac server-claims-config set claims.protection.excepti
 
 Does this modpack have any mod for a player to protecting individual chests etc like Lockette?
 - answer: No, but the FabricLockette mod can be added
+
+- https://grok.com/project/b8272a8f-a09e-43d8-ad63-47993cc1b213?chat=8e9e6ca5-a0b0-4b7e-bb46-e8d4dd2a660f
+
+Move Tekxit 4 for classicp players md and Tekxit-4.md to the main dir to be consistent with the idea that player-facing instructions, and proxy instructions, are in the main folder. If there are pterodactyl instructions for installing, that is getting borderlined, so split that into the target folder only in regards to steps performed such as installing it. Make a 1.7.10 help md that describes the unique things about this version, since that is a popular version for some long-standing modpacks. Unlike previous version documents, we don't need to focus on things that are new, but you can do that for mining, ores, and other worldgen or systems (refer back to earlier documents where there is overlap). Add a Tekkit Legends subheading with changes/removals/additions between tekkit classic and Tekkit Legends. Make a 1.8.9 document similarly, since that is a popular version for PvP (due to being the last version before combat changes). Make another document for 1.19.2 similarly, since that is used for Tekxit 4. Make a Tekxit 4 section with additions/changes/removals vs Tekkit Classic (You can get into differences from 1.2.5 here, but refer to earlier documents mostly) and Hexxit (you can get into differences from Minecraft 1.5.2 here, but cite earlier documents mostly).
+
+- 2026-12-06 https://grok.com/project/b8272a8f-a09e-43d8-ad63-47993cc1b213?chat=b426b470-7898-481a-8e71-4faef539acfc
+
+Take a look at the current scenario with the project. Is there a way to add a Minecraft (Tekxit 4) server to the same LAN and manage both servers with the same pterydactyl web gui?
+- answer: yes
+- discussed at length OS stuff that got messed up from a bad mv command (I missed setting a bash variable)
+- answer is documented in "install-on-target-only/second-wings-node.md"
+
+Ok, go back in this chat and find when you last updated md files, and what we did after that, but ignore everything about fixing linux, but document proper setup of second server and anything else we discussed. Never mention [redacted second machine name], [redacted first machine name], [redacted public domain name] or any other identifiable stuff in the repo. You can call the second server SECOND_SERVER (or Second Server in editable fields).

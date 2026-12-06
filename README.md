@@ -193,6 +193,13 @@ ports to forward. Then on the public proxy re-run `install.py` with
 `--pterodactyl` so the panel is available on normal port 443 via the same
 public address used for Minecraft.
 
+### Second Wings node
+
+A second machine on the same LAN can run only Wings (not the Panel). <br>
+Use a free daemon port (example 8082), a free SFTP port (example 2023), and a free Minecraft port (example 25568). <br>
+Add matching Angie/nginx stream blocks on the VPS and router forwards to the second machine. <br>
+Full steps: [install-on-target-only/second-wings-node.md](install-on-target-only/second-wings-node.md).
+
 ## Stream block inclusion
 
 The generated file contains a top-level `stream { ... }` block. It must be

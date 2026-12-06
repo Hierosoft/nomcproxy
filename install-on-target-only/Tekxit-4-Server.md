@@ -16,50 +16,51 @@ For players coming from classic Tekkit / Hexxit see [../Tekxit-4-for-classic-pla
 
 ## Steps
 
-1. **Download the server pack**  
+1. **Download the server pack**
    Go to https://tekxit.lol/ → Tekxit 4 → download the **server** zip for the current version (example: `20.4.4Tekxit4Server.zip`).
 
-2. **Extract it**  
-   Unzip so you have a folder containing `mods/`, `config/`, `Fab_Serv_LaunchWithBatOrSh.jar`, `ServerLinux.sh`, etc.  
+2. **Extract it**
+   Unzip so you have a folder containing `mods/`, `config/`, `Fab_Serv_LaunchWithBatOrSh.jar`, `ServerLinux.sh`, etc.
    (Do not use the client zip.)
 
-3. **Import the Fabric egg** (if not already present)  
-   Download from https://eggs.pterodactyl.io/egg/games-fabric and import under Admin → Nests.  
+3. **Import the Fabric egg** (if not already present)
+   Download from https://eggs.pterodactyl.io/egg/games-fabric and import under Admin → Nests.
    No edits to the egg JSON are required.
 
-4. **Create the server**  
-   - Egg: Fabric  
-   - Docker image: **Java 17**  
-   - Variables:  
-     - `MC_VERSION` = `1.19.2`  
-     - `LOADER_VERSION` = `0.20.1` (exact version shipped in the pack)  
-     - `FABRIC_VERSION` = `latest`  
-     - `SERVER_JARFILE` = `Fab_Serv_LaunchWithBatOrSh.jar`  
-   - RAM: **8 GB** (or as chosen above)  
-   - Assign an allocation/port  
+4. **Create the server**
+   - Egg: Fabric
+   - Docker image: **Java 17**
+   - Variables:
+     - `MC_VERSION` = `1.19.2`
+     - `LOADER_VERSION` = `0.20.1` (exact version shipped in the pack)
+     - `FABRIC_VERSION` = `latest`
+     - `SERVER_JARFILE` = `Fab_Serv_LaunchWithBatOrSh.jar`
+   - RAM: **8 GB** (or as chosen above)
+   - Assign an allocation/port
    - Check **Skip Egg Install Script** if available (or let it run and overwrite)
 
-5. **Upload the files**  
+5. **Upload the files**
    In the server File Manager (or via SFTP), delete any default files, then upload the **full contents** of the extracted server folder into the server root.
 
-6. **Startup command**  
+6. **Startup command**
    On the Startup tab set:
    ```
    java -Xms128M -Xmx$(({{SERVER_MEMORY}}-1024))M -jar {{SERVER_JARFILE}} nogui
    ```
    This leaves a small buffer so the OOM killer is less likely to trigger.
 
-7. **Start the server**  
+7. **Start the server**
    Accept the EULA if prompted (`eula=true`). First boot can take several minutes.
 
-8. **Connect**  
+8. **Connect**
    Players install the exact same Tekxit 4 version in the Technic Launcher and connect with the server IP/port (or the nomcproxy hostname).
 
 ## Notes
 
-- The official server pack already contains Fabric loader 0.20.1 and all required mods/configs.  
+- The official server pack already contains Fabric loader 0.20.1 and all required mods/configs.
   Replacing the egg’s files with the pack is the reliable method.
 - The included `ServerLinux.sh` hardcodes `-Xmx4G`; the startup command above is preferred so Pterodactyl controls memory.
-- After changes to `server.properties` or configs, restart the server.  
+- After changes to `server.properties` or configs, restart the server.
   See [mc-settings.md](mc-settings.md) for general `server.properties` options. <br>
 For groups and permissions see [LuckPerms.md](LuckPerms.md).
+For a second Wings node (extra machine) see [second-wings-node.md](second-wings-node.md).
