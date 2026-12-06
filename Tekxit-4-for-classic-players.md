@@ -15,7 +15,7 @@ Requires **Java 17** (64-bit). Java 8 will not work.
 | RedPower 2 (logic, frames, wiring) | Mostly absent | Use vanilla redstone, Create kinetics, and other modern logic. |
 | ComputerCraft | **ComputerCraft** / CC:Tweaked | Still available for turtles and computers. |
 | NEI (recipe viewer) | **EMI** | Modern recipe book. Press R or U on items. |
-| Bukkit plugins (Towny, Essentials, etc.) | Not present | This is a pure Fabric modpack. Permissions use LuckPerms (see [LuckPerms.md](LuckPerms.md)). |
+| Bukkit plugins (Towny, Essentials, etc.) | Not present | This is a pure Fabric modpack. Permissions use LuckPerms (see [install-on-target-only/LuckPerms.md](install-on-target-only/LuckPerms.md)). |
 
 ## Tech and automation that *is* here
 

@@ -3,8 +3,8 @@
 Main player help for the server. <br>
 Non-OP commands are listed in [player-commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md). <br>
 Admin / OP commands are in [commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
-Version-specific notes are in [player-help-1.2.5.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-help-1.2.5.md) (such as Tekkit Classic) and [player-help-1.5.2.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-help-1.5.2.md) (such as Hexxit & Blightfall). <br>
-For players coming from classic Tekkit / Hexxit to Tekxit 4, see [Tekxit-4-for-classic-players.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/Tekxit-4-for-classic-players.md). <br>
+Version-specific notes are in [player-help-1.2.5.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-help-1.2.5.md) (such as Tekkit Classic), [player-help-1.5.2.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-help-1.5.2.md) (such as Hexxit & Blightfall), [player-help-1.7.10.md](player-help-1.7.10.md) (such as Tekkit Legends), [player-help-1.8.9.md](player-help-1.8.9.md), and [player-help-1.19.2.md](player-help-1.19.2.md) (such as Tekxit 4). <br>
+For players coming from classic Tekkit / Hexxit to Tekxit 4, see [Tekxit-4-for-classic-players.md](Tekxit-4-for-classic-players.md). <br>
 Fabric daily-use commands (TPA, moderator group assignment, builder spawn-build toggle) are in [player-commands.md#fabric-daily-use-tekxit-4](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md#fabric-daily-use-tekxit-4).
 
 ## Protecting your stuff

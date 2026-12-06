@@ -58,6 +58,32 @@ lp group moderator permission set luckperms.user.info true
 
 ## Chat prefixes
 
+**Alternative (no extra jar):** StyledChat can hardcode prefixes per group using permission styles instead of the LuckPerms placeholder. Edit `config/styled-chat.json` and replace the empty `"styles": []` (or add to the array) with:
+
+```json
+"styles": [
+  {
+    "require": { "type": "permission", "permission": "group.moderator" },
+    "display_name": "<gold>[M] </gold>${default}"
+  },
+  {
+    "require": { "type": "permission", "permission": "group.builder" },
+    "display_name": "<blue>[B] </blue>${default}"
+  },
+  {
+    "require": { "type": "permission", "permission": "group.member" },
+    "display_name": "${default}"
+  },
+  {
+    "require": { "type": "permission", "permission": "group.default" },
+    "display_name": "<gray>Guest </gray>${default}"
+  }
+]
+```
+
+Then run `/styledchat reload`. Higher groups are listed first so they match before lower ones. With this method you do not need the LuckPerms Fabric PlaceholderAPI Hook or `%luckperms:prefix%` in the default style.
+
+
 After the StyledChat change in [plugins.md#styledchat-prefixes](plugins.md#styledchat-prefixes), set prefixes with:
 
 ```

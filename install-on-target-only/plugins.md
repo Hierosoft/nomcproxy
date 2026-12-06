@@ -463,6 +463,9 @@ lp group default permission set essentialcommands.tpdeny true
 
 ### StyledChat prefixes
 
+The `%luckperms:prefix%` placeholder requires the LuckPerms Fabric PlaceholderAPI Hook. For Minecraft 1.19.2 the official CI no longer serves the old build; a working copy is available from the personal archive at https://keesmand.dev/minecraft/downloads/placeholder-hook/ (Arno Keesman, author of the common StyledChat + LuckPerms guides). Place the jar in the mods folder and restart. An alternative that needs no extra jar is documented in [LuckPerms.md](LuckPerms.md#chat-prefixes).
+
+
 Edit `config/styled-chat.json` so the default style uses the LuckPerms prefix:
 
 ```json
@@ -526,5 +529,52 @@ lp group builder permission set xaero.pac_claims_admin_mode true
 
 Builders then run `/oclaims admin-mode` once per login. The player-facing toggle is in [../player-commands.md](../player-commands.md).
 
+### Allow doors and pressure plates in the spawn claim
 
+Members (and everyone else) should still be able to open doors and use pressure plates inside the server claim without admin mode. After the claim is created, set these OpenPAC exception options to `E` (Everyone):
+
+```
+/opac server-claims-config set claims.protection.exceptions.groups.block.interact.Doors E
+/opac server-claims-config set claims.protection.exceptions.platesByPlayers E
+```
+
+- `Doors` covers doors, fence gates, and trapdoors.
+- `platesByPlayers` covers pressure plates triggered by players.
+
+Values for these options are letters: `N` (Nobody), `P` (Party), `A` (Allies), `E` (Everyone). <br>
+Confirm with:
+
+```
+/opac server-claims-config get claims.protection.exceptions.groups.block.interact.Doors
+/opac server-claims-config get claims.protection.exceptions.platesByPlayers
+```
+
+If an option key is rejected, type the path up to the last dot and press Tab to see the exact names for this version.
+
+
+
+
+### Unclaiming server claims
+
+Server claims left behind after a claim command can be removed from the console (no leading `/`). Specify the dimension and the two diagonal corners in block coordinates:
+
+```
+oclaims server unclaim in minecraft:overworld -84 49 55 -22
+```
+
+If the command still refuses, append `anyway`:
+
+```
+oclaims server unclaim in minecraft:overworld -84 49 55 -22 anyway
+```
+
+Claims are chunk-aligned, so expand the box slightly if red areas remain at the edges (for example `-96 64 64 -32`) and run it again.  
+Afterward, stand in the area in-game and run `/oclaims info` to confirm no claim is present.  
+The in-game equivalent (with a player who has the permission) is:
+
+```
+/oclaims server-claim-mode
+/oclaims server unclaim -84 49 55 -22
+/oclaims server-claim-mode
+```
 

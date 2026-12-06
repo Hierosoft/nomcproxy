@@ -1,8 +1,9 @@
-# Tekxit 4 (Official) on Pterodactyl
+# Tekxit 4 (Official) Pterodactyl install
 
 Tekxit 4 is a Fabric modpack for Minecraft 1.19.2 (tech + adventure). <br>
-This page covers installing the official server pack on the private server via Pterodactyl. <br>
-Players install the matching version in the Technic Launcher.
+This page covers only the steps performed on the private server to install the official server pack via Pterodactyl. <br>
+Player-facing notes and high-level overview are in [../Tekxit-4.md](../Tekxit-4.md). <br>
+For players coming from classic Tekkit / Hexxit see [../Tekxit-4-for-classic-players.md](../Tekxit-4-for-classic-players.md).
 
 ## Requirements
 
@@ -12,11 +13,6 @@ Players install the matching version in the Technic Launcher.
   Light play can use 6 GB; heavy automation may need 10 GB+.
 - Leave the OOM Killer **enabled** (default).
 - Optional: 2–4 GB host swap as a safety net only (do not rely on it).
-
-## Automation available in the pack
-
-Tech Reborn, Create, Applied Energistics 2, Alloy Forgery, Industrial Revolution (indrev), fabric-quarry, ComputerCraft turtles, and chunk loaders. <br>
-There is no classic BuildCraft quarry; use the options above instead.
 
 ## Steps
 
@@ -66,5 +62,4 @@ There is no classic BuildCraft quarry; use the options above instead.
 - The included `ServerLinux.sh` hardcodes `-Xmx4G`; the startup command above is preferred so Pterodactyl controls memory.
 - After changes to `server.properties` or configs, restart the server.  
   See [mc-settings.md](mc-settings.md) for general `server.properties` options. <br>
-For groups and permissions see [LuckPerms.md](LuckPerms.md). <br>
-For players coming from classic Tekkit / Hexxit see [Tekxit-4-for-classic-players.md](Tekxit-4-for-classic-players.md).
+For groups and permissions see [LuckPerms.md](LuckPerms.md).

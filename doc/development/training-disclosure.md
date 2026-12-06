@@ -1520,3 +1520,47 @@ Ok, document all the new stuff in appropriate documents. Refactor md file(s) as 
 Is there a straightforward way without messing anything else up to allow guests to tpaccept [tpdeny presumably would be ok too unless allowing it is hard] (but preferably not initiate [tpa/tpahere])?
 
 ok, i did the setting. Document that in first time setup as well.
+
+- 2026-12-05
+
+It is not filling in luckperms:prefix, it is showing it literally in chat (including the percent signs) visibly
+
+Is that really trustworthy? Is there a different way to get prefixes per-group?
+
+Is there any way to do it with commands without restarting, even if it resets to the file on restart?
+
+Look for discussions about the keesmand.dev link and the lucko's link on archive.org. See if the archive or original (before it went away and was only on archive.org) link is safe. Reseach the safety
+
+Ok, ill use the keesman copy. Lets look into why, after I unclaimed everything, builder can't build in spawn area (should only be protected by vanilla at this point)
+
+Ok, it turns out there are red claims areas still even after I did the unclaim admin command. Maybe try again? at least from -84,49 to 55,-22
+
+How do I do it on the server? It says needs a dimension or target player
+
+Ok, fixed. Document all that is not yet documented. Now is there anything we can/should do about these errors?
+- paste errors and long tracebacks
+
+0,0,0 is in a large lake, and we spawn in a dangerous forest nearby instead. How can we set spawn?
+- answer: view with `/setworldspawn` set with `/setworldspawn <x> <y> <z>`
+
+I want member or higher to be able to use doors in the server claims
+
+"Invalid option key"
+
+Tab shows these (I am builder, in admin claim mode)
+- paste screenshot
+
+Refer to the following content:
+- paste screenshot
+
+3 says invalid option value.
+- answer: oclaims protection tiers are now letters (such as E for everyone) not numbers.
+
+I turned off admin and tried to place dirt and it vanished from inventory and now it thinks I'm always holding dirt & the door goes back closed immediately and says try open hand
+
+Ok, i was able to take the invisible dirt from the hotbar. Now I can open doors, but I also want E to be able to use pressure plates.
+
+The correct command is `/opac server-claims-config set claims.protection.exceptions.platesByPlayers E`. Document what we've learned in the recommended first-time setup for the spawn (small area, not vanilla-protected large area).
+
+Does this modpack have any mod for a player to protecting individual chests etc like Lockette?
+- answer: No, but the FabricLockette mod can be added
