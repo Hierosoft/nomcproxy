@@ -1676,3 +1676,7 @@ cat data/mythicmetals/recipes/alloy_forge/alloy_durasteel_from_ores.json
 find data/mythicmetals/recipes -name '*steel*' -path '*/alloy*' -o -name '*steel*' -path '*/crafting*' -o -name '*steel*' -path '*/smelting*' | head -20
 # Then cat any that look like the actual steel production recipe
 ```
+
+- 2026-12-06
+
+Separate the Create, Epic Knighs, and Mythic metals mod better in the Tekxit 4 document (separate them so they result in paragraphs in GitHub-flavored markdown) and make each mod name bold. There is no need to make sections. It is already brief and the mods and descriptions separated and made bold (mods above those) are readable.
