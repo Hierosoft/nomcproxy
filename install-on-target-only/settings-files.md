@@ -66,7 +66,8 @@ message-lists:
     - 'Player commands: https://github.com/Hierosoft/nomcproxy/blob/main/player-help.md'
 ```
 
-After editing, restart or run `/am reload` if the command is available.
+After editing, restart or run `/am reload` if the command is available. <br>
+There is no command to change individual messages; edit the file and reload. See the AutoMessage section of [../commands.md](../commands.md) for the reload command.
 
 ### ZavAutoMessager
 
@@ -119,7 +120,8 @@ ObuShutTheHellUp 0.4 is a small log filter for CraftBukkit 1.2.5. <br>
 Download: https://dev.bukkit.org/projects/obushutthehellup/files/586347 <br>
 Place the jar in the `plugins` folder and restart once so it generates `plugins/ObuShutTheHellUp/filters.yml`.
 
-It has no reload command. After editing `filters.yml` you must restart the server for the changes to take effect.
+It has no reload command. After editing `filters.yml` you must restart the server for the changes to take effect. <br>
+There are no in-game commands to change the filters.
 
 The file uses a JSON-like structure. Each filter is an object with `type`, `value`, and `level`. <br>
 `type: 'string'` matches a substring. `level` can be `'SEVERE'`, `'WARNING'`, `'INFO'`, or `'ANY'`.
@@ -162,9 +164,8 @@ Job definitions live in `plugins/Jobs/jobConfig.yml`. <br>
 General options (storage method, save interval, max jobs per player, etc.) are in `plugins/Jobs/generalConfig.yml`.
 
 After editing `jobConfig.yml` or `generalConfig.yml`, run `/jobs reload` (see [../commands.md](../commands.md)). <br>
-Manually editing the SQLite file is possible but should be followed by `/jobs reload` (or a restart) so the in-memory cache is refreshed. Prefer stopping the server for database edits to avoid the plugin overwriting changes on its next save.
-
-Player commands are listed in [../player-commands.md](../player-commands.md). Admin commands are in [../commands.md](../commands.md).
+Manually editing the SQLite file is possible but should be followed by `/jobs reload` (or a restart) so the in-memory cache is refreshed. Prefer stopping the server for database edits to avoid the plugin overwriting changes on its next save. <br>
+Job definitions and general options are file-based; there are no commands that rewrite `jobConfig.yml` or `generalConfig.yml`. Player and admin commands (employ, fire, grantxp, etc.) are in [../commands.md](../commands.md) and [../player-commands.md](../player-commands.md).
 
 ## Towny
 
@@ -208,7 +209,8 @@ These override the new-world defaults for that specific world. Edit every world 
 | `unclaimedZoneItemUse` | Whether non-residents may use items (buckets, etc.) in the wilderness. |
 | `unclaimedZoneName` | Display name for wilderness (cosmetic). |
 
-**Note:** The per-world toggles above (`usingPlotManagementRevert`, wilderness build/destroy/switch) can also be changed with commands that write the same values permanently. See the Towny section of [../commands.md](../commands.md).
+**Note:** The per-world toggles above (`usingPlotManagementRevert`, wilderness build/destroy/switch) can also be changed with commands that write the same values permanently. See the Towny section of [../commands.md](../commands.md). <br>
+After editing `config.yml` or any world `.txt` file, run `/ta reload` (or `/townyadmin reload`). `/towny reload` does nothing. Many of the same values can be set with Towny admin commands; see the Towny section of [../commands.md](../commands.md).
 
 ## Dynmap
 
@@ -220,7 +222,8 @@ Main file: `plugins/dynmap/configuration.txt`.
 | `webserver-bindaddress` | Interface to bind (usually `0.0.0.0`). |
 | `disable-webserver` | Set to true to turn the web map off entirely. |
 
-After changing the port, restart the Minecraft server so the new value is picked up, and ensure the matching allocation is assigned in Pterodactyl (see [../dynmap.md](../dynmap.md)). The Minecraft listen port itself is set in `server.properties` — see [mc-settings.md](mc-settings.md).
+After changing the port, restart the Minecraft server so the new value is picked up, and ensure the matching allocation is assigned in Pterodactyl (see [../dynmap.md](../dynmap.md)). The Minecraft listen port itself is set in `server.properties` — see [mc-settings.md](mc-settings.md). <br>
+Other Dynmap settings can often be reloaded with `/dynmap reload`. There is no command that changes the webserver port; edit the file and restart. See the Dynmap section of [../commands.md](../commands.md) and [../dynmap.md](../dynmap.md).
 
 ### Dynmap-Towny
 
@@ -251,8 +254,8 @@ Reload with `/automessager reload` (see [../commands.md](../commands.md)).
 ## WorldGuard / Lockette
 
 These plugins were used mainly through commands and signs rather than yml edits in this restore. <br>
-WorldGuard regions are stored in their own region files and are managed with the commands in [../commands.md](../commands.md). <br>
-Lockette protection is per-chest via signs; there is no central yml that lists protected chests.
+WorldGuard regions are stored in their own region files and are managed with the commands in [../commands.md](../commands.md). There is no single config reload that replaces the region commands. <br>
+Lockette protection is per-chest via signs; there is no central yml that lists protected chests and no reload command for individual locks.
 
 ## PermissionsEx
 
@@ -403,7 +406,8 @@ Related toggles in the same section:
 - `tnt-explosion: true` prevents TNT from damaging blocks.
 - `flint-fire: true` can affect flint-and-steel behavior.
 
-After editing, run `/ess reload` or restart. These settings are independent of the Towny world `.txt` `firespread` flag and of WorldGuard’s global config.
+After editing, run `/ess reload` or restart. These settings are independent of the Towny world `.txt` `firespread` flag and of WorldGuard’s global config. <br>
+There are no Essentials commands that rewrite the blacklist or prevent.* values; edit the file and reload. See the Essentials section of [../commands.md](../commands.md) for other admin commands.
 
 ## Fabric (such as Tekxit 4)
 
@@ -413,17 +417,19 @@ Everyday player and moderator commands are in [../player-commands.md](../player-
 
 ### LuckPerms
 
-1. Download **LuckPerms-Fabric-5.4.46.jar** (the 1.19.2 build) from  
-   https://modrinth.com/plugin/luckperms/version/v5.4.46-fabric  
+1. Download **LuckPerms-Fabric-5.4.46.jar** (the 1.19.2 build) from
+   https://modrinth.com/plugin/luckperms/version/v5.4.46-fabric
    (or the matching CurseForge file).
 2. Place it in the server’s `mods/` folder.
 3. Restart the server.
+
+LuckPerms changes (groups, permissions, prefixes) are done with commands and take effect immediately (or after `/lp sync`). There is no config file that must be edited for normal group setup. See [LuckPerms.md](LuckPerms.md) and the LuckPerms section of [../commands.md](../commands.md).
 
 ### Essential Permissions
 
 Essential Permissions adds permission checks to vanilla features so LuckPerms groups can bypass them (operators always bypass).
 
-1. Download **vanilla-permissions-0.2.0+1.19.2.jar** from  
+1. Download **vanilla-permissions-0.2.0+1.19.2.jar** from
    https://legacy.curseforge.com/minecraft/mc-mods/essential-permissions/files/4538609
 2. Place it in the server’s `mods/` folder.
 3. Restart the server.
@@ -434,11 +440,13 @@ After install, grant the spawn-protection bypass to the member group (higher gro
 lp group member permission set minecraft.bypass.spawn-protection true
 ```
 
+There is no config file to edit and no reload command. Permission grants are done with LuckPerms commands (see [LuckPerms.md](LuckPerms.md) and [../commands.md](../commands.md)).
+
 ### Essential Commands (TPA)
 
 Server-side mod that adds `/tpa`, `/tpahere`, `/tpaccept`, and `/tpdeny`.
 
-1. Download **0.33.2-mc1.19.2** from  
+1. Download **0.33.2-mc1.19.2** from
    https://modrinth.com/mod/essential-commands/version/G1pSbE8U
 2. Place it in the server’s `mods/` folder.
 3. Restart once so it generates `config/EssentialCommands.properties`.
@@ -446,9 +454,10 @@ Server-side mod that adds `/tpa`, `/tpahere`, `/tpaccept`, and `/tpdeny`.
    ```
    use_permissions_api=true
    ```
-5. Restart again (or run `/essentialcommands config reload`).
+5. Restart again (or run `/essentialcommands config reload`). <br>
+There is no command that sets `use_permissions_api`; edit the properties file and reload. Permission grants are done with LuckPerms commands (see [LuckPerms.md](LuckPerms.md) and [../commands.md](../commands.md)).
 
-Grant the commands to the member group (higher groups inherit them).  
+Grant the commands to the member group (higher groups inherit them).
 Guests (default group) can accept or deny but cannot start a request:
 
 ```
@@ -475,7 +484,7 @@ Edit `config/styled-chat.json` so the default style uses the LuckPerms prefix:
     "chat": "<${display_name}> ${message}",
 ```
 
-(If the chat line still says `<${player}>`, change it to `<${display_name}>`.)  
+(If the chat line still says `<${player}>`, change it to `<${display_name}>`.)
 Save and run `/styledchat reload` (or restart).
 
 Set the prefixes with LuckPerms (change these any time later; no further JSON edit needed):
@@ -498,13 +507,40 @@ spawn-protection=4096
 ```
 
 This is a square of 4096 blocks in each direction from the world spawn point (total size 8193 × 8193 blocks). <br>
-The server only reads this value at startup; a restart is required after changing it. <br>
+The server only reads this value at startup; a restart is required after changing it. There is no in-game command that changes `spawn-protection`. <br>
 Operators always bypass it. With Essential Permissions installed, the `minecraft.bypass.spawn-protection` permission (granted to `member` above) also bypasses it for non-operators. <br>
-Guests (the default group) cannot build inside this radius.
+Guests (the default group) cannot build inside this radius. See [mc-settings.md](mc-settings.md) for other `server.properties` options.
+
+### Oh My, Meteors!
+
+Tekxit 4 includes Oh My, Meteors! (Fabric 1.19.2 build). Full player notes are in [../Oh-My-Meteors.md](../Oh-My-Meteors.md). <br>
+Config file: `config/ohmymeteors/ohmymeteors_config.yml`. After editing, run `/omm config reload` (or restart).
+
+Recommended settings to stop block destruction while still generating Meteoric Rock structures (and therefore Meteoric Chunks):
+
+```yml
+meteor_griefing:false
+meteor_structure:true
+scatter_meteor_griefing:false
+scatter_meteor_structure:true
+```
+
+- `meteor_griefing:false` stops meteors from destroying blocks on impact. <br>
+- `meteor_structure:true` keeps the structure (Meteoric Rock) so the resource benefit remains. <br>
+- The matching scatter options do the same for fragments from larger meteors.
+
+`spawn_fire_with_meteor` is separate. Even with griefing off, if it is `true` the mod still places fire blocks on impact. Those fire blocks can then spread and burn flammable blocks normally. Set `spawn_fire_with_meteor:false` if you want no fire either. <br>
+
+Do **not** use `/omm config preset no_griefing` if you want the ore. That preset also sets `meteor_structure:false` and removes the structures. <br>
+There is no in-game command that sets these individual options; edit the file and reload with `/omm config reload`. <br>
+Optional: set `only_replace_air:true` so structures prefer air, or lower `explosion_power_multiplier` for milder impacts. Claims (including OpenPAC) can also block meteors in protected areas. Full notes are in [../Oh-My-Meteors.md](../Oh-My-Meteors.md).
 
 ## Open Parties and Claims
 
 ### OpenPAC 0.33.0
+
+OpenPAC settings shown below are applied with commands (there is no config file to edit for these options). Changes take effect immediately. See the OpenPAC section of [../commands.md](../commands.md) and [../player-commands.md](../player-commands.md).
+
 
 (This section assumes you have installed LuckPerms)
 
@@ -568,8 +604,8 @@ If the command still refuses, append `anyway`:
 oclaims server unclaim in minecraft:overworld -84 49 55 -22 anyway
 ```
 
-Claims are chunk-aligned, so expand the box slightly if red areas remain at the edges (for example `-96 64 64 -32`) and run it again.  
-Afterward, stand in the area in-game and run `/oclaims info` to confirm no claim is present.  
+Claims are chunk-aligned, so expand the box slightly if red areas remain at the edges (for example `-96 64 64 -32`) and run it again.
+Afterward, stand in the area in-game and run `/oclaims info` to confirm no claim is present.
 The in-game equivalent (with a player who has the permission) is:
 
 ```

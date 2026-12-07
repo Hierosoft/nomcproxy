@@ -1583,3 +1583,43 @@ Ok, go back in this chat and find when you last updated md files, and what we di
 In Tekxit-4.md, add a mining chart (with GitHub-flavored markdown tables) for all of the ores in the mods, including meterite ore, showing ranges where the ore is present, common, and any special depths with other levels of commonality, and any differences in different biomes.
 
 move the vanilla ores out of there to player-help-1.19.2.md (if the chart is not present there, or is missing any vanilla ores) and refer to that document from Tekxit-4.md in related sections.
+
+- 2026-12-06
+
+Make an Epic-Nights.md explaining the mod (stick to the version in Tekxit 4). Make a mining chart for manganese and anything else added in it, and compare the benefits of iron armor/shields/weapons/tools vs steel and anything else, but favor linking to the appropriate (official or widely used) wiki page (as long as it isn't a stub with blank-ish sections).
+
+Merge everything into the file with correct spelling, but make the wrong spelling file link to the other one (and have no other content except an explanation of the spelling).
+
+Now make a file similarly for whatever mod that has tin (again, stick with the version of the mod that is in Tekxit 4). Make the Tekxit 4 document link to any mod documents we make that are version-pinned to it.
+
+Remove mining etc information from the Tekxit-4 document that now goes in the Tech Reborn document, and add to the latter as necessary so nothing is lost, and refer to the new document from the Tekxit 4 document.
+
+Make a similar document for Oh My, Meteors (Tekxit 4 version) and link to it from the Oh My, Meteors section of Tekxit 4.
+
+Explain how the no_griefing option works, how admin can enable the option, and whether any of the benefits (spawning ores etc) go away. Also, we found craters but they didn't have the meteorite ore necessary to make defenses. We seem to have found the correct craters, since they were smaller than ones with Certis. Explain the strategy regarding the mod, and whether the laser needs maintenance and/or fuels. Explain more clearly that the laser only defends against meteors if that is the only purpose of it, because you listed that as a benefit of the mod but it really just cancels out the drawback (zero sum game, just for fun, other than the extra ores).
+
+Make a similar Applied Energistics document, and crosslink the documents to clarify the different craters and that the Applied Energistics ones are generated with the world not destructive.
+
+Provide the exact command for setting meteor_structure = false without losing the structure generation.
+
+Ok, add the settings in plugins.md and link to it from the O My Meteors file.
+
+Rename plugins.md to settings-files.md.
+
+The omymeteors settings file is yml not toml. Ensure your explainations are correct for the appropriate version.
+- paste default config file
+
+But if we leave spawn_fire_with_meteor true, will it still burn things up if meteor_griefing:false and scatter_meteor_griefing:false?
+
+In the settings-files document, in each section, mention if there is a reload command for the plugin/mod and whether the same settings changes can be accomplished using commands (and link to the appropriate document with the commands).
+
+Document and cross-link the Create mod similarly.
+
+Do the same for Industrial Revolution.
+
+Review any times in any md files where you describe how to craft something, and instead make a 3x3 grid (GitHub-flavored markdown table) with an emoji in each appropriate slot.
+
+Make a plan to document Manganese better. It seems to be necessary to make steel in the Alloy Forgery smelter. Investigate which mod's steel is used in Texkit 4 and which mod we should document.
+
+Lets examine the files of the modpack to document it better. Where should we start? We can write a python script to unpack and grep contents of all jar files if necessary (add a script to the project if we do that). If there is a simpler way, go with that instead.
+- paste list of files in Texkit 4 container and of the mods folder.
