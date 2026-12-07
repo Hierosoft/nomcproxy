@@ -1577,3 +1577,9 @@ Take a look at the current scenario with the project. Is there a way to add a Mi
 - answer is documented in "install-on-target-only/second-wings-node.md"
 
 Ok, go back in this chat and find when you last updated md files, and what we did after that, but ignore everything about fixing linux, but document proper setup of second server and anything else we discussed. Never mention [redacted second machine name], [redacted first machine name], [redacted public domain name] or any other identifiable stuff in the repo. You can call the second server SECOND_SERVER (or Second Server in editable fields).
+
+- 2026-12-06 https://grok.com/project/b8272a8f-a09e-43d8-ad63-47993cc1b213?chat=2ece9241-6ad6-428e-8801-8e90096f1f92
+
+In Tekxit-4.md, add a mining chart (with GitHub-flavored markdown tables) for all of the ores in the mods, including meterite ore, showing ranges where the ore is present, common, and any special depths with other levels of commonality, and any differences in different biomes.
+
+move the vanilla ores out of there to player-help-1.19.2.md (if the chart is not present there, or is missing any vanilla ores) and refer to that document from Tekxit-4.md in related sections.

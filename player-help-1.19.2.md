@@ -15,7 +15,31 @@ Surface biomes were reworked for more variety. Mangrove Swamps, frogs, and relat
 The Nether has the 1.16 biomes and generation. The End has outer islands, end cities, and chorus plants (from 1.9).
 
 Ore distribution is completely different from classic versions (copper, deepslate variants, new ranges tied to the taller world). <br>
-See [Ore – Minecraft Wiki](https://minecraft.wiki/w/Ore) for current generation (applies to 1.19). Classic ranges are in [player-help-1.2.5.md](player-help-1.2.5.md).
+See the mining chart below, or [Ore – Minecraft Wiki](https://minecraft.wiki/w/Ore) for full generation details (applies to 1.19). Classic ranges are in [player-help-1.2.5.md](player-help-1.2.5.md).
+
+## Mining chart (vanilla ores)
+
+Y levels are the height coordinate (press F3; the middle number). Sea level is Y=63. Overworld bottom is Y=-64 (bedrock). <br>
+Deepslate variants of most ores generate at lower Y levels within their range. Vein sizes and exact density follow vanilla generation rules. <br>
+For mod-added ores (Tech Reborn, etc.) see [Tekxit-4.md](Tekxit-4.md).
+
+### Overworld
+
+| Ore | Present range | Common / Best Y | Notes / Biomes |
+| --- | --- | --- | --- |
+| Coal | Y 0 to 320 | ~Y 96 (also higher peaks in mountains) | Very common near surface and in hills. Some air-exposed veins are removed. |
+| Copper | Y -16 to 112 | ~Y 48 | Larger veins in Dripstone Caves. |
+| Iron | Y -64 to 320 | Y 16 (underground); Y 232 (mountains) | Two main peaks. Large veins high in mountains. Also small uniform scatter low. |
+| Gold | Y -64 to 32 | ~Y -16 | Extra uniform generation Y 32–256 in Badlands biomes only. |
+| Lapis Lazuli | Y -64 to 64 | ~Y 0 | Some batches avoid air exposure (better to mine than cave). |
+| Redstone | Y -64 to 15 | ~Y -59 | Denser toward the bottom. Shares levels with diamond. |
+| Diamond | Y -64 to 16 | ~Y -59 | Denser toward the bottom. Extra uniform batch lower levels. Avoid bedrock. |
+| Emerald | Y -16 to 320 | Higher is better (peak ~Y 232) | Mountain biomes only (Meadow, Grove, Jagged Peaks, etc.). Rare. |
+
+### Nether
+
+Nether Gold and Nether Quartz generate Y ~10–117 (common throughout). <br>
+Ancient Debris (for netherite) generates Y 8–119, most common ~Y 15–16 (needs diamond pickaxe; rare).
 
 ## Combat
 
