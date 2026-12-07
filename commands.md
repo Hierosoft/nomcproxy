@@ -4,7 +4,7 @@ Quick reference for the commands used while restoring the old world and setting 
 Commands assume you are OP or have the relevant permission unless noted. <br>
 Placeholders use `<angle brackets>` so they are not mistaken for real names. <br>
 Player-facing (non-OP) commands that can be published on the public website are in [player-commands.md](player-commands.md). <br>
-For the matching yml / world-file settings, see [install-on-target-only/plugins.md](install-on-target-only/plugins.md). <br>
+For the matching yml / world-file settings, see [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md). <br>
 For `server.properties` options (world basename, port, whitelist, etc.), see [install-on-target-only/mc-settings.md](install-on-target-only/mc-settings.md).
 
 ## Jobs (professions)
@@ -112,7 +112,7 @@ These also write into that world's `.txt` file:
 /tw toggle unclaimblockdelete
 ```
 
-The equivalent file settings (including town-block limits and purchased-bonus behavior) are described in [install-on-target-only/plugins.md](install-on-target-only/plugins.md).
+The equivalent file settings (including town-block limits and purchased-bonus behavior) are described in [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md).
 
 ## WorldGuard
 
@@ -182,12 +182,12 @@ Reload Dynmap (also forces Dynmap-Towny to redraw its town/nation overlays immed
 ```
 
 Default web port is 8123. After the port is published, the map is at `http://<server-ip>:8123`. <br>
-Dynmap-Towny update interval and other overlay options are in `plugins/Dynmap-Towny/config.yml` (see [dynmap.md](dynmap.md) and [install-on-target-only/plugins.md](install-on-target-only/plugins.md)).
+Dynmap-Towny update interval and other overlay options are in `plugins/Dynmap-Towny/config.yml` (see [dynmap.md](dynmap.md) and [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md)).
 
 ## PermissionsEx
 
 Commands for PermissionsEx (the recommended permissions plugin for Tekkit Classic / 1.2.5). <br>
-Install and the basic `permissions.yml` layout are in [install-on-target-only/permissionsex.md](install-on-target-only/permissionsex.md). Groups and moderator setup are in [install-on-target-only/plugins.md](install-on-target-only/plugins.md).
+Install and the basic `permissions.yml` layout are in [install-on-target-only/permissionsex.md](install-on-target-only/permissionsex.md). Groups and moderator setup are in [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md).
 
 Assign a player to a group:
 
@@ -318,7 +318,7 @@ Full 1.x command and permission reference: https://wiki.citizensnpcs.co/index.ph
 ## Fabric daily use (LuckPerms / OpenPAC / Essential Commands)
 
 Everyday commands for moderators and builders on Fabric servers (such as Tekxit 4). <br>
-These assume first-time setup is finished. See [install-on-target-only/LuckPerms.md](install-on-target-only/LuckPerms.md) and [install-on-target-only/plugins.md#fabric-such-as-tekxit-4](install-on-target-only/plugins.md#fabric-such-as-tekxit-4).
+These assume first-time setup is finished. See [install-on-target-only/LuckPerms.md](install-on-target-only/LuckPerms.md) and [install-on-target-only/settings-files.md#fabric-such-as-tekxit-4](install-on-target-only/settings-files.md#fabric-such-as-tekxit-4).
 
 ### Moderator
 

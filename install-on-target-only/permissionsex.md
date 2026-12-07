@@ -138,7 +138,7 @@ It operates the same way (groups of permission nodes, assign a player to a group
 - Commands: `/manuadd <player> <group>` instead of `/pex user <player> group set <group>`; `/mangaddp <group> <node>` instead of `/pex group <group> add <node>`; `/manload` instead of `/pex reload`.
 - The default group is often named **Default**.
 
-See the GroupManager alternative notes in [plugins.md](plugins.md) and [../commands.md](../commands.md).
+See the GroupManager alternative notes in [settings-files.md](settings-files.md) and [../commands.md](../commands.md).
 
 ## Notes
 
@@ -146,6 +146,6 @@ See the GroupManager alternative notes in [plugins.md](plugins.md) and [../comma
 - After any edit to `permissions.yml`, run `/pex reload` or restart.
 - Prefixes / suffixes require a chat plugin that supports them. On Tekkit, remove ChatManager and use the chat formatting that already ships with the pack, or a lightweight alternative that does not conflict.
 - For Essentials nodes (home, etc.) add them explicitly to the relevant groups, the same way you would with GroupManager. <br>
-  On Tekkit Classic, right-clicking a bed sets a special named home `bed` (use `/home bed`). To make beds the only home method, disable `/sethome` in Essentials and grant `essentials.home`, `essentials.home.bed`, and `essentials.sethome.bed` while removing `essentials.sethome`. See the bed-home section in [plugins.md](plugins.md).
+  On Tekkit Classic, right-clicking a bed sets a special named home `bed` (use `/home bed`). To make beds the only home method, disable `/sethome` in Essentials and grant `essentials.home`, `essentials.home.bed`, and `essentials.sethome.bed` while removing `essentials.sethome`. See the bed-home section in [settings-files.md](settings-files.md).
 
-See also [plugins.md](plugins.md) for the rest of the 1.2.5 plugin versions and [../commands.md](../commands.md) for other admin commands.
+See also [settings-files.md](settings-files.md) for the rest of the 1.2.5 plugin versions and [../commands.md](../commands.md) for other admin commands.
