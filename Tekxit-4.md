@@ -33,7 +33,8 @@ Not a fixed Y-level ore; look for impact sites or wait for events. Configurable 
 Full details (Tekxit 4 version, resources, lasers, commands) are in [Oh-My-Meteors.md](Oh-My-Meteors.md).
 
 Create (see [Create.md](Create.md)) and Industrial Revolution (see [Industrial-Revolution.md](Industrial-Revolution.md)) primarily process materials from vanilla / Tech Reborn rather than adding large numbers of new underground ores. <br>
-Epic Knights adds medieval armor, weapons, and shields (steel from iron in a blast furnace; no new ores). See [Epic-Knights.md](Epic-Knights.md).
+Epic Knights adds medieval armor, weapons, and shields (steel from iron in a blast furnace; no new ores). See [Epic-Knights.md](Epic-Knights.md). <br>
+Mythic Metals adds manganese ore and a steel alloy that requires manganese (made in an Alloy Forge). See [Mythic-Metals.md](Mythic-Metals.md).
 
 ## Server notes
 

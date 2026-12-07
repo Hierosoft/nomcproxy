@@ -1623,3 +1623,56 @@ Make a plan to document Manganese better. It seems to be necessary to make steel
 
 Lets examine the files of the modpack to document it better. Where should we start? We can write a python script to unpack and grep contents of all jar files if necessary (add a script to the project if we do that). If there is a simpler way, go with that instead.
 - paste list of files in Texkit 4 container and of the mods folder.
+
+- 2026-12-06
+Refer to the following content:
+- paste terminal output of
+```bash
+cd /var/lib/pterodactyl/volumes/$VOL_UUID
+/opt/git/nomcproxy/install-on-target-only/install-on-target-only/search-modpack.py \
+  --root . \
+  --term manganese --term steel --term "steel_ingot"
+/opt/git/nomcproxy/install-on-target-only/install-on-target-only/search-modpack.py \
+  --root . \
+  --term manganese --term steel \
+  --jars --jar-filter alloy
+```
+
+When we are ready to document, briefly mention in the files named by the mods whether the recipes (or in a larger sense, advancement) or integration with other mods is specific to Tekxit 4. Let me know if you need anything else first.
+- paste output of
+```bash
+# Extract the Alloy Forgery steel and manganese recipes
+mkdir -p /tmp/af
+cd /tmp/af
+unzip -q /var/lib/pterodactyl/volumes/$VOL_UUID/mods/alloy-forgery-2.1.1+1.19.jar \
+  'data/alloy_forgery/recipes/compat/alloys/steel*.json' \
+  'data/alloy_forgery/recipes/compat/manganese*.json'
+
+# Show them
+find . -name '*.json' -exec echo "=== {} ===" \; -exec cat {} \;
+# Also check Mythic Metals steel recipe (if it exists)
+mkdir -p /tmp/mm
+cd /tmp/mm
+unzip -q /var/lib/pterodactyl/volumes/$VOL_UUID/mods/mythicmetals-0.17.3+1.19.2.jar \
+  'data/mythicmetals/recipes/**/*steel*.json' \
+  'data/mythicmetals/recipes/**/*manganese*.json'
+
+find . -name '*steel*.json' -o -name '*manganese*.json' | head -40
+# Then cat the ones that look like alloy/crafting recipes
+```
+
+- paste output of
+```bash
+cd /tmp/mm
+echo "=== alloy_steel_from_ingots.json ==="
+cat data/mythicmetals/recipes/alloy_forge/alloy_steel_from_ingots.json
+echo
+echo "=== alloy_steel_from_ores.json ==="
+cat data/mythicmetals/recipes/alloy_forge/alloy_steel_from_ores.json
+echo
+echo "=== alloy_durasteel_from_ores.json ==="
+cat data/mythicmetals/recipes/alloy_forge/alloy_durasteel_from_ores.json
+
+find data/mythicmetals/recipes -name '*steel*' -path '*/alloy*' -o -name '*steel*' -path '*/crafting*' -o -name '*steel*' -path '*/smelting*' | head -20
+# Then cat any that look like the actual steel production recipe
+```
