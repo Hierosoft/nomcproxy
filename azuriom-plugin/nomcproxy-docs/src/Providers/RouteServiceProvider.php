@@ -13,7 +13,7 @@ class RouteServiceProvider extends ServiceProvider
             Route::prefix('admin/nomcproxy-docs')
                 ->middleware(['web', 'auth', 'can:admin.access'])
                 ->name('nomcproxy-docs.admin.')
-                ->group(base_path('plugins/nomcproxy-docs/routes/admin.php'));
+                ->group(__DIR__.'/../../routes/admin.php');
         });
     }
 }

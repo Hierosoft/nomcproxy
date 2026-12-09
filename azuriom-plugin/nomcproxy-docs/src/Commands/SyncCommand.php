@@ -3,6 +3,7 @@
 namespace Azuriom\Plugin\NomcproxyDocs\Commands;
 
 use Azuriom\Models\Page;
+use Azuriom\Models\Setting;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Str;
@@ -130,7 +131,7 @@ class SyncCommand extends Command
             throw new \RuntimeException('Index page not found. Sync first.');
         }
 
-        setting(['home_message' => $index->content]);
+        Setting::updateSettings('home_message', $index->content);
     }
 
     /**
@@ -149,7 +150,10 @@ class SyncCommand extends Command
         }
 
         $block = "\n\n".self::INDEX_MARKER."\n".$index->content."\n".self::INDEX_MARKER;
-        setting(['home_message' => trim($current).$block]);
+        Setting::updateSettings(
+            'home_message',
+            trim($current).$block
+        );
     }
 
     protected static function slugFromPath(string $relative): string

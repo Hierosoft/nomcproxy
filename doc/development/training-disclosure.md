@@ -1714,3 +1714,9 @@ I installed the plugin and clicked Enable and it says Enabled, but I do not see 
 - 2026-12-08
 
 There are still no widgets after updating and clear commands.
+
+There are still no widgets. Do we have to ad them to a page actually (like the home page, visible to Admin role (which I have))?
+- paste screenshot
+
+Clear all caches wasn't enough, but disable, enable, then clear caches worked, and all of the pages were created! One problem though, replacing home page didn't work.
+- paste screenshot
