@@ -1,0 +1,17 @@
+{
+  "name": "hierosoft/nomcproxy-docs",
+  "type": "azuriom-plugin",
+  "description": "Sync nomcproxy public/ markdown into Azuriom pages.",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Azuriom\\Plugin\\NomcproxyDocs\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "config": {
+    "platform-check": false
+  }
+}

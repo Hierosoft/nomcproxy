@@ -1710,3 +1710,7 @@ If there is a way to detect if the server is running, don't operate on it with t
 
 I installed the plugin and clicked Enable and it says Enabled, but I do not see any widgets in the sidebar.
 - attach screenshot
+
+- 2026-12-08
+
+There are still no widgets after updating and clear commands.
