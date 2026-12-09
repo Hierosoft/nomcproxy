@@ -1,6 +1,4 @@
-# Nomcproxy Documentation
-
-Player and server-operator guides for the private Minecraft server hidden behind the nomcproxy reverse proxy.
+Guides and notes for players on the server.
 
 ## Player guides
 
@@ -33,8 +31,6 @@ Player and server-operator guides for the private Minecraft server hidden behind
 - [Tech Reborn](player/mods/Tech-Reborn.md)
 
 ## Server operator guides
-
-These documents live in the `server/` folder (formerly `install-on-target-only/*.md`).
 
 - [Server overview](server/server.md)
 - [Minecraft settings (server.properties)](server/mc-settings.md)

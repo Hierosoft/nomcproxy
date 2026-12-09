@@ -1722,3 +1722,10 @@ Clear all caches wasn't enough, but disable, enable, then clear caches worked, a
 - paste screenshot
 
 We are making progress, but the content came out as literal instead of interpreted markdown. That happened with the other pages as well. If it expects html, use cmark-gfm (see attached example for GitHub-flavored options, plus manually add invisible named anchor for each heading (like GitHub post-processing does on top of cmark-gfm) such as `## Server Info` becomes `<a name="server-info"><h2>Server Info</h2>` ).
+
+- 2026-12-08
+
+Adjust the index page to be user-facing. It is for players, not for server administrators. Leave out "Nomcproxy Documentation
+Player and server-operator guides for the private Minecraft server hidden behind the nomcproxy reverse proxy." completely, and start with an intro not a heading, because the index page already has a heading. Also, headings are doubled on the other pages: One above the rounded box, another copy of the title inside the box. Make sure we follow typical Azuriom formatting (classes, separate content blocks for separate h2 areas, whether to put h2 inside or outside of rounded box, etc) and at least remove the dup heading at the top.
+
+We also have to change relative links to markdown files to working hrefs that will work within Azuriom (slugs).

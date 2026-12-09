@@ -93,6 +93,9 @@ class SyncCommand extends Command
             $markdown = self::rewriteLinks($raw, $relative, $slugMap);
             $title = self::titleFromContent($markdown, $slug);
             $html = self::markdownToHtml($markdown);
+            // Azuriom renders the page title as an h1 above the card;
+            // drop the first heading so it is not duplicated inside.
+            $html = self::stripFirstHeading($html);
             $content = self::addHeadingAnchors($html);
 
             $existing = Page::where('slug', $slug)->first();
@@ -203,6 +206,22 @@ class SyncCommand extends Command
     }
 
     /**
+     * Remove the first heading from converted HTML.
+     *
+     * Azuriom page views render the title as an h1 above the content card,
+     * so leaving the source heading in the body duplicates it.
+     */
+    protected static function stripFirstHeading(string $html): string
+    {
+        return preg_replace(
+            '/^\s*<h[1-6](\s[^>]*)?>.*?<\/h[1-6]>\s*/is',
+            '',
+            $html,
+            1
+        ) ?? $html;
+    }
+
+    /**
      * Wrap each heading with a named anchor, matching GitHub's post-processing.
      *
      * Example: <h2>Server Info</h2> becomes
@@ -243,11 +262,18 @@ class SyncCommand extends Command
             return trim($matches[1]);
         }
 
+        if ($slug === 'index') {
+            return 'Help';
+        }
+
         return Str::title(str_replace('-', ' ', $slug));
     }
 
     /**
-     * Rewrite relative markdown links to Azuriom page paths.
+     * Rewrite markdown links that point at our docs to Azuriom page paths.
+     *
+     * Handles relative links (player/help.md) and absolute GitHub links
+     * (https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
      */
     protected static function rewriteLinks(string $content, string $currentRelative, array $slugMap): string
     {
@@ -257,16 +283,15 @@ class SyncCommand extends Command
         }
 
         return preg_replace_callback(
-            '/\[([^\]]+)\]\(([^)]+\.md)(#[^)]*)?\)/',
+            '/\[([^\]]+)\]\(([^)\s]+)\)/',
             function ($matches) use ($currentDir, $slugMap) {
                 $text = $matches[1];
-                $target = $matches[2];
-                $anchor = $matches[3] ?? '';
+                $rawUrl = $matches[2];
 
-                // Resolve relative path
-                $resolved = self::resolveRelative($currentDir, $target);
-                if (! isset($slugMap[$resolved])) {
-                    return $matches[0]; // leave unchanged
+                [$path, $anchor] = self::splitAnchor($rawUrl);
+                $resolved = self::resolveDocPath($path, $currentDir, $slugMap);
+                if ($resolved === null) {
+                    return $matches[0];
                 }
 
                 $slug = $slugMap[$resolved];
@@ -276,6 +301,58 @@ class SyncCommand extends Command
             },
             $content
         );
+    }
+
+    /**
+     * Resolve a link target to a key in the slug map, or null if not ours.
+     */
+    protected static function resolveDocPath(string $path, string $currentDir, array $slugMap): ?string
+    {
+        // Absolute GitHub links to this repo
+        if (preg_match(
+            '#^https?://github\.com/Hierosoft/nomcproxy/blob/[^/]+/(.+)$#',
+            $path,
+            $m
+        )) {
+            $path = preg_replace('#^public/#', '', $m[1]);
+            // Old root links (player-commands.md) now live under public/player/
+            if (! isset($slugMap[$path]) && ! str_contains($path, '/')) {
+                $player = 'player/'.$path;
+                if (isset($slugMap[$player])) {
+                    return $player;
+                }
+            }
+        }
+
+        // Skip other absolute URLs
+        if (preg_match('#^https?://#', $path)) {
+            return null;
+        }
+
+        $resolved = self::resolveRelative($currentDir, $path);
+        if (isset($slugMap[$resolved])) {
+            return $resolved;
+        }
+
+        // Bare filename: search the slug map for a matching basename
+        $base = basename($path);
+        foreach (array_keys($slugMap) as $key) {
+            if (basename($key) === $base) {
+                return $key;
+            }
+        }
+
+        return null;
+    }
+
+    protected static function splitAnchor(string $url): array
+    {
+        $pos = strpos($url, '#');
+        if ($pos === false) {
+            return [$url, ''];
+        }
+
+        return [substr($url, 0, $pos), substr($url, $pos)];
     }
 
     protected static function resolveRelative(string $baseDir, string $relative): string
