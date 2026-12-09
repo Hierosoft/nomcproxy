@@ -2,10 +2,10 @@
 
 namespace Azuriom\Plugin\NomcproxyDocs\Providers;
 
+use Azuriom\Extensions\Plugin\BasePluginServiceProvider;
 use Azuriom\Plugin\NomcproxyDocs\Commands\SyncCommand;
-use Illuminate\Support\ServiceProvider;
 
-class NomcproxyDocsServiceProvider extends ServiceProvider
+class NomcproxyDocsServiceProvider extends BasePluginServiceProvider
 {
     public function register(): void
     {
@@ -16,11 +16,14 @@ class NomcproxyDocsServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        $this->loadViews();
         $this->registerAdminNavigation();
     }
 
     /**
      * Admin sidebar entry.
+     *
+     * @return array<string, array<string, string>>
      */
     protected function adminNavigation(): array
     {

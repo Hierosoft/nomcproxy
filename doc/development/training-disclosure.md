@@ -1705,3 +1705,8 @@ Move check-plugin-version.py and search-modpack.py to scripts/ folder, but move 
 Update AGENTS.md as necessary and provide it.
 
 If there is a way to detect if the server is running, don't operate on it with the user rename feature or any other feature. In case of a stale lock (server is actually down but lock files are present) instruct user to use --remove-locks feature (make corresponding boolean arg in module). If pterodactyl is detected (or wings) on same machine, see if there is a way to figure out if it is running that way regardless. In any case, tell the user to run the script as the user that owns the server files. Update AGENTS.md as necessary and provide it as an attachment rather than inline in chat, whenever I ask for it, and write that instruction to AGENTS.md itself as well.
+
+- 2026-12-08
+
+I installed the plugin and clicked Enable and it says Enabled, but I do not see any widgets in the sidebar.
+- attach screenshot
