@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Thin launcher for moremc.mcuser.
+
+Adds the repository root (parent of the scripts/ directory) to sys.path
+so that ``import moremc`` works regardless of the current working directory.
+"""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+# Relative to this file, not the current working directory
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(_REPO_ROOT))
+
+from moremc.mcuser import main  # noqa: E402
+
+
+if __name__ == "__main__":
+    sys.exit(main())

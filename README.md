@@ -18,10 +18,21 @@ nomcproxy/
   discord.md                # instructions for the Discord server owner
   README.md
   AGENTS.md
+  moremc/                   # additional Minecraft utilities package
+    mcuser.py               # pre-UUID username rename entry
+    mcinstance.py / mcworld.py / mcdimension.py
+  scripts/
+    rename-mc-user          # launcher (adds repo root to sys.path)
+  public/                   # player & server documentation
+    index.md
+    player/
+    server/
   install-on-target-only/   # Python scripts for the home Minecraft server only
     install-and-run-java-latest-mc.py
     install-and-run-java8-blightfall.py
     server.md
+  pyproject.toml
+  requirements.txt
 ```
 
 ## Requirements

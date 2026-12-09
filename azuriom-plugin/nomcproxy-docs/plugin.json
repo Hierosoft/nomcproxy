@@ -1,0 +1,15 @@
+{
+  "id": "nomcproxy-docs",
+  "name": "Nomcproxy Docs",
+  "version": "1.1.0",
+  "description": "Sync nomcproxy public/ markdown into Azuriom pages. Admin button clones/pulls and updates.",
+  "url": "https://github.com/Hierosoft/nomcproxy",
+  "authors": [
+    "Jake Gustafson"
+  ],
+  "azuriom_api": "1.0.0",
+  "providers": [
+    "\\Azuriom\\Plugin\\NomcproxyDocs\\Providers\\NomcproxyDocsServiceProvider",
+    "\\Azuriom\\Plugin\\NomcproxyDocs\\Providers\\RouteServiceProvider"
+  ]
+}

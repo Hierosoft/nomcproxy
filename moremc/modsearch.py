@@ -1,35 +1,39 @@
-#!/usr/bin/env python3
-"""Search Tekxit 4 (or other) modpack files for terms.
+"""Search helpers for modpack files and JARs."""
 
-Usage (from the server root or anywhere):
-  python3 search-modpack.py --root /var/lib/pterodactyl/volumes/<id> --term manganese --term steel
+from __future__ import annotations
 
-By default it searches text files under config/, defaultconfigs/, moddata/,
-kubejs/, and any datapacks/ folder, then optionally opens JARs in mods/
-and searches inside them for the same terms.
-
-It does not extract JARs permanently; it reads zip entries in memory.
-"""
-
-import argparse
 import os
-import sys
 import zipfile
 from pathlib import Path
+from typing import Iterable
 
-
-TEXT_EXTS = {".json", ".toml", ".cfg", ".yml", ".yaml", ".txt", ".md", ".js", ".zs", ".mcmeta"}
+TEXT_EXTS = {
+    ".json", ".toml", ".cfg", ".yml", ".yaml", ".txt", ".md", ".js", ".zs", ".mcmeta",
+}
 SKIP_DIRS = {".git", "__pycache__", "libraries", "logs", "versions"}
 
 
 def is_text_file(path: Path) -> bool:
+    """Return True if the path looks like a text file we should search."""
     return path.suffix.lower() in TEXT_EXTS or path.suffix == ""
 
 
-def search_text_tree(root: Path, terms: list[str], max_hits: int) -> list[str]:
-    hits = []
+def search_text_tree(
+    root: Path,
+    terms: Iterable[str],
+    max_hits: int = 100,
+) -> list[str]:
+    """Walk a directory tree and return matching lines.
+
+    :param root: Directory to search.
+    :param terms: Search terms (case-insensitive).
+    :param max_hits: Stop after this many hits.
+    :return: List of ``path:line: content`` strings.
+    """
+    hits: list[str] = []
     if not root.exists():
         return hits
+    terms_lower = [t.lower() for t in terms]
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
         for name in filenames:
@@ -38,25 +42,38 @@ def search_text_tree(root: Path, terms: list[str], max_hits: int) -> list[str]:
                 continue
             try:
                 text = path.read_text(encoding="utf-8", errors="ignore")
-            except Exception:
+            except OSError:
                 continue
             lower = text.lower()
-            for term in terms:
-                if term.lower() in lower:
-                    # collect a short context line
+            for term in terms_lower:
+                if term in lower:
                     for i, line in enumerate(text.splitlines()):
-                        if term.lower() in line.lower():
-                            hits.append(f"{path}:{i+1}: {line.strip()[:200]}")
+                        if term in line.lower():
+                            hits.append(f"{path}:{i + 1}: {line.strip()[:200]}")
                             if len(hits) >= max_hits:
                                 return hits
                     break
     return hits
 
 
-def search_jars(mods_dir: Path, terms: list[str], max_hits: int, name_filter: str | None) -> list[str]:
-    hits = []
+def search_jars(
+    mods_dir: Path,
+    terms: Iterable[str],
+    max_hits: int = 100,
+    name_filter: str | None = None,
+) -> list[str]:
+    """Search text entries inside JAR files.
+
+    :param mods_dir: Directory containing .jar files.
+    :param terms: Search terms (case-insensitive).
+    :param max_hits: Stop after this many hits.
+    :param name_filter: Only search JARs whose name contains this (case-insensitive).
+    :return: List of ``jar::entry:line: content`` strings.
+    """
+    hits: list[str] = []
     if not mods_dir.exists():
         return hits
+    terms_lower = [t.lower() for t in terms]
     for jar in sorted(mods_dir.glob("*.jar")):
         if name_filter and name_filter.lower() not in jar.name.lower():
             continue
@@ -65,44 +82,49 @@ def search_jars(mods_dir: Path, terms: list[str], max_hits: int, name_filter: st
                 for info in zf.infolist():
                     if info.is_dir():
                         continue
-                    # only text-ish entries
                     name_lower = info.filename.lower()
-                    if not any(name_lower.endswith(ext) for ext in TEXT_EXTS) and not name_lower.endswith(".json"):
+                    if not any(name_lower.endswith(ext) for ext in TEXT_EXTS):
                         continue
                     try:
                         data = zf.read(info).decode("utf-8", errors="ignore")
-                    except Exception:
+                    except (OSError, UnicodeError):
                         continue
                     lower = data.lower()
-                    for term in terms:
-                        if term.lower() in lower:
+                    for term in terms_lower:
+                        if term in lower:
                             for i, line in enumerate(data.splitlines()):
-                                if term.lower() in line.lower():
-                                    hits.append(f"{jar.name}::{info.filename}:{i+1}: {line.strip()[:200]}")
+                                if term in line.lower():
+                                    hits.append(
+                                        f"{jar.name}::{info.filename}:{i + 1}: "
+                                        f"{line.strip()[:200]}"
+                                    )
                                     if len(hits) >= max_hits:
                                         return hits
                             break
         except zipfile.BadZipFile:
             continue
-        except Exception as e:
-            print(f"Warning: {jar.name}: {e}", file=sys.stderr)
+        except OSError as e:
+            print(f"Warning: {jar.name}: {e}")
     return hits
 
 
-def main() -> int:
-    p = argparse.ArgumentParser(description="Search modpack configs and JARs for terms.")
-    p.add_argument("--root", type=Path, default=Path("."), help="Server root (contains mods/, config/, etc.)")
-    p.add_argument("--term", action="append", required=True, help="Term to search (repeatable)")
-    p.add_argument("--jars", action="store_true", help="Also search inside mods/*.jar")
-    p.add_argument("--jar-filter", default=None, help="Only search JARs whose name contains this (case-insensitive)")
-    p.add_argument("--max", type=int, default=100, help="Max hits per phase")
-    args = p.parse_args()
+def search_modpack(
+    root: Path,
+    terms: Iterable[str],
+    *,
+    search_jars: bool = False,
+    jar_filter: str | None = None,
+    max_hits: int = 100,
+) -> tuple[list[str], list[str]]:
+    """Search common modpack locations for terms.
 
-    root = args.root.resolve()
-    terms = args.term
-
-    print(f"Searching under {root} for: {', '.join(terms)}\n")
-
+    :param root: Server root (contains config/, mods/, etc.).
+    :param terms: Search terms.
+    :param search_jars: Also search inside mods/*.jar.
+    :param jar_filter: Optional JAR name filter.
+    :param max_hits: Max hits per phase.
+    :return: (text_hits, jar_hits).
+    """
     text_roots = [
         root / "config",
         root / "defaultconfigs",
@@ -111,33 +133,16 @@ def main() -> int:
         root / "datapacks",
         root / "world" / "datapacks",
     ]
-    all_text = []
+    all_text: list[str] = []
     for tr in text_roots:
         if tr.exists():
-            print(f"Text search: {tr}")
-            hits = search_text_tree(tr, terms, args.max)
+            hits = search_text_tree(tr, terms, max_hits)
             all_text.extend(hits)
-            if len(all_text) >= args.max:
+            if len(all_text) >= max_hits:
                 break
 
-    if all_text:
-        print("\n--- Text hits ---")
-        for h in all_text[: args.max]:
-            print(h)
-    else:
-        print("No text hits in config/datapack locations.")
+    jar_hits: list[str] = []
+    if search_jars:
+        jar_hits = search_jars(root / "mods", terms, max_hits, jar_filter)
 
-    if args.jars:
-        print("\n--- JAR search ---")
-        jar_hits = search_jars(root / "mods", terms, args.max, args.jar_filter)
-        if jar_hits:
-            for h in jar_hits[: args.max]:
-                print(h)
-        else:
-            print("No JAR hits.")
-
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+    return all_text[:max_hits], jar_hits[:max_hits]

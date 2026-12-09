@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Search Tekxit 4 (or other) modpack files for terms.
+
+Usage:
+  search-modpack --root /path/to/server --term manganese --term steel [--jars]
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from pathlib import Path
+
+# Make the moremc package importable when run from scripts/
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+
+from moremc.modsearch import search_modpack  # noqa: E402
+
+
+def main() -> int:
+    p = argparse.ArgumentParser(
+        description="Search modpack configs and JARs for terms."
+    )
+    p.add_argument(
+        "--root",
+        type=Path,
+        default=Path("."),
+        help="Server root (contains mods/, config/, etc.)",
+    )
+    p.add_argument(
+        "--term",
+        action="append",
+        required=True,
+        help="Term to search (repeatable)",
+    )
+    p.add_argument(
+        "--jars",
+        action="store_true",
+        help="Also search inside mods/*.jar",
+    )
+    p.add_argument(
+        "--jar-filter",
+        default=None,
+        help="Only search JARs whose name contains this (case-insensitive)",
+    )
+    p.add_argument(
+        "--max",
+        type=int,
+        default=100,
+        help="Max hits per phase",
+    )
+    args = p.parse_args()
+
+    root = args.root.resolve()
+    print(f"Searching under {root} for: {', '.join(args.term)}\n")
+
+    text_hits, jar_hits = search_modpack(
+        root,
+        args.term,
+        search_jars=args.jars,
+        jar_filter=args.jar_filter,
+        max_hits=args.max,
+    )
+
+    if text_hits:
+        print("--- Text hits ---")
+        for h in text_hits:
+            print(h)
+    else:
+        print("No text hits in config/datapack locations.")
+
+    if args.jars:
+        print("\n--- JAR search ---")
+        if jar_hits:
+            for h in jar_hits:
+                print(h)
+        else:
+            print("No JAR hits.")
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

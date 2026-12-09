@@ -1,0 +1,6 @@
+# Runtime dependencies for nomcproxy core scripts: none
+# (Python 3.6+, standard library only)
+
+# Optional: NBT support for moremc.rename_mc_user (player/world data)
+# pip install nbtlib
+# or: pip install -e ".[nbt]"

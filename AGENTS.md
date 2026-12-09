@@ -20,11 +20,12 @@ maintains an nginx or Angie stream reverse-proxy configuration.
   must be re-run with `--pterodactyl` so port 443 on the proxy forwards to it.
 - `setup-minestat-discord-loop.py` / `minestat-discord-loop.py` — optional
   Discord status loop (proxy only).
-- `setup-dynmap-proxy.py` / `install-on-target-only/setup-dynmap-https.py` —
-  Dynmap HTTPS (terminated on the proxy).
-- `commands.md`, `player-commands.md`, `dynmap.md`, `discord.md`,
-  `install-on-target-only/plugins.md`, `install-on-target-only/mc-settings.md`,
-  `install-on-target-only/server.md` — documentation.
+- `moremc/` — package of additional Minecraft utilities. Module filenames use neither hyphens nor underscores (`mcuser.py`, `mcinstance.py`, `mcworld.py`, `mcdimension.py`, `mcplugin.py`, `modsearch.py`). Classes include `McInstance`, `McWorld`, `McDimension`, `McPluginJar`. `modsearch.py` provides text and JAR search helpers. Optional dependency: `nbtlib`. Launchers in `scripts/` are hyphenated thin wrappers: `rename-mc-user`, `check-plugin-version`, `search-modpack`.
+  `McInstance.rename_user` refuses to run if common lock files (`server.lock`, `session.lock`) are present. Pass `remove_locks=True` (CLI `--remove-locks`) only when the server is confirmed stopped and locks are stale. A note is printed if Pterodactyl/Wings is detected on the machine. The script advises running as the user that owns the server files.
+- `scripts/` — runnable launchers (hyphenated, no `.py` extension). Each inserts the repo root on `sys.path` then imports from `moremc`.
+- `public/` — player and server documentation tree (see `public/index.md`). Markdown formerly in the repo root and `install-on-target-only/*.md` lives here.
+- `azuriom-plugin/` — Azuriom plugin (`nomcproxy-docs`) with an admin button that clones/pulls the repo into `storage/app/nomcproxy-docs` and syncs `public/` into core Pages. Additional buttons set or append the index content as the home message (idempotent). Relative Markdown links are rewritten to page URLs. No cron or setup script.
+- `public/player/`, `public/server/`, and related files (`commands.md`, `player-commands.md`, `player-help*.md`, `Tekxit-4*.md`, `dynmap.md`, `discord.md`, `install-on-target-only/settings-files.md`, `mc-settings.md`, `server.md`, `Tekxit-4-Server.md`, `second-wings-node.md`) — documentation.
 
 ## Conventions
 
@@ -50,6 +51,7 @@ maintains an nginx or Angie stream reverse-proxy configuration.
 - Target scripts refuse if a nomcproxy conf exists in nginx/Angie conf.d.
 - The Discord status loop and its venv belong only on the proxy.
 - Dynmap HTTPS is terminated only on the proxy.
+- When the user asks for AGENTS.md, provide it as an attachment (not inline in chat).
 
 ## Documentation conventions
 
@@ -58,19 +60,22 @@ maintains an nginx or Angie stream reverse-proxy configuration.
 - `player-commands.md` links to other docs with full GitHub URLs (visible text
   remains the relative path). All other markdown links stay relative.
 - Cross-references exist between `commands.md`, `player-commands.md`,
-  `plugins.md`, `dynmap.md`, and `mc-settings.md`.
+  `settings-files.md`, `dynmap.md`, and `mc-settings.md`.
 
 ## Minecraft context (Tekkit Classic / 1.2.5 era)
 
 The restore documented in the markdown files targets an older Bukkit stack:
-- Towny 0.82
+- Towny 0.82 (town blocks are 16×16 chunks full height; `/t` is often intercepted by Citizens; `/town buy bonus` frequently returns 0 for $0 after a prior `max_purchased_blocks: '-1'` — use `/ta givebonus`; only `/ta reload` works; join flow is `/towny add <player>` then `/accept`, not `/towny invite`)
 - Jobs (phrstbrn version, SQLite storage)
-- Essentials GroupManager (the version compatible with that era)
-- WorldGuard, Lockette, Dynmap, ZavAutoMessager
+- PermissionsEx (recommended for 1.2.5; GroupManager is an optional alternative)
+- WorldGuard, Lockette, Dynmap, AutoMessage (ZavAutoMessager is an alternative with known config pitfalls)
+- Dynmap-Towny (no dedicated reload; update interval in `plugins/Dynmap-Towny/config.yml`; force redraw with `/dynmap reload`)
+- Citizens 1.2 (NPC plugin; intercepts short `/t` alias so Towny commands must use full `/town`; select NPC first for most commands)
 
 Admin commands are in `commands.md`; player commands are in `player-commands.md`;
-plugin settings and GroupManager moderator setup are in
-`install-on-target-only/plugins.md`.
-Essentials bed-home behavior (special `bed` home vs `/sethome`) and the GroupManager nodes used to make beds the only home method are also documented there.
+plugin settings and PermissionsEx (with GroupManager as an alternative) are in
+`install-on-target-only/settings-files.md`. Dynmap setup and Dynmap-Towny overlay notes
+are in `dynmap.md`. <br>
+Essentials bed-home behavior (special `bed` home vs `/sethome`) and the PermissionsEx nodes used to make beds the only home method are also documented there.
 
 GitHub: https://github.com/Hierosoft/nomcproxy

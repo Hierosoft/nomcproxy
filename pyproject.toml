@@ -1,0 +1,34 @@
+[project]
+name = "nomcproxy"
+version = "0.1.0"
+description = "Reusable nginx/Angie reverse-proxy configuration and related Minecraft server utilities"
+readme = "README.md"
+requires-python = ">=3.6"
+license = {text = "See license.txt"}
+authors = [
+    {name = "Jake Gustafson", email = "7557867+Poikilos@users.noreply.github.com"}
+]
+keywords = ["minecraft", "nginx", "angie", "reverse-proxy", "pterodactyl"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: System :: Networking",
+    "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+nbt = ["nbtlib>=2.0"]
+dev = ["nbtlib>=2.0"]
+
+[project.urls]
+Repository = "https://github.com/Hierosoft/nomcproxy"
+Issues = "https://github.com/Hierosoft/nomcproxy/issues"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["moremc*"]
