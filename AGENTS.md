@@ -51,6 +51,7 @@ maintains an nginx or Angie stream reverse-proxy configuration.
 - Target scripts refuse if a nomcproxy conf exists in nginx/Angie conf.d.
 - The Discord status loop and its venv belong only on the proxy.
 - Dynmap HTTPS is terminated only on the proxy.
+- Never include private information in documentation, code comments, examples, or commit messages. In particular, do not record the private server’s dynamic IP, dynamic DNS hostname, home network details, or any other identifier that could locate the private server. Use generic placeholders (for example `example.com`, `192.168.1.10`) and describe the pattern, not the real value.
 - When the user asks for AGENTS.md, provide it as an attachment (not inline in chat).
 
 ## Documentation conventions

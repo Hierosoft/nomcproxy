@@ -1729,3 +1729,7 @@ Adjust the index page to be user-facing. It is for players, not for server admin
 Player and server-operator guides for the private Minecraft server hidden behind the nomcproxy reverse proxy." completely, and start with an intro not a heading, because the index page already has a heading. Also, headings are doubled on the other pages: One above the rounded box, another copy of the title inside the box. Make sure we follow typical Azuriom formatting (classes, separate content blocks for separate h2 areas, whether to put h2 inside or outside of rounded box, etc) and at least remove the dup heading at the top.
 
 We also have to change relative links to markdown files to working hrefs that will work within Azuriom (slugs).
+
+- 2026-12-09
+
+You used the word "[redacted]" in dynmap.md, but I said to never use any personally-identifiable info, especially about the private server dynamic ip or dynamic domain. Make sure that you say to never include private information, but don't even mention the word [redacted] in AGENTS.md (since I'll commit that to git) nor your directives, just clarify the general principle(s). Review all public files for such information. Then attach the latest AGENTS.md.
