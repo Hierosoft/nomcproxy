@@ -1720,3 +1720,5 @@ There are still no widgets. Do we have to ad them to a page actually (like the h
 
 Clear all caches wasn't enough, but disable, enable, then clear caches worked, and all of the pages were created! One problem though, replacing home page didn't work.
 - paste screenshot
+
+We are making progress, but the content came out as literal instead of interpreted markdown. That happened with the other pages as well. If it expects html, use cmark-gfm (see attached example for GitHub-flavored options, plus manually add invisible named anchor for each heading (like GitHub post-processing does on top of cmark-gfm) such as `## Server Info` becomes `<a name="server-info"><h2>Server Info</h2>` ).

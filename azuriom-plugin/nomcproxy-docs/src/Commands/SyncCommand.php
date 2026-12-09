@@ -90,8 +90,10 @@ class SyncCommand extends Command
             $relative = $file->getRelativePathname();
             $slug = $slugMap[$relative];
             $raw = File::get($file->getPathname());
-            $content = self::rewriteLinks($raw, $relative, $slugMap);
-            $title = self::titleFromContent($content, $slug);
+            $markdown = self::rewriteLinks($raw, $relative, $slugMap);
+            $title = self::titleFromContent($markdown, $slug);
+            $html = self::markdownToHtml($markdown);
+            $content = self::addHeadingAnchors($html);
 
             $existing = Page::where('slug', $slug)->first();
 
@@ -153,6 +155,76 @@ class SyncCommand extends Command
         Setting::updateSettings(
             'home_message',
             trim($current).$block
+        );
+    }
+
+    /**
+     * Convert Markdown to HTML with cmark-gfm (GitHub-flavored options).
+     */
+    protected static function markdownToHtml(string $markdown): string
+    {
+        $binary = trim((string) shell_exec('command -v cmark-gfm 2>/dev/null'));
+        if ($binary === '') {
+            throw new \RuntimeException(
+                'cmark-gfm is not installed. Install it on the server before syncing.'
+            );
+        }
+
+        $tmp = tempnam(sys_get_temp_dir(), 'nomcproxy-md-');
+        if ($tmp === false) {
+            throw new \RuntimeException('Could not create temporary file for Markdown.');
+        }
+
+        try {
+            File::put($tmp, $markdown);
+
+            $process = new Process([
+                $binary,
+                $tmp,
+                '--unsafe',
+                '--validate-utf8',
+                '--strikethrough-double-tilde',
+                '--nobreaks',
+                '-e', 'autolink',
+                '-e', 'footnotes',
+                '-e', 'strikethrough',
+                '-e', 'table',
+                '-e', 'tasklist',
+            ]);
+            $process->setTimeout(60);
+            $process->mustRun();
+
+            return $process->getOutput();
+        } finally {
+            if (is_file($tmp)) {
+                unlink($tmp);
+            }
+        }
+    }
+
+    /**
+     * Wrap each heading with a named anchor, matching GitHub's post-processing.
+     *
+     * Example: <h2>Server Info</h2> becomes
+     * <a name="server-info"><h2>Server Info</h2></a>
+     */
+    protected static function addHeadingAnchors(string $html): string
+    {
+        return preg_replace_callback(
+            '/<(h[1-6])(\s[^>]*)?>(.*?)<\/\1>/is',
+            function (array $matches): string {
+                $tag = $matches[1];
+                $attrs = $matches[2] ?? '';
+                $inner = $matches[3];
+                $text = trim(html_entity_decode(strip_tags($inner), ENT_QUOTES | ENT_HTML5));
+                $name = Str::slug($text);
+                if ($name === '') {
+                    return $matches[0];
+                }
+
+                return '<a name="'.$name.'"><'.$tag.$attrs.'>'.$inner.'</'.$tag.'></a>';
+            },
+            $html
         );
     }
 
