@@ -1,11 +1,38 @@
-# Commands explored for Tekkit Classic / Towny restore
+# Player / Moderator Commands
 
-Quick reference for the commands used while restoring the old world and setting up the new Pterodactyl server. <br>
+Commands for players, moderators, and operators. <br>
 Commands assume you are OP or have the relevant permission unless noted. <br>
 Placeholders use `<angle brackets>` so they are not mistaken for real names. <br>
-Player-facing (non-OP) commands that can be published on the public website are in [Player commands (non-OP)](player-commands.md). <br>
-For the matching yml / world-file settings, see [Plugin configuration files](install-on-target-only/settings-files.md). <br>
-For `server.properties` options (world basename, port, whitelist, etc.), see [Minecraft server.properties](install-on-target-only/mc-settings.md).
+Player-facing (non-OP) commands are in [Player commands (non-OP)](player-commands.md). <br>
+Matching yml / world-file settings are in [Plugin configuration files](install-on-target-only/settings-files.md). <br>
+`server.properties` options are in [Minecraft server.properties](install-on-target-only/mc-settings.md).
+
+## OpenPAC (spawn claims)
+
+Everyday OpenPAC commands on Fabric servers (such as Tekxit 4). <br>
+Setup notes: [LuckPerms on Tekxit 4 (Fabric 1.19.2)](install-on-target-only/LuckPerms.md) and [Plugin configuration files](install-on-target-only/settings-files.md#fabric-such-as-tekxit-4).
+
+Toggle OpenPAC admin mode to work inside the protected spawn build:
+
+```
+/oclaims admin-mode
+```
+
+Run the same command again to turn it off. Admin mode does not persist across logins.
+
+## LuckPerms groups
+
+Assign a player to a group:
+
+```
+/lp user <playername> parent set <group>
+```
+
+Remove a player from members (reverts them to Guest):
+
+```
+/lp user <playername> parent set default
+```
 
 ## Jobs (professions)
 
@@ -314,34 +341,5 @@ Admin / plugin control:
 
 Full 1.x command and permission reference: https://wiki.citizensnpcs.co/index.php?title=1.x/Commands_and_Permissions <br>
 (Modern Citizens 2.x documentation does not apply to this version.)
-
-## Fabric daily use (LuckPerms / OpenPAC / Essential Commands)
-
-Everyday commands for moderators and builders on Fabric servers (such as Tekxit 4). <br>
-These assume first-time setup is finished. See [LuckPerms on Tekxit 4 (Fabric 1.19.2)](install-on-target-only/LuckPerms.md) and [Plugin configuration files](install-on-target-only/settings-files.md#fabric-such-as-tekxit-4).
-
-### Moderator
-
-Assign a player to a group:
-
-```
-/lp user <playername> parent set <group>
-```
-
-Remove a player from members (reverts them to Guest):
-
-```
-/lp user <playername> parent set default
-```
-
-### Builder / moderator (spawn build)
-
-Toggle OpenPAC admin mode to work inside the protected spawn build:
-
-```
-/oclaims admin-mode
-```
-
-Run the same command again to turn it off. Admin mode does not persist across logins.
 
 

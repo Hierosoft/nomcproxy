@@ -1737,3 +1737,12 @@ You used the word "[redacted]" in dynmap.md, but I said to never use any persona
 - 2026-12-10
 
 Look over all the md files in public recursively and change the visible part of each URL if it is a filename to the title of the page to which it is pointing (nice wiki-style links with case, spacing, and any punctuation).
+
+- 2026-12-10
+
+Tables are difficult to follow due to vertical alignment middle and no separation lines. Use bootstrap version used by Azuriom. However, for recipe tables: https://kul-hakai.com/player-player-help-125 use a custom style (centrally store classes in a CSS if possible, otherwise see if the plugin can provide a CSS file the pages can use).  Note that our markdown tables are coming out with an extra row we dont need. We can reuse our class(es) in Crafting, Furnace, Alloy, etc. (Make recipe cell class separate if that helps) if possible, but first see if there is any recipe CSS or generator in the Minecraft Azuriom setup (that is the Azuriom setup that I did), but otherwise it should be like the Minecraft grid with dark gray lowlight, white highlight, light gray background, 3pt thick lines, .5em padding, and dont forget to do the outer border highlights and lowlights like the attachment even though we should end up with a simple 3x3 table (for crafting recipes; different layout if we do cooking recipes (3 cells): input emoji, right arrow emoji (no border on this cell), output emoji. Similar for alloy recipe, but more than one input cell if necessary). The player commands page can be reorganized. Put the oclaims stuff at the top. The document title is "Commands explored for Tekkit Classic / Towny restore" which is too specific. Reorganize as necessary into sections and subsections so Towny is h2 and oclaims is h2 and the h1 at the top is just Player/Moderator Commands or something
+- paste screenshot
+
+Let's make the cell (emoji) font size 4rem, and the width of each cell (excluding border of cell) 4rem (height 4rem if possible). Some emojis may end up touching the walls which is perfect since the same happens with certain Minecraft materials (advise if there is any way to predict whether my sizing directions will actually meet my expectations there). An emoji in the emoji key can be normal size.
+
+When I said an extra row was rendering, I meant 4 rows. Maybe I didn't perceive it correctly since we didn't have square cells yet. 3x3 is correct for crafting recipes. Make sure all have 3 rows and 3 columns unless they are recipes that are not crafting.

@@ -37,30 +37,66 @@ Ore distribution in this era is described in older references; the modern [Ore](
 6 sticks in two vertical columns. Connects to other fences and fence gates. <br>
 Mobs cannot jump over a single fence.
 
-| | | |
-|---|---|---|
-| | 🪵 | 🪵 |
-| | 🪵 | 🪵 |
-| | 🪵 | 🪵 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+</table>
 
 ### Nether brick fence
 6 nether bricks. Fireproof and stronger. Generates in nether fortresses.
 
-| | | |
-|---|---|---|
-| | 🧱 | 🧱 |
-| | 🧱 | 🧱 |
-| | 🧱 | 🧱 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🧱</td>
+    <td class="mc-cell">🧱</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🧱</td>
+    <td class="mc-cell">🧱</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🧱</td>
+    <td class="mc-cell">🧱</td>
+  </tr>
+</table>
 
 ### Fence gate
 4 sticks + 2 wooden planks. Opens by right-click or redstone. <br>
 Connects to both wooden and nether brick fences.
 
-| | | |
-|---|---|---|
-| | | |
-| 🪵 | 🪵 | 🪵 |
-| 🪵 | 🪵 | 🪵 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+</table>
 
 **Emoji key (vanilla):** 🪵 Stick or Wooden Planks · 🧱 Nether Brick
 
@@ -108,11 +144,23 @@ For everyday play, hunting hostile mobs is the practical way to gain levels for 
 In Minecraft 1.2.5 a book is crafted with 3 paper in a vertical column (no leather). <br>
 The leather requirement and shapeless recipe arrived in 1.3.1 (snapshot 12w17a).
 
-| | | |
-|---|---|---|
-| | 📄 | |
-| | 📄 | |
-| | 📄 | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">📄</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">📄</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">📄</td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 **Emoji key:** 📄 Paper
 
@@ -143,11 +191,23 @@ More than a decorative fence. <br>
 
 6 Refined Iron (top two rows):
 
-| | | |
-|---|---|---|
-| 🔩 | 🔩 | 🔩 |
-| 🔩 | 🔩 | 🔩 |
-| | | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 Recipe and details: [Iron Fence – Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Iron_Fence).
 
@@ -168,11 +228,23 @@ An Equivalent Exchange item that repairs tools and armor before they break. <br>
   - High → diamond tools and armor.
 - Placing the Talisman on a DM Pedestal or inside an Alchemical Chest with the tools repairs them without consuming dust (slowly).
 
-| | | |
-|---|---|---|
-| 🟢 | 🧵 | 🔴 |
-| 🔵 | 📄 | 🔵 |
-| 🔴 | 🧵 | 🟢 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🟢</td>
+    <td class="mc-cell">🧵</td>
+    <td class="mc-cell">🔴</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔵</td>
+    <td class="mc-cell">📄</td>
+    <td class="mc-cell">🔵</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔴</td>
+    <td class="mc-cell">🧵</td>
+    <td class="mc-cell">🟢</td>
+  </tr>
+</table>
 
 **Emoji key (EE):** 🟢 Low Covalence Dust · 🔵 Medium Covalence Dust · 🔴 High Covalence Dust · 🧵 String · 📄 Paper
 
@@ -187,56 +259,128 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 #### Machine Block
 8 Refined Iron in a ring:
 
-| | | |
-|---|---|---|
-| 🔩 | 🔩 | 🔩 |
-| 🔩 | | 🔩 |
-| 🔩 | 🔩 | 🔩 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+</table>
 
 #### RE Battery
 (First make Copper Cable from 3 Copper Ingots in a row, then Insulated Copper Cable by surrounding it with Rubber.)
 
-| | | |
-|---|---|---|
-| | | |
-| 🪙 | 🔌 | 🪙 |
-| | 🔴 | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🪙</td>
+    <td class="mc-cell">🔌</td>
+    <td class="mc-cell">🪙</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🔴</td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 #### Generator
 (Basic coal-powered EU source.)
 
-| | | |
-|---|---|---|
-| | 🔋 | |
-| | ⬛ | |
-| | 🔥 | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🔋</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">⬛</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🔥</td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 #### BatBox
 (Stores up to 40,000 EU. Output face is the side with the orange dot; change it with a Wrench.)
 
-| | | |
-|---|---|---|
-| 🪵 | 🔌 | 🪵 |
-| 🔋 | 🔋 | 🔋 |
-| 🪵 | 🪵 | 🪵 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🔌</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔋</td>
+    <td class="mc-cell">🔋</td>
+    <td class="mc-cell">🔋</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">🪵</td>
+  </tr>
+</table>
 
 #### Macerator
 (Doubles most ores into dust that can be smelted into 2 ingots.)
 
-| | | |
-|---|---|---|
-| 🪨 | 🪨 | 🪨 |
-| 🪨 | ⬛ | 🪨 |
-| | 🔌 | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">🪨</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">⬛</td>
+    <td class="mc-cell">🪨</td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell">🔌</td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 #### Philosopher’s Stone (Equivalent Exchange)
 (Used to transmute blocks and craft higher EE fuels. Returned after most crafts.)
 
-| | | |
-|---|---|---|
-| ✨ | 🔴 | ✨ |
-| 🔴 | 💎 | 🔴 |
-| ✨ | 🔴 | ✨ |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">✨</td>
+    <td class="mc-cell">🔴</td>
+    <td class="mc-cell">✨</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔴</td>
+    <td class="mc-cell">💎</td>
+    <td class="mc-cell">🔴</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">✨</td>
+    <td class="mc-cell">🔴</td>
+    <td class="mc-cell">✨</td>
+  </tr>
+</table>
 
 **Emoji key:** 🔩 Refined Iron · 🪙 Tin · 🔌 Insulated Copper Cable / Electronic Circuit · 🔴 Redstone · 🔋 RE Battery · ⬛ Machine Block · 🔥 Furnace · 🪵 Wooden Planks · 🪨 Flint or Cobblestone · ✨ Glowstone Dust · 💎 Diamond
 

@@ -3,8 +3,19 @@
 Commands available to regular players. <br>
 Placeholders use `<angle brackets>`.
 
-Admin / OP commands are in [Commands explored for Tekkit Classic / Towny restore](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
+Admin / OP commands are in [Player / Moderator Commands](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
 Setup and plugin settings are in [Plugin configuration files](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md).
+
+## OpenPAC (spawn claims)
+
+Toggle OpenPAC admin mode so you can work on the protected spawn build:
+
+```
+/oclaims admin-mode
+```
+
+Run the same command again to turn it off. <br>
+Admin mode does not persist across logins; run it once after each join.
 
 ## Fabric daily use (Tekxit 4)
 
@@ -36,19 +47,6 @@ Remove a player from members (reverts them to Guest):
 ```
 /lp user <playername> parent set default
 ```
-
-### Builder
-
-(also applies to moderator)
-
-Toggle OpenPAC admin mode so you can work on the protected spawn build:
-
-```
-/oclaims admin-mode
-```
-
-Run the same command again to turn it off. <br>
-Admin mode does not persist across logins; run it once after each join.
 
 ## Jobs (professions)
 

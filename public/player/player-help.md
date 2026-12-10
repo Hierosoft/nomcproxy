@@ -2,7 +2,7 @@
 
 Main player help for the server. <br>
 Non-OP commands are listed in [Player commands (non-OP)](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md). <br>
-Admin / OP commands are in [Commands explored for Tekkit Classic / Towny restore](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
+Admin / OP commands are in [Player / Moderator Commands](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
 Version-specific notes are in [Player help: Minecraft 1.2.5 and Tekkit Classic](https://github.com/Hierosoft/nomcproxy/blob/main/player-help-1.2.5.md) (such as Tekkit Classic), [Player help: Minecraft 1.5.2, Hexxit, and Blightfall](https://github.com/Hierosoft/nomcproxy/blob/main/player-help-1.5.2.md) (such as Hexxit & Blightfall), [Player help: Minecraft 1.7.10](player-help-1.7.10.md) (such as Tekkit Legends), [Player help: Minecraft 1.8.9](player-help-1.8.9.md), and [Player help: Minecraft 1.19.2](player-help-1.19.2.md) (such as Tekxit 4). <br>
 For players coming from classic Tekkit / Hexxit to Tekxit 4, see [Tekxit 4 for Classic Tekkit / Hexxit Players](Tekxit-4-for-classic-players.md). <br>
 Fabric daily-use commands (TPA, moderator group assignment, builder spawn-build toggle) are in [Player commands (non-OP)](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md#fabric-daily-use-tekxit-4).

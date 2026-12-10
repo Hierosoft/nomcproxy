@@ -96,7 +96,9 @@ class SyncCommand extends Command
             // Azuriom renders the page title as an h1 above the card;
             // drop the first heading so it is not duplicated inside.
             $html = self::stripFirstHeading($html);
+            $html = self::styleTables($html);
             $content = self::addHeadingAnchors($html);
+            $content = self::cssLink().$content;
 
             $existing = Page::where('slug', $slug)->first();
 
@@ -218,6 +220,42 @@ class SyncCommand extends Command
             '',
             $html,
             1
+        ) ?? $html;
+    }
+
+    /**
+     * Stylesheet link for recipe grids and table fixes.
+     */
+    protected static function cssLink(): string
+    {
+        return '<link rel="stylesheet" href="/assets/plugins/nomcproxy-docs/css/docs.css">'."\n";
+    }
+
+    /**
+     * Add Bootstrap 5 table classes to data tables.
+     *
+     * Recipe grids already carry mc-recipe and are left alone.
+     * Azuriom ships Bootstrap 5, so these classes get borders and top alignment.
+     */
+    protected static function styleTables(string $html): string
+    {
+        return preg_replace_callback(
+            '/<table(\s[^>]*)?>/i',
+            function (array $matches): string {
+                $attrs = $matches[1] ?? '';
+                if (str_contains($attrs, 'mc-recipe')) {
+                    return $matches[0];
+                }
+                if (preg_match('/class="([^"]*)"/', $attrs, $class)) {
+                    $classes = trim($class[1].' table table-bordered table-sm align-top');
+                    $attrs = preg_replace('/class="[^"]*"/', 'class="'.$classes.'"', $attrs);
+
+                    return '<table'.$attrs.'>';
+                }
+
+                return '<table class="table table-bordered table-sm align-top"'.$attrs.'>';
+            },
+            $html
         ) ?? $html;
     }
 

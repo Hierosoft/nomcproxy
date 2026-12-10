@@ -22,11 +22,23 @@ Craft it from andesite + iron nuggets (or zinc nuggets). A mechanical mixer late
 
 Shaped (2×2 checkerboard works; shown here as a 3×3 with the extras empty):
 
-| | | |
-|---|---|---|
-| 🪨 | 🟡 | |
-| 🟡 | 🪨 | |
-| | | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">🟡</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🟡</td>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 **Emoji key:** 🪨 Andesite · 🟡 Iron Nugget (or Zinc Nugget)
 

@@ -20,11 +20,23 @@ Meteoric Rock has heat states (hot, mid, normal). Hot rock can damage like magma
 - Processed into raw iron (high yield; typically 9 raw iron from 9 chunks). <br>
 - Crafted into **Meteoric Alloy** (2 Meteoric Chunks + 2 Iron Ingots → 2 Meteoric Alloy). Alloy is used to upgrade lasers.
 
-| | | |
-|---|---|---|
-| 🪨 | 🔩 | |
-| 🪨 | 🔩 | |
-| | | |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+</table>
 
 **Emoji key:** 🪨 Meteoric Chunk · 🔩 Iron Ingot
 

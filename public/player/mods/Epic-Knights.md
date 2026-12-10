@@ -14,11 +14,23 @@ Steel Ingots can be crafted into 9 Steel Nuggets (and vice versa). Nuggets are u
 
 Ingot → 9 Nuggets (fill the grid):
 
-| | | |
-|---|---|---|
-| 🔩 | 🔩 | 🔩 |
-| 🔩 | 🔩 | 🔩 |
-| 🔩 | 🔩 | 🔩 |
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+  <tr>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+    <td class="mc-cell">🔩</td>
+  </tr>
+</table>
 
 **Emoji key:** 🔩 Steel Nugget (or place one Steel Ingot in the center to reverse it)
 

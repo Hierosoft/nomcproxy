@@ -1,0 +1,65 @@
+/* Recipe grids and table fixes for nomcproxy docs pages.
+   Azuriom uses Bootstrap 5; these classes sit on top of that. */
+
+/* Data tables: top-align and show borders (Bootstrap 5 table classes are also added at sync). */
+.card-body table:not(.mc-recipe) {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.card-body table:not(.mc-recipe) th,
+.card-body table:not(.mc-recipe) td {
+  vertical-align: top;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  padding: 0.5em 0.75em;
+}
+
+.card-body table:not(.mc-recipe) th {
+  background: var(--bs-tertiary-bg, #f8f9fa);
+  font-weight: 600;
+}
+
+/* Shared Minecraft-style panel: light gray, white highlight, dark lowlight. */
+.mc-recipe {
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #c6c6c6;
+  border-style: solid;
+  border-width: 3px;
+  border-color: #ffffff #373737 #373737 #ffffff;
+  padding: 0.5em;
+  display: inline-table;
+  vertical-align: middle;
+  margin: 0.5em 0;
+}
+
+.mc-recipe td {
+  padding: 0;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* Inner box is 4rem x 4rem excluding the 3px border (content-box).
+   font-size matches so most emoji fill the slot; some will touch the walls. */
+.mc-recipe td.mc-cell {
+  box-sizing: content-box;
+  width: 4rem;
+  height: 4rem;
+  padding: 0;
+  font-size: 4rem;
+  line-height: 1;
+  overflow: hidden;
+  background: #8b8b8b;
+  border-style: solid;
+  border-width: 3px;
+  border-color: #373737 #ffffff #ffffff #373737;
+}
+
+/* Arrow / result separator: no border, panel background. */
+.mc-arrow {
+  background: transparent;
+  border: none;
+  min-width: 1.6em;
+}
