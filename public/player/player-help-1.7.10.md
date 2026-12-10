@@ -1,11 +1,11 @@
 # Player help: Minecraft 1.7.10
 
 Short notes on unique aspects of Minecraft 1.7.10 that affect everyday play. <br>
-This is a version-specific supplement to the main [player-help.md](player-help.md). <br>
+This is a version-specific supplement to the main [Player help](player-help.md). <br>
 For full details follow the wiki links. This page is not a complete guide.
 
 Many core mechanics (build height, basic mining depths for classic ores, fences and gates, XP sources after the 1.3 additions) remain close to earlier versions. <br>
-See [player-help-1.2.5.md](player-help-1.2.5.md) and [player-help-1.5.2.md](player-help-1.5.2.md) for overlapping sections. The notes below cover what stands out in 1.7.10.
+See [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md) and [Player help: Minecraft 1.5.2, Hexxit, and Blightfall](player-help-1.5.2.md) for overlapping sections. The notes below cover what stands out in 1.7.10.
 
 ## World generation (“The Update that Changed the World”)
 
@@ -76,7 +76,7 @@ Notable differences:
 
 Pack page: [Tekkit Legends – Technic Platform](https://www.technicpack.net/modpack/tekkit-legends.735902).
 
-For server-specific commands (homes, locks, Towny, etc.) see [player-commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
+For server-specific commands (homes, locks, Towny, etc.) see [Player commands (non-OP)](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
 
 ## Screenshots
 

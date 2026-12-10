@@ -4,8 +4,8 @@ LuckPerms provides groups and permissions on the Tekxit 4 server. <br>
 Essentials is Bukkit/Spigot only and is not used. <br>
 New players join as Guest (the `default` group) without a whitelist.
 
-Install steps for LuckPerms, Essential Permissions, Essential Commands (TPA), StyledChat prefixes, and the vanilla spawn-protection radius are in [settings-files.md#fabric-such-as-tekxit-4](settings-files.md#fabric-such-as-tekxit-4). <br>
-Everyday player and moderator commands are in [../player-commands.md](../player-commands.md) and [../commands.md](../commands.md).
+Install steps for LuckPerms, Essential Permissions, Essential Commands (TPA), StyledChat prefixes, and the vanilla spawn-protection radius are in [Plugin configuration files](settings-files.md#fabric-such-as-tekxit-4). <br>
+Everyday player and moderator commands are in [Player commands (non-OP)](../player-commands.md) and [Commands explored for Tekkit Classic / Towny restore](../commands.md).
 
 ## Groups used on this server
 
@@ -84,7 +84,7 @@ lp group moderator permission set luckperms.user.info true
 Then run `/styledchat reload`. Higher groups are listed first so they match before lower ones. With this method you do not need the LuckPerms Fabric PlaceholderAPI Hook or `%luckperms:prefix%` in the default style.
 
 
-After the StyledChat change in [settings-files.md#styledchat-prefixes](settings-files.md#styledchat-prefixes), set prefixes with:
+After the StyledChat change in [Plugin configuration files](settings-files.md#styledchat-prefixes), set prefixes with:
 
 ```
 lp group default meta setprefix "<gray>Guest </gray>"

@@ -3,14 +3,14 @@
 Quick reference for the commands used while restoring the old world and setting up the new Pterodactyl server. <br>
 Commands assume you are OP or have the relevant permission unless noted. <br>
 Placeholders use `<angle brackets>` so they are not mistaken for real names. <br>
-Player-facing (non-OP) commands that can be published on the public website are in [player-commands.md](player-commands.md). <br>
-For the matching yml / world-file settings, see [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md). <br>
-For `server.properties` options (world basename, port, whitelist, etc.), see [install-on-target-only/mc-settings.md](install-on-target-only/mc-settings.md).
+Player-facing (non-OP) commands that can be published on the public website are in [Player commands (non-OP)](player-commands.md). <br>
+For the matching yml / world-file settings, see [Plugin configuration files](install-on-target-only/settings-files.md). <br>
+For `server.properties` options (world basename, port, whitelist, etc.), see [Minecraft server.properties](install-on-target-only/mc-settings.md).
 
 ## Jobs (professions)
 
 Admin / OP commands for the Jobs plugin (phrstbrn era, compatible with 1.2.5). <br>
-Player commands (`/jobs browse`, `/jobs join`, `/jobs leave`, `/jobs info`, `/jobs stats`) are listed in [player-commands.md](player-commands.md).
+Player commands (`/jobs browse`, `/jobs join`, `/jobs leave`, `/jobs info`, `/jobs stats`) are listed in [Player commands (non-OP)](player-commands.md).
 
 Reload the plugin (configs and database connection) without a full server restart:
 
@@ -54,7 +54,7 @@ Job names are case-sensitive. After manually editing the SQLite database, run `/
 
 ## Towny
 
-Wilderness and plot checks (`/towny map`, `/town here`, `/plot`, `/res`) are player-facing; see [player-commands.md](player-commands.md).
+Wilderness and plot checks (`/towny map`, `/town here`, `/plot`, `/res`) are player-facing; see [Player commands (non-OP)](player-commands.md).
 
 Claim an adjacent unclaimed chunk (must stand in it). Use the full command; the short `/t` alias is often intercepted by Citizens (NPC plugin) and requires an NPC to be selected first:
 
@@ -112,7 +112,7 @@ These also write into that world's `.txt` file:
 /tw toggle unclaimblockdelete
 ```
 
-The equivalent file settings (including town-block limits and purchased-bonus behavior) are described in [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md).
+The equivalent file settings (including town-block limits and purchased-bonus behavior) are described in [Plugin configuration files](install-on-target-only/settings-files.md).
 
 ## WorldGuard
 
@@ -145,7 +145,7 @@ Remove a region:
 
 ## Lockette
 
-Player-facing lock and unlock commands are in [player-commands.md](player-commands.md). <br>
+Player-facing lock and unlock commands are in [Player commands (non-OP)](player-commands.md). <br>
 There is no central yml that lists protected chests; protection is per-chest via signs.
 
 ## ZavAutoMessager
@@ -182,12 +182,12 @@ Reload Dynmap (also forces Dynmap-Towny to redraw its town/nation overlays immed
 ```
 
 Default web port is 8123. After the port is published, the map is at `http://<server-ip>:8123`. <br>
-Dynmap-Towny update interval and other overlay options are in `plugins/Dynmap-Towny/config.yml` (see [dynmap.md](dynmap.md) and [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md)).
+Dynmap-Towny update interval and other overlay options are in `plugins/Dynmap-Towny/config.yml` (see [Dynmap live map](dynmap.md) and [Plugin configuration files](install-on-target-only/settings-files.md)).
 
 ## PermissionsEx
 
 Commands for PermissionsEx (the recommended permissions plugin for Tekkit Classic / 1.2.5). <br>
-Install and the basic `permissions.yml` layout are in [install-on-target-only/permissionsex.md](install-on-target-only/permissionsex.md). Groups and moderator setup are in [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md).
+Install and the basic `permissions.yml` layout are in [PermissionsEx setup (Tekkit Classic / Minecraft 1.2.5)](install-on-target-only/permissionsex.md). Groups and moderator setup are in [Plugin configuration files](install-on-target-only/settings-files.md).
 
 Assign a player to a group:
 
@@ -318,7 +318,7 @@ Full 1.x command and permission reference: https://wiki.citizensnpcs.co/index.ph
 ## Fabric daily use (LuckPerms / OpenPAC / Essential Commands)
 
 Everyday commands for moderators and builders on Fabric servers (such as Tekxit 4). <br>
-These assume first-time setup is finished. See [install-on-target-only/LuckPerms.md](install-on-target-only/LuckPerms.md) and [install-on-target-only/settings-files.md#fabric-such-as-tekxit-4](install-on-target-only/settings-files.md#fabric-such-as-tekxit-4).
+These assume first-time setup is finished. See [LuckPerms on Tekxit 4 (Fabric 1.19.2)](install-on-target-only/LuckPerms.md) and [Plugin configuration files](install-on-target-only/settings-files.md#fabric-such-as-tekxit-4).
 
 ### Moderator
 

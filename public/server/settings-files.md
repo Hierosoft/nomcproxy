@@ -1,16 +1,16 @@
 # Plugin configuration files
 
 Settings the server owner may want to review. None of the values below are required; they are options that affect how the listed plugins behave. <br>
-For command-based equivalents that write permanent changes, see [../commands.md](../commands.md). <br>
-Player-facing commands are in [../player-commands.md](../player-commands.md). <br>
-For `server.properties` options (world basename, port, whitelist, etc.), see [mc-settings.md](mc-settings.md).
+For command-based equivalents that write permanent changes, see [Commands explored for Tekkit Classic / Towny restore](../commands.md). <br>
+Player-facing commands are in [Player commands (non-OP)](../player-commands.md). <br>
+For `server.properties` options (world basename, port, whitelist, etc.), see [Minecraft server.properties](mc-settings.md).
 
 After editing any of these files, reload the plugin or restart the server.
 
 ## Compatible plugin versions
 
 Versions below are the latest known-compatible builds for each era (or the exact version already determined for this restore). <br>
-PermissionsEx is the recommended permissions plugin for 1.2.5 (see [permissionsex.md](permissionsex.md)). GroupManager is an optional alternative (2.9.2 is no longer distributed).
+PermissionsEx is the recommended permissions plugin for 1.2.5 (see [PermissionsEx setup (Tekkit Classic / Minecraft 1.2.5)](permissionsex.md)). GroupManager is an optional alternative (2.9.2 is no longer distributed).
 
 ### 1.2.5 (such as Tekkit Classic)
 
@@ -23,8 +23,8 @@ PermissionsEx is the recommended permissions plugin for 1.2.5 (see [permissionse
 | Dynmap | 0.40 (or 0.38–0.60) | Compatible with 1.2.5. |
 | AutoMessage | 1.5 | Explicitly for CB 1.2.5-R4.0. Preferred over ZavAutoMessager. |
 | ObuShutTheHellUp | 0.4 | Log filter for CB 1.2.5. Useful for suppressing BuildCraft quarry NPE spam. |
-| Essentials + PermissionsEx | Essentials 2.9.2 (Tekkit build) | PermissionsEx 1.19.3 is recommended; see [permissionsex.md](permissionsex.md). GroupManager is an optional alternative (2.9.2 is no longer distributed; can be compiled). |
-| Citizens | 1.2 (1.x series) | NPC plugin compatible with 1.2.5. Intercepts short `/t` alias. See [../commands.md](../commands.md). |
+| Essentials + PermissionsEx | Essentials 2.9.2 (Tekkit build) | PermissionsEx 1.19.3 is recommended; see [PermissionsEx setup (Tekkit Classic / Minecraft 1.2.5)](permissionsex.md). GroupManager is an optional alternative (2.9.2 is no longer distributed; can be compiled). |
+| Citizens | 1.2 (1.x series) | NPC plugin compatible with 1.2.5. Intercepts short `/t` alias. See [Commands explored for Tekkit Classic / Towny restore](../commands.md). |
 
 ### 1.5.2 (such as Blightfall or Hexxit)
 
@@ -67,7 +67,7 @@ message-lists:
 ```
 
 After editing, restart or run `/am reload` if the command is available. <br>
-There is no command to change individual messages; edit the file and reload. See the AutoMessage section of [../commands.md](../commands.md) for the reload command.
+There is no command to change individual messages; edit the file and reload. See the AutoMessage section of [Commands explored for Tekkit Classic / Towny restore](../commands.md) for the reload command.
 
 ### ZavAutoMessager
 
@@ -163,15 +163,15 @@ The Jobs plugin (phrstbrn version for Bukkit 1.2.5) stores player progress in a 
 Job definitions live in `plugins/Jobs/jobConfig.yml`. <br>
 General options (storage method, save interval, max jobs per player, etc.) are in `plugins/Jobs/generalConfig.yml`.
 
-After editing `jobConfig.yml` or `generalConfig.yml`, run `/jobs reload` (see [../commands.md](../commands.md)). <br>
+After editing `jobConfig.yml` or `generalConfig.yml`, run `/jobs reload` (see [Commands explored for Tekkit Classic / Towny restore](../commands.md)). <br>
 Manually editing the SQLite file is possible but should be followed by `/jobs reload` (or a restart) so the in-memory cache is refreshed. Prefer stopping the server for database edits to avoid the plugin overwriting changes on its next save. <br>
-Job definitions and general options are file-based; there are no commands that rewrite `jobConfig.yml` or `generalConfig.yml`. Player and admin commands (employ, fire, grantxp, etc.) are in [../commands.md](../commands.md) and [../player-commands.md](../player-commands.md).
+Job definitions and general options are file-based; there are no commands that rewrite `jobConfig.yml` or `generalConfig.yml`. Player and admin commands (employ, fire, grantxp, etc.) are in [Commands explored for Tekkit Classic / Towny restore](../commands.md) and [Player commands (non-OP)](../player-commands.md).
 
 ## Towny
 
 Towny 0.82 stores most global options in `plugins/Towny/settings/config.yml`. <br>
 Per-world options live in `plugins/Towny/data/worlds/<world>.txt` (one file per world, including nether and end). <br>
-The `new_world_settings` section in `config.yml` only applies to worlds that are detected for the first time. Existing worlds must be changed in their `.txt` files (or via the commands in [../commands.md](../commands.md)).
+The `new_world_settings` section in `config.yml` only applies to worlds that are detected for the first time. Existing worlds must be changed in their `.txt` files (or via the commands in [Commands explored for Tekkit Classic / Towny restore](../commands.md)).
 
 ### `plugins/Towny/settings/config.yml`
 
@@ -209,8 +209,8 @@ These override the new-world defaults for that specific world. Edit every world 
 | `unclaimedZoneItemUse` | Whether non-residents may use items (buckets, etc.) in the wilderness. |
 | `unclaimedZoneName` | Display name for wilderness (cosmetic). |
 
-**Note:** The per-world toggles above (`usingPlotManagementRevert`, wilderness build/destroy/switch) can also be changed with commands that write the same values permanently. See the Towny section of [../commands.md](../commands.md). <br>
-After editing `config.yml` or any world `.txt` file, run `/ta reload` (or `/townyadmin reload`). `/towny reload` does nothing. Many of the same values can be set with Towny admin commands; see the Towny section of [../commands.md](../commands.md).
+**Note:** The per-world toggles above (`usingPlotManagementRevert`, wilderness build/destroy/switch) can also be changed with commands that write the same values permanently. See the Towny section of [Commands explored for Tekkit Classic / Towny restore](../commands.md). <br>
+After editing `config.yml` or any world `.txt` file, run `/ta reload` (or `/townyadmin reload`). `/towny reload` does nothing. Many of the same values can be set with Towny admin commands; see the Towny section of [Commands explored for Tekkit Classic / Towny restore](../commands.md).
 
 ## Dynmap
 
@@ -222,8 +222,8 @@ Main file: `plugins/dynmap/configuration.txt`.
 | `webserver-bindaddress` | Interface to bind (usually `0.0.0.0`). |
 | `disable-webserver` | Set to true to turn the web map off entirely. |
 
-After changing the port, restart the Minecraft server so the new value is picked up, and ensure the matching allocation is assigned in Pterodactyl (see [../dynmap.md](../dynmap.md)). The Minecraft listen port itself is set in `server.properties` — see [mc-settings.md](mc-settings.md). <br>
-Other Dynmap settings can often be reloaded with `/dynmap reload`. There is no command that changes the webserver port; edit the file and restart. See the Dynmap section of [../commands.md](../commands.md) and [../dynmap.md](../dynmap.md).
+After changing the port, restart the Minecraft server so the new value is picked up, and ensure the matching allocation is assigned in Pterodactyl (see [Dynmap live map](../dynmap.md)). The Minecraft listen port itself is set in `server.properties` — see [Minecraft server.properties](mc-settings.md). <br>
+Other Dynmap settings can often be reloaded with `/dynmap reload`. There is no command that changes the webserver port; edit the file and restart. See the Dynmap section of [Commands explored for Tekkit Classic / Towny restore](../commands.md) and [Dynmap live map](../dynmap.md).
 
 ### Dynmap-Towny
 
@@ -234,7 +234,7 @@ update:
   period: 300   # seconds between automatic overlay refreshes (default 5 minutes)
 ```
 
-There is no dedicated reload command for Dynmap-Towny. Changes take effect after `/dynmap reload` (or a server restart). See also the Dynmap section of [../commands.md](../commands.md) and [../dynmap.md](../dynmap.md).
+There is no dedicated reload command for Dynmap-Towny. Changes take effect after `/dynmap reload` (or a server restart). See also the Dynmap section of [Commands explored for Tekkit Classic / Towny restore](../commands.md) and [Dynmap live map](../dynmap.md).
 
 ## ZavAutoMessager
 
@@ -249,12 +249,12 @@ Main file: `plugins/ZavAutoMessager/config.yml`.
 | `messageinrandomorder` | Whether to pick messages randomly instead of in sequence. |
 | `wordwrap` | Whether long messages are wrapped. Custom line breaks need this false. |
 
-Reload with `/automessager reload` (see [../commands.md](../commands.md)).
+Reload with `/automessager reload` (see [Commands explored for Tekkit Classic / Towny restore](../commands.md)).
 
 ## WorldGuard / Lockette
 
 These plugins were used mainly through commands and signs rather than yml edits in this restore. <br>
-WorldGuard regions are stored in their own region files and are managed with the commands in [../commands.md](../commands.md). There is no single config reload that replaces the region commands. <br>
+WorldGuard regions are stored in their own region files and are managed with the commands in [Commands explored for Tekkit Classic / Towny restore](../commands.md). There is no single config reload that replaces the region commands. <br>
 Lockette protection is per-chest via signs; there is no central yml that lists protected chests and no reload command for individual locks.
 
 ## PermissionsEx
@@ -263,8 +263,8 @@ PermissionsEx is the recommended permissions plugin for Tekkit Classic / Bukkit 
 It lets you define groups (ranks) and assign players to them. Each group has a list of permission nodes. Players inherit the permissions of their primary group (and any groups it inherits). <br>
 This is how moderators, builders, and other roles are created without giving full operator status.
 
-Install and the basic `permissions.yml` layout are in [permissionsex.md](permissionsex.md). Use PermissionsEx 1.19.3 (later 1.22/1.23 builds are not compatible with 1.2.5). <br>
-All commands (assigning groups, adding/removing nodes, reload, etc.) are documented in [../commands.md](../commands.md).
+Install and the basic `permissions.yml` layout are in [PermissionsEx setup (Tekkit Classic / Minecraft 1.2.5)](permissionsex.md). Use PermissionsEx 1.19.3 (later 1.22/1.23 builds are not compatible with 1.2.5). <br>
+All commands (assigning groups, adding/removing nodes, reload, etc.) are documented in [Commands explored for Tekkit Classic / Towny restore](../commands.md).
 
 ### Typical groups
 
@@ -281,7 +281,7 @@ You can rename or add groups. Everything lives in one file:
 
 (The root-directory `permissions.yml` is Bukkit’s own file; PermissionsEx ignores it.)
 
-After editing `permissions.yml` by hand, run `/pex reload` (see [../commands.md](../commands.md)).
+After editing `permissions.yml` by hand, run `/pex reload` (see [Commands explored for Tekkit Classic / Towny restore](../commands.md)).
 
 ### GroupManager (alternative)
 
@@ -348,9 +348,9 @@ The same three nodes (and the removal of `essentials.sethome`) apply. Difference
 - Reload with `/manload` instead of `/pex reload`.
 - The group is usually named **Default**, and the nodes are stored in `plugins/GroupManager/worlds/<world>/groups.yml` (not `plugins/PermissionsEx/permissions.yml`).
 
-See [permissionsex.md](permissionsex.md) for the PermissionsEx install and basic group layout.
+See [PermissionsEx setup (Tekkit Classic / Minecraft 1.2.5)](permissionsex.md) for the PermissionsEx install and basic group layout.
 
-Player-facing commands for this are listed in [../player-commands.md](../player-commands.md).
+Player-facing commands for this are listed in [Player commands (non-OP)](../player-commands.md).
 
 ## Essentials Protect (blacklist, fire, lava, TNT)
 
@@ -407,13 +407,13 @@ Related toggles in the same section:
 - `flint-fire: true` can affect flint-and-steel behavior.
 
 After editing, run `/ess reload` or restart. These settings are independent of the Towny world `.txt` `firespread` flag and of WorldGuard’s global config. <br>
-There are no Essentials commands that rewrite the blacklist or prevent.* values; edit the file and reload. See the Essentials section of [../commands.md](../commands.md) for other admin commands.
+There are no Essentials commands that rewrite the blacklist or prevent.* values; edit the file and reload. See the Essentials section of [Commands explored for Tekkit Classic / Towny restore](../commands.md) for other admin commands.
 
 ## Fabric (such as Tekxit 4)
 
 On Fabric servers (Tekxit 4 is Minecraft 1.19.2 Fabric) there is no Bukkit `plugins` folder. Mods go in the `mods/` directory. <br>
-First-time group and permission setup is in [LuckPerms.md](LuckPerms.md). <br>
-Everyday player and moderator commands are in [../player-commands.md](../player-commands.md) and [../commands.md](../commands.md).
+First-time group and permission setup is in [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md). <br>
+Everyday player and moderator commands are in [Player commands (non-OP)](../player-commands.md) and [Commands explored for Tekkit Classic / Towny restore](../commands.md).
 
 ### LuckPerms
 
@@ -423,7 +423,7 @@ Everyday player and moderator commands are in [../player-commands.md](../player-
 2. Place it in the server’s `mods/` folder.
 3. Restart the server.
 
-LuckPerms changes (groups, permissions, prefixes) are done with commands and take effect immediately (or after `/lp sync`). There is no config file that must be edited for normal group setup. See [LuckPerms.md](LuckPerms.md) and the LuckPerms section of [../commands.md](../commands.md).
+LuckPerms changes (groups, permissions, prefixes) are done with commands and take effect immediately (or after `/lp sync`). There is no config file that must be edited for normal group setup. See [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md) and the LuckPerms section of [Commands explored for Tekkit Classic / Towny restore](../commands.md).
 
 ### Essential Permissions
 
@@ -440,7 +440,7 @@ After install, grant the spawn-protection bypass to the member group (higher gro
 lp group member permission set minecraft.bypass.spawn-protection true
 ```
 
-There is no config file to edit and no reload command. Permission grants are done with LuckPerms commands (see [LuckPerms.md](LuckPerms.md) and [../commands.md](../commands.md)).
+There is no config file to edit and no reload command. Permission grants are done with LuckPerms commands (see [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md) and [Commands explored for Tekkit Classic / Towny restore](../commands.md)).
 
 ### Essential Commands (TPA)
 
@@ -455,7 +455,7 @@ Server-side mod that adds `/tpa`, `/tpahere`, `/tpaccept`, and `/tpdeny`.
    use_permissions_api=true
    ```
 5. Restart again (or run `/essentialcommands config reload`). <br>
-There is no command that sets `use_permissions_api`; edit the properties file and reload. Permission grants are done with LuckPerms commands (see [LuckPerms.md](LuckPerms.md) and [../commands.md](../commands.md)).
+There is no command that sets `use_permissions_api`; edit the properties file and reload. Permission grants are done with LuckPerms commands (see [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md) and [Commands explored for Tekkit Classic / Towny restore](../commands.md)).
 
 Grant the commands to the member group (higher groups inherit them).
 Guests (default group) can accept or deny but cannot start a request:
@@ -472,7 +472,7 @@ lp group default permission set essentialcommands.tpdeny true
 
 ### StyledChat prefixes
 
-The `%luckperms:prefix%` placeholder requires the LuckPerms Fabric PlaceholderAPI Hook. For Minecraft 1.19.2 the official CI no longer serves the old build; a working copy is available from the personal archive at https://keesmand.dev/minecraft/downloads/placeholder-hook/ (Arno Keesman, author of the common StyledChat + LuckPerms guides). Place the jar in the mods folder and restart. An alternative that needs no extra jar is documented in [LuckPerms.md](LuckPerms.md#chat-prefixes).
+The `%luckperms:prefix%` placeholder requires the LuckPerms Fabric PlaceholderAPI Hook. For Minecraft 1.19.2 the official CI no longer serves the old build; a working copy is available from the personal archive at https://keesmand.dev/minecraft/downloads/placeholder-hook/ (Arno Keesman, author of the common StyledChat + LuckPerms guides). Place the jar in the mods folder and restart. An alternative that needs no extra jar is documented in [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md#chat-prefixes).
 
 
 Edit `config/styled-chat.json` so the default style uses the LuckPerms prefix:
@@ -509,11 +509,11 @@ spawn-protection=4096
 This is a square of 4096 blocks in each direction from the world spawn point (total size 8193 × 8193 blocks). <br>
 The server only reads this value at startup; a restart is required after changing it. There is no in-game command that changes `spawn-protection`. <br>
 Operators always bypass it. With Essential Permissions installed, the `minecraft.bypass.spawn-protection` permission (granted to `member` above) also bypasses it for non-operators. <br>
-Guests (the default group) cannot build inside this radius. See [mc-settings.md](mc-settings.md) for other `server.properties` options.
+Guests (the default group) cannot build inside this radius. See [Minecraft server.properties](mc-settings.md) for other `server.properties` options.
 
 ### Oh My, Meteors!
 
-Tekxit 4 includes Oh My, Meteors! (Fabric 1.19.2 build). Full player notes are in [../Oh-My-Meteors.md](../Oh-My-Meteors.md). <br>
+Tekxit 4 includes Oh My, Meteors! (Fabric 1.19.2 build). Full player notes are in [Oh My, Meteors! (Tekxit 4)](../Oh-My-Meteors.md). <br>
 Config file: `config/ohmymeteors/ohmymeteors_config.yml`. After editing, run `/omm config reload` (or restart).
 
 Recommended settings to stop block destruction while still generating Meteoric Rock structures (and therefore Meteoric Chunks):
@@ -533,19 +533,19 @@ scatter_meteor_structure:true
 
 Do **not** use `/omm config preset no_griefing` if you want the ore. That preset also sets `meteor_structure:false` and removes the structures. <br>
 There is no in-game command that sets these individual options; edit the file and reload with `/omm config reload`. <br>
-Optional: set `only_replace_air:true` so structures prefer air, or lower `explosion_power_multiplier` for milder impacts. Claims (including OpenPAC) can also block meteors in protected areas. Full notes are in [../Oh-My-Meteors.md](../Oh-My-Meteors.md).
+Optional: set `only_replace_air:true` so structures prefer air, or lower `explosion_power_multiplier` for milder impacts. Claims (including OpenPAC) can also block meteors in protected areas. Full notes are in [Oh My, Meteors! (Tekxit 4)](../Oh-My-Meteors.md).
 
 ## Open Parties and Claims
 
 ### OpenPAC 0.33.0
 
-OpenPAC settings shown below are applied with commands (there is no config file to edit for these options). Changes take effect immediately. See the OpenPAC section of [../commands.md](../commands.md) and [../player-commands.md](../player-commands.md).
+OpenPAC settings shown below are applied with commands (there is no config file to edit for these options). Changes take effect immediately. See the OpenPAC section of [Commands explored for Tekkit Classic / Towny restore](../commands.md) and [Player commands (non-OP)](../player-commands.md).
 
 
 (This section assumes you have installed LuckPerms)
 
 Tekxit 4 includes Open Parties and Claims 0.33.0. Commands use the short form `/oclaims` and `/oparties`. <br>
-First-time group and permission setup is in [LuckPerms.md](LuckPerms.md).
+First-time group and permission setup is in [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md).
 
 To protect the spawn build itself (separate from the large vanilla radius), claim a 64-block radius as a server claim:
 
@@ -563,7 +563,7 @@ Only the builder group (and groups that inherit from it, such as moderator) can 
 lp group builder permission set xaero.pac_claims_admin_mode true
 ```
 
-Builders then run `/oclaims admin-mode` once per login. The player-facing toggle is in [../player-commands.md](../player-commands.md).
+Builders then run `/oclaims admin-mode` once per login. The player-facing toggle is in [Player commands (non-OP)](../player-commands.md).
 
 ### Allow doors and pressure plates in the spawn claim
 

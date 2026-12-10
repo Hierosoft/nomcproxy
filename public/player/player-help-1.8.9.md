@@ -1,12 +1,12 @@
 # Player help: Minecraft 1.8.9
 
 Short notes on unique aspects of Minecraft 1.8.9 that affect everyday play. <br>
-This is a version-specific supplement to the main [player-help.md](player-help.md). <br>
+This is a version-specific supplement to the main [Player help](player-help.md). <br>
 For full details follow the wiki links. This page is not a complete guide.
 
 1.8.9 is popular for PvP because it is the last version before the Combat Update (1.9) introduced attack cooldowns, shields, and other changes. <br>
 Many core mechanics (build height still 256, classic ore distribution, fences/gates) overlap with earlier versions. <br>
-See [player-help-1.2.5.md](player-help-1.2.5.md), [player-help-1.5.2.md](player-help-1.5.2.md), and [player-help-1.7.10.md](player-help-1.7.10.md) for overlapping sections.
+See [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md), [Player help: Minecraft 1.5.2, Hexxit, and Blightfall](player-help-1.5.2.md), and [Player help: Minecraft 1.7.10](player-help-1.7.10.md) for overlapping sections.
 
 ## Combat (pre-1.9)
 
@@ -51,7 +51,7 @@ Lava lakes common below ~Y=10. Check F3 for exact Y.
 
 Full changelog: [Java Edition 1.8 – Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_1.8).
 
-For server-specific commands see [player-commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
+For server-specific commands see [Player commands (non-OP)](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
 
 ## Screenshots
 

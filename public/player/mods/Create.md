@@ -33,7 +33,7 @@ Shaped (2×2 checkerboard works; shown here as a 3×3 with the extras empty):
 
 Andesite Alloy is used for shafts, cogwheels, and andesite casing (the casing that turns many machines into Create machines). <br>
 Zinc ore is the main new underground resource. It is used for brass (copper + zinc) and can substitute for iron nuggets in Andesite Alloy. <br>
-Vanilla iron, copper, and andesite are the other early materials. See the vanilla ore chart in [player-help-1.19.2.md](player-help-1.19.2.md).
+Vanilla iron, copper, and andesite are the other early materials. See the vanilla ore chart in [Player help: Minecraft 1.19.2](player-help-1.19.2.md).
 
 ## Core machines
 
@@ -55,7 +55,7 @@ Higher tiers use brass (copper + zinc, heated) for more advanced components.
 Create does not add a large set of new underground ores. It mainly processes vanilla materials and materials from other mods. <br>
 It sits alongside [Tech Reborn](Tech-Reborn.md) (EU-style machines and ores), [Industrial Revolution](Industrial-Revolution.md) (LF machines and utility automation), and [Alloy Forgery](Alloy-Forgery.md) (multiblock ore doubling). Create is the visible, kinetic alternative when you want moving factories instead of box machines. <br>
 Resource extraction can also use Create drills, Tech Reborn machines, Industrial Revolution mining rigs, fabric-quarry, or ComputerCraft turtles. <br>
-For digital storage and autocrafting see [Applied-Energistics-2.md](Applied-Energistics-2.md). For Meteoric materials see [Oh-My-Meteors.md](Oh-My-Meteors.md).
+For digital storage and autocrafting see [Applied Energistics 2 (Tekxit 4)](Applied-Energistics-2.md). For Meteoric materials see [Oh My, Meteors! (Tekxit 4)](Oh-My-Meteors.md).
 
 There is no single “reload” command that rewrites Create recipes; most behavior is data-driven. Check EMI/REI for the exact recipes in the pack.
 

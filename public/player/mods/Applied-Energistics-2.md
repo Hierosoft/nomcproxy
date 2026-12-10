@@ -12,7 +12,7 @@ AE2 meteorites are **generated with the world**. They are not falling objects an
 They appear as surface or underground craters of **Sky Stone**. They are generally larger and more structured than the impact craters from [Oh My, Meteors!](Oh-My-Meteors.md). <br>
 Do not confuse the two:
 - **AE2 meteorites** — already present when the chunk generates. Made of Sky Stone. Contain budding certus, certus clusters/buds, and a Mysterious Cube (or older-style Sky Stone Chest). Source of certus and the Inscriber presses. <br>
-- **Oh My, Meteors! craters** — form when a meteor falls from the sky after the world exists. Contain Meteoric Rock. Can be destructive depending on config. See [Oh-My-Meteors.md](Oh-My-Meteors.md).
+- **Oh My, Meteors! craters** — form when a meteor falls from the sky after the world exists. Contain Meteoric Rock. Can be destructive depending on config. See [Oh My, Meteors! (Tekxit 4)](Oh-My-Meteors.md).
 
 AE2 meteorites are the only natural source of Sky Stone.
 
@@ -46,5 +46,5 @@ Growth is slow by default. Place **Growth Accelerators** next to the budding blo
 - **Fluix Crystal**: throw Charged Certus Quartz Crystal + Nether Quartz + Redstone Dust into water. Fluix is the foundation of ME technology. <br>
 - The four Inscriber presses (from the Mysterious Cube) are used in an Inscriber to make the processors required for higher-tier machines. Presses can later be duplicated in an Inscriber.
 
-For full machine, network, and autocrafting details see the official AE2 guide linked above. Vanilla and other mod materials (especially iron, redstone, and Nether Quartz) feed into the early AE2 path. Related mod documents for this pack include [Tech-Reborn.md](Tech-Reborn.md) and [Oh-My-Meteors.md](Oh-My-Meteors.md).
+For full machine, network, and autocrafting details see the official AE2 guide linked above. Vanilla and other mod materials (especially iron, redstone, and Nether Quartz) feed into the early AE2 path. Related mod documents for this pack include [Tech Reborn (Tekxit 4)](Tech-Reborn.md) and [Oh My, Meteors! (Tekxit 4)](Oh-My-Meteors.md).
 

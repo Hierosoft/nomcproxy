@@ -1,7 +1,7 @@
 # Player help: Minecraft 1.19.2
 
 Short notes on unique aspects of Minecraft 1.19.2 that affect everyday play. <br>
-This is a version-specific supplement to the main [player-help.md](player-help.md). <br>
+This is a version-specific supplement to the main [Player help](player-help.md). <br>
 For full details follow the wiki links. This page is not a complete guide.
 
 1.19.2 is used by Tekxit 4. It includes the Caves & Cliffs height changes, the Nether Update, the Wild Update, and modern combat. <br>
@@ -15,13 +15,13 @@ Surface biomes were reworked for more variety. Mangrove Swamps, frogs, and relat
 The Nether has the 1.16 biomes and generation. The End has outer islands, end cities, and chorus plants (from 1.9).
 
 Ore distribution is completely different from classic versions (copper, deepslate variants, new ranges tied to the taller world). <br>
-See the mining chart below, or [Ore – Minecraft Wiki](https://minecraft.wiki/w/Ore) for full generation details (applies to 1.19). Classic ranges are in [player-help-1.2.5.md](player-help-1.2.5.md).
+See the mining chart below, or [Ore – Minecraft Wiki](https://minecraft.wiki/w/Ore) for full generation details (applies to 1.19). Classic ranges are in [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md).
 
 ## Mining chart (vanilla ores)
 
 Y levels are the height coordinate (press F3; the middle number). Sea level is Y=63. Overworld bottom is Y=-64 (bedrock). <br>
 Deepslate variants of most ores generate at lower Y levels within their range. Vein sizes and exact density follow vanilla generation rules. <br>
-For mod-added ores (Tech Reborn, etc.) see [Tekxit-4.md](Tekxit-4.md).
+For mod-added ores (Tech Reborn, etc.) see [Tekxit 4 (Official)](Tekxit-4.md).
 
 ### Overworld
 
@@ -45,7 +45,7 @@ Ancient Debris (for netherite) generates Y 8–119, most common ~Y 15–16 (need
 
 Modern combat (since 1.9): attack cooldown based on weapon attack speed. Spam-clicking deals reduced damage. <br>
 Off-hand slot. Shields block. Swords have sweep attacks. Axes are stronger vs shields. <br>
-This is very different from the click-based combat in 1.8.9 and earlier. See [player-help-1.8.9.md](player-help-1.8.9.md) for the old system.
+This is very different from the click-based combat in 1.8.9 and earlier. See [Player help: Minecraft 1.8.9](player-help-1.8.9.md) for the old system.
 
 ## Other notable systems
 
@@ -60,11 +60,11 @@ Full changelogs: [Java Edition 1.16](https://minecraft.wiki/w/Java_Edition_1.16)
 ## Tekxit 4
 
 Tekxit 4 is a Fabric modpack on 1.19.2 that mixes tech and adventure. <br>
-See also [Tekxit-4.md](Tekxit-4.md) and [Tekxit-4-for-classic-players.md](Tekxit-4-for-classic-players.md).
+See also [Tekxit 4 (Official)](Tekxit-4.md) and [Tekxit 4 for Classic Tekkit / Hexxit Players](Tekxit-4-for-classic-players.md).
 
 ### Additions / changes / removals vs Tekkit Classic
 
-Tekkit Classic is 1.2.5 with IC2, BuildCraft, EE2, RedPower, etc. (see [player-help-1.2.5.md](player-help-1.2.5.md)). <br>
+Tekkit Classic is 1.2.5 with IC2, BuildCraft, EE2, RedPower, etc. (see [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md)). <br>
 Tekxit 4 replaces almost everything with modern equivalents on a much newer vanilla base.
 
 | Classic Tekkit | Tekxit 4 | Notes |
@@ -81,7 +81,7 @@ World generation, height, combat, and recipes are the modern 1.19.2 versions (se
 
 ### Additions / changes / removals vs Hexxit
 
-Hexxit is a 1.5.2 adventure/RPG pack (see [player-help-1.5.2.md](player-help-1.5.2.md)). <br>
+Hexxit is a 1.5.2 adventure/RPG pack (see [Player help: Minecraft 1.5.2, Hexxit, and Blightfall](player-help-1.5.2.md)). <br>
 Tekxit 4 keeps the exploration spirit with many new dimensions and bosses while adding tech.
 
 | Hexxit (1.5.2) | Tekxit 4 | Notes |
@@ -97,7 +97,7 @@ Both emphasize exploration over pure tech, but Tekxit 4 is on modern vanilla wit
 Pack site: https://tekxit.lol/ <br>
 Public mod list: https://docs.getgrist.com/rBtpTVAH7bTY/Tekxit
 
-For server-specific commands see [player-commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
+For server-specific commands see [Player commands (non-OP)](https://github.com/Hierosoft/nomcproxy/blob/main/player-commands.md).
 
 ## Screenshots
 

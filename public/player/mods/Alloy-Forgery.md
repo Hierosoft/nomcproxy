@@ -48,8 +48,8 @@ Fuel is consumed per tick while the forge is running. Higher-tier forges burn mo
 ## Steel and manganese (Tekxit 4)
 
 Alloy Forgery itself includes simple steel recipes (iron + coal, iron ore + coal ore, or raw iron + coal) that prefer `techreborn:steel_ingot` when Tech Reborn is present. These do **not** use manganese. <br>
-Mythic Metals adds its own Alloy Forge recipes that **do** use manganese to make Mythic Metals steel and durasteel. See [Mythic-Metals.md](Mythic-Metals.md). <br>
-Epic Knights steel is made by blasting iron and does not use an Alloy Forge or manganese. See [Epic-Knights.md](Epic-Knights.md).
+Mythic Metals adds its own Alloy Forge recipes that **do** use manganese to make Mythic Metals steel and durasteel. See [Mythic Metals (Tekxit 4)](Mythic-Metals.md). <br>
+Epic Knights steel is made by blasting iron and does not use an Alloy Forge or manganese. See [Epic Knights (Tekxit 4)](Epic-Knights.md).
 
 
 Alloy Forgery is the main way to get extra ingots from vanilla ores and from [Tech Reborn](Tech-Reborn.md) materials. <br>
@@ -59,8 +59,8 @@ Typical early yields (check EMI/REI for the exact numbers in your pack):
 - Raw iron, raw copper, and ore blocks → 3 ingots (higher tiers may improve this further). <br>
 - Diamond, emerald, lapis, and redstone ores can be processed without the usual losses. <br>
 
-It does not add new ores of its own. Ores come from vanilla generation (see [player-help-1.19.2.md](player-help-1.19.2.md)) and from Tech Reborn. <br>
+It does not add new ores of its own. Ores come from vanilla generation (see [Player help: Minecraft 1.19.2](player-help-1.19.2.md)) and from Tech Reborn. <br>
 Meteoric Chunks from [Oh My, Meteors!](Oh-My-Meteors.md) can be processed into raw iron (high yield) or used for Meteoric Alloy; the forge is one of the machines that can handle related processing once you have the materials.
 
-For kinetic factories (shafts, mixers, presses) see [Create.md](Create.md). For LF machines and utility automation see [Industrial-Revolution.md](Industrial-Revolution.md). For full machine networks, autocrafting, and storage see [Applied-Energistics-2.md](Applied-Energistics-2.md). For medieval gear that uses iron (and steel from a blast furnace) see [Epic-Knights.md](Epic-Knights.md). For manganese ore and the steel that requires it see [Mythic-Metals.md](Mythic-Metals.md).
+For kinetic factories (shafts, mixers, presses) see [Create (Tekxit 4)](Create.md). For LF machines and utility automation see [Industrial Revolution (Tekxit 4)](Industrial-Revolution.md). For full machine networks, autocrafting, and storage see [Applied Energistics 2 (Tekxit 4)](Applied-Energistics-2.md). For medieval gear that uses iron (and steel from a blast furnace) see [Epic Knights (Tekxit 4)](Epic-Knights.md). For manganese ore and the steel that requires it see [Mythic Metals (Tekxit 4)](Mythic-Metals.md).
 

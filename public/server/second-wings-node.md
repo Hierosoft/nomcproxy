@@ -144,7 +144,7 @@ Admin → Servers → New Server:
 - Skip egg install script
 - Do not start on install
 
-Startup command and variables are the same as in [Tekxit-4-Server.md](Tekxit-4-Server.md).
+Startup command and variables are the same as in [Tekxit 4 (Official) Pterodactyl install](Tekxit-4-Server.md).
 
 ## 8. Restore existing files
 

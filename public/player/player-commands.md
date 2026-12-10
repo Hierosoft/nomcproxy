@@ -3,12 +3,12 @@
 Commands available to regular players. <br>
 Placeholders use `<angle brackets>`.
 
-Admin / OP commands are in [commands.md](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
-Setup and plugin settings are in [install-on-target-only/settings-files.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md).
+Admin / OP commands are in [Commands explored for Tekkit Classic / Towny restore](https://github.com/Hierosoft/nomcproxy/blob/main/commands.md). <br>
+Setup and plugin settings are in [Plugin configuration files](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md).
 
 ## Fabric daily use (Tekxit 4)
 
-These commands assume the server owner has finished the setup in [install-on-target-only/settings-files.md#fabric-such-as-tekxit-4](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md#fabric-such-as-tekxit-4) and [install-on-target-only/LuckPerms.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/LuckPerms.md).
+These commands assume the server owner has finished the setup in [Plugin configuration files](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md#fabric-such-as-tekxit-4) and [LuckPerms on Tekxit 4 (Fabric 1.19.2)](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/LuckPerms.md).
 
 ### Member (and higher)
 
@@ -157,7 +157,7 @@ List your homes:
 ```
 
 In the Tekkit Classic / 1.2.5 Essentials version, right-clicking a bed sets only the special named home `bed`. <br>
-Plain `/home` uses the location set by `/sethome`. See the notes in [install-on-target-only/settings-files.md](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md) for how the server is configured (PermissionsEx) so that beds are the intended way to set a home.
+Plain `/home` uses the location set by `/sethome`. See the notes in [Plugin configuration files](https://github.com/Hierosoft/nomcproxy/blob/main/install-on-target-only/settings-files.md) for how the server is configured (PermissionsEx) so that beds are the intended way to set a home.
 
 ## Lockette
 

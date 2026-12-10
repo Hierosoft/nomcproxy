@@ -34,8 +34,8 @@ It requires a tier 2 or higher Alloy Forge and produces more ingots.
 ## Integration notes (Tekxit 4)
 
 - Alloy Forgery is used for the manganese → steel and manganese → durasteel recipes that ship with Mythic Metals. Those recipes are part of the mod and load when Alloy Forgery is present. <br>
-- Alloy Forgery also has its own separate steel recipes (iron + coal) that prefer Tech Reborn steel. See [Alloy-Forgery.md](Alloy-Forgery.md). <br>
-- Epic Knights has its own steel that is made by blasting iron (no manganese). See [Epic-Knights.md](Epic-Knights.md). <br>
-- Tech Reborn steel is the preferred output of the Alloy Forgery iron + coal recipes. See [Tech-Reborn.md](Tech-Reborn.md).
+- Alloy Forgery also has its own separate steel recipes (iron + coal) that prefer Tech Reborn steel. See [Alloy Forgery (Tekxit 4)](Alloy-Forgery.md). <br>
+- Epic Knights has its own steel that is made by blasting iron (no manganese). See [Epic Knights (Tekxit 4)](Epic-Knights.md). <br>
+- Tech Reborn steel is the preferred output of the Alloy Forgery iron + coal recipes. See [Tech Reborn (Tekxit 4)](Tech-Reborn.md).
 
 Manganese is not required for Epic Knights steel or for the Alloy Forgery iron + coal steel path. It is required for Mythic Metals steel and durasteel.

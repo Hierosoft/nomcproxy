@@ -31,13 +31,13 @@ There is no steel ore, manganese ore, or other new ore added by the base Epic Kn
 ## Mining chart
 
 Epic Knights adds **no new ores**. There is no manganese ore, steel ore, or other underground generation from this mod. <br>
-All steel comes from processing vanilla iron. Iron ore ranges are in the vanilla mining chart in [player-help-1.19.2.md](player-help-1.19.2.md). <br>
+All steel comes from processing vanilla iron. Iron ore ranges are in the vanilla mining chart in [Player help: Minecraft 1.19.2](player-help-1.19.2.md). <br>
 This steel is independent of the manganese-based steel from [Mythic Metals](Mythic-Metals.md) and of the iron + coal steel path in [Alloy Forgery](Alloy-Forgery.md). <br>
 If you install the Ores and Alloys addon separately, it adds tin and silver ores (generation details are not published on the addon’s CurseForge page; check in-game or the addon’s files).
 
 | Resource | Source | Notes |
 | --- | --- | --- |
-| Iron (for steel) | Vanilla iron ore | See [player-help-1.19.2.md](player-help-1.19.2.md) mining chart. |
+| Iron (for steel) | Vanilla iron ore | See [Player help: Minecraft 1.19.2](player-help-1.19.2.md) mining chart. |
 | Steel Ingot | Blast Furnace + Iron Ingot | Primary material for the mod. |
 | Manganese / other mod ores | None in base mod | Not added by Epic Knights. |
 

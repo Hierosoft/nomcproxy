@@ -1,11 +1,11 @@
 # Player help: Minecraft 1.5.2, Hexxit, and Blightfall
 
 Short notes on differences from modern Minecraft that affect everyday play. <br>
-This is a version-specific supplement to the main [player-help.md](player-help.md). <br>
+This is a version-specific supplement to the main [Player help](player-help.md). <br>
 For full details follow the wiki links. This page is not a complete guide.
 
 Many core mechanics (build height, mining depths, fences and gates, basic XP sources before later additions) are the same as in 1.2.5. <br>
-See [player-help-1.2.5.md](player-help-1.2.5.md) for those sections. The notes below cover only what is different or pack-specific.
+See [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md) for those sections. The notes below cover only what is different or pack-specific.
 
 ## Other notable vanilla differences
 
@@ -13,7 +13,7 @@ See [player-help-1.2.5.md](player-help-1.2.5.md) for those sections. The notes b
 - Wood types are still limited (oak, spruce, birch, jungle).
 - No shields, no off-hand, no later sprint/jump or combat changes.
 - Redstone received the 1.5 “Redstone Update” (hoppers, droppers, comparators, etc.).
-- Beds set spawn point; Essentials may also create a special named “bed” home (see [player-commands.md](player-commands.md)).
+- Beds set spawn point; Essentials may also create a special named “bed” home (see [Player commands (non-OP)](player-commands.md)).
 
 Full changelog and feature history: [Java Edition 1.5 – Minecraft Wiki](https://minecraft.wiki/w/Java_Edition_1.5).
 
@@ -47,7 +47,7 @@ Blightfall is a story-driven Technic modpack and adventure map centered on survi
 Start here: [Blightfall – Technic Platform](https://www.technicpack.net/modpack/blightfall.592618). <br>
 Getting-started and quest notes: [Getting Started – Blightfall Wikia](https://blightfall.fandom.com/wiki/Getting_Started).
 
-For server-specific commands (homes, locks, Towny, etc.) see [player-commands.md](player-commands.md).
+For server-specific commands (homes, locks, Towny, etc.) see [Player commands (non-OP)](player-commands.md).
 
 ## Screenshots (Hexxit)
 

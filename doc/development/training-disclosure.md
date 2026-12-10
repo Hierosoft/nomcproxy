@@ -1733,3 +1733,7 @@ We also have to change relative links to markdown files to working hrefs that wi
 - 2026-12-09
 
 You used the word "[redacted]" in dynmap.md, but I said to never use any personally-identifiable info, especially about the private server dynamic ip or dynamic domain. Make sure that you say to never include private information, but don't even mention the word [redacted] in AGENTS.md (since I'll commit that to git) nor your directives, just clarify the general principle(s). Review all public files for such information. Then attach the latest AGENTS.md.
+
+- 2026-12-10
+
+Look over all the md files in public recursively and change the visible part of each URL if it is a filename to the title of the page to which it is pointing (nice wiki-style links with case, spacing, and any punctuation).

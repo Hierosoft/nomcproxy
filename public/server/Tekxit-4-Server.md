@@ -2,8 +2,8 @@
 
 Tekxit 4 is a Fabric modpack for Minecraft 1.19.2 (tech + adventure). <br>
 This page covers only the steps performed on the private server to install the official server pack via Pterodactyl. <br>
-Player-facing notes and high-level overview are in [../Tekxit-4.md](../Tekxit-4.md). <br>
-For players coming from classic Tekkit / Hexxit see [../Tekxit-4-for-classic-players.md](../Tekxit-4-for-classic-players.md).
+Player-facing notes and high-level overview are in [Tekxit 4 (Official)](../Tekxit-4.md). <br>
+For players coming from classic Tekkit / Hexxit see [Tekxit 4 for Classic Tekkit / Hexxit Players](../Tekxit-4-for-classic-players.md).
 
 ## Requirements
 
@@ -61,6 +61,6 @@ For players coming from classic Tekkit / Hexxit see [../Tekxit-4-for-classic-pla
   Replacing the egg’s files with the pack is the reliable method.
 - The included `ServerLinux.sh` hardcodes `-Xmx4G`; the startup command above is preferred so Pterodactyl controls memory.
 - After changes to `server.properties` or configs, restart the server.
-  See [mc-settings.md](mc-settings.md) for general `server.properties` options. <br>
-For groups and permissions see [LuckPerms.md](LuckPerms.md).
-For a second Wings node (extra machine) see [second-wings-node.md](second-wings-node.md).
+  See [Minecraft server.properties](mc-settings.md) for general `server.properties` options. <br>
+For groups and permissions see [LuckPerms on Tekxit 4 (Fabric 1.19.2)](LuckPerms.md).
+For a second Wings node (extra machine) see [Second Wings node (additional machine)](second-wings-node.md).

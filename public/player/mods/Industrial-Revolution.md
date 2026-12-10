@@ -31,7 +31,7 @@ The Mining Rig is a late-game option that mines from a void dimension using dril
 
 Industrial Revolution can add its own ores (nikolite is the main early one, used heavily in machine crafting; others include tin, lead, silver, sulfur, and tungsten depending on version). <br>
 In Tekxit 4 it primarily processes materials from vanilla and from [Tech Reborn](Tech-Reborn.md) rather than being the main source of new underground ores. <br>
-See the vanilla ore chart in [player-help-1.19.2.md](player-help-1.19.2.md) and the Tech Reborn chart in [Tech-Reborn.md](Tech-Reborn.md).
+See the vanilla ore chart in [Player help: Minecraft 1.19.2](player-help-1.19.2.md) and the Tech Reborn chart in [Tech Reborn (Tekxit 4)](Tech-Reborn.md).
 
 ## Role in Tekxit 4
 
@@ -42,7 +42,7 @@ Industrial Revolution sits next to the other tech options:
 - [Alloy Forgery](Alloy-Forgery.md) — multiblock ore doubling. <br>
 - fabric-quarry and ComputerCraft turtles — other extraction options. <br>
 
-For digital storage and autocrafting see [Applied-Energistics-2.md](Applied-Energistics-2.md). For Meteoric materials see [Oh-My-Meteors.md](Oh-My-Meteors.md).
+For digital storage and autocrafting see [Applied Energistics 2 (Tekxit 4)](Applied-Energistics-2.md). For Meteoric materials see [Oh My, Meteors! (Tekxit 4)](Oh-My-Meteors.md).
 
 There is no single reload command that rewrites Industrial Revolution recipes; most behavior is data-driven. Check EMI/REI for the exact recipes in the pack.
 

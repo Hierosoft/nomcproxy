@@ -2,7 +2,7 @@
 
 Settings the server owner may want to review in `server.properties` (Pterodactyl server root, or `/opt/minecraft/<name>` for a non-panel install). <br>
 None of the values below are required; they are options that affect how the server runs. <br>
-For plugin-specific files see [settings-files.md](settings-files.md). For in-game commands see [../commands.md](../commands.md).
+For plugin-specific files see [Plugin configuration files](settings-files.md). For in-game commands see [Commands explored for Tekkit Classic / Towny restore](../commands.md).
 
 After editing `server.properties`, restart the Minecraft server.
 
@@ -40,4 +40,4 @@ After editing `server.properties`, restart the Minecraft server.
 
 - Set `level-name` to the exact basename of the restored world folder before the first start, or the server will generate a new empty world.
 - Player data lives in `<level-name>/players/` (or `playerdata/` on newer versions). Renaming a `.dat` file changes which account receives that inventory.
-- Plugin data (Towny, WorldGuard, etc.) is under `plugins/` and is independent of `level-name`, but Towny world files are named after the world folder. See [settings-files.md](settings-files.md).
+- Plugin data (Towny, WorldGuard, etc.) is under `plugins/` and is independent of `level-name`, but Towny world files are named after the world folder. See [Plugin configuration files](settings-files.md).

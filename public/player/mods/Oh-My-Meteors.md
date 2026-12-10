@@ -5,7 +5,7 @@ Meteors fall from the sky, explode on impact, and leave craters with useful reso
 Official page: [CurseForge – Oh My, Meteors!](https://www.curseforge.com/minecraft/mc-mods/ohmymeteors). <br>
 GitHub: [TeamChikken/OhMyMeteors](https://github.com/TeamChikken/OhMyMeteors).
 
-**Do not confuse these with AE2 meteorites.** AE2 meteorites are generated with the world (Sky Stone craters, not falling events) and are covered in [Applied-Energistics-2.md](Applied-Energistics-2.md).
+**Do not confuse these with AE2 meteorites.** AE2 meteorites are generated with the world (Sky Stone craters, not falling events) and are covered in [Applied Energistics 2 (Tekxit 4)](Applied-Energistics-2.md).
 
 The version used in Tekxit 4 is the Fabric 1.19.2 build (updated through about 1.5.x in pack changelogs). <br>
 The pack configures it for less frequent spawns, less griefing, a larger meteor shield range, and spawns a little further from the player than the mod defaults. Exact numbers can still change with pack updates; check the in-game config or server files if needed.
@@ -81,7 +81,7 @@ What the preset changes (based on the mod’s config options and preset descript
 **Important:** Meteoric Rock (and therefore Meteoric Chunks / the resource benefit) comes from the structure that is placed in the crater after impact. Turning the structure off removes the ore/resource benefit. The no_griefing preset is a pure “no destruction, no loot” mode. <br>
 If you want less destruction but still want the resources, do **not** use the full preset. Instead set only `meteor_griefing:false` (and leave `meteor_structure:true`), or use `only_replace_air:true` so structures prefer air. Explosion power can also be reduced with `explosion_power_multiplier` / modifier. Claims (including OPAC) can additionally block meteors in protected areas. <br>
 `spawn_fire_with_meteor` is independent: even with griefing off, if it is `true` the mod still places fire on impact, and that fire can spread and burn flammable blocks. Set `spawn_fire_with_meteor:false` to stop fire as well. <br>
-Exact lines and notes for the server owner are in [install-on-target-only/settings-files.md](install-on-target-only/settings-files.md#oh-my-meteors).
+Exact lines and notes for the server owner are in [Plugin configuration files](install-on-target-only/settings-files.md#oh-my-meteors).
 
 ## Why some craters have no Meteoric Rock
 
