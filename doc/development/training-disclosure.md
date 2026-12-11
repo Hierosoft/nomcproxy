@@ -1807,3 +1807,7 @@ For clarity, in any forge/furnace device, make a second row in the table with al
 - 2026-12-10
 
 I said "For flint use https://www.unicode.org/emoji/charts/full-emoji-list.html#1faa8 (not tinted)." but you are still using some different one in player help 1.2.5.
+
+- 2026-12-10
+
+For cobbled blocks (not more solid-looking blocks like metal etc) instead of the box I wanted to use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9ca (still tinted though) (any cobble/cobbled block-style item, not other block-style items) but on player help 1.2.5 you are using the box for Cobblestone.
