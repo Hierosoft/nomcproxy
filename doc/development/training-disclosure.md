@@ -1762,3 +1762,5 @@ Use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9f6 for string. 
 - https://www.unicode.org/emoji/charts/full-emoji-list.html#2601 for any dust/powder pile such as Covalence Dust types
 - https://www.unicode.org/emoji/charts/full-emoji-list.html#1f4e6 for any block, such as nether brick block
 And any others as appropriate (tinted as appropriate for each variant; but if there is a more clear image like yarn for string, use the yarn since the foreground details in the normal image are helpful). Add this policy to AGENTS.md.
+
+We need to decrease the font size of the emojis by about 15% so they don't get cut off. Also, somehow we are tinting the background of the silohuette instead--We end up with a colored square with a black item on it. Look at the original code (that allegedly works) again: https://www.bram.us/2016/10/06/emoji-silhouettes-and-emoji-outlines-with-css/.

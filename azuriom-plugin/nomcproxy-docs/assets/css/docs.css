@@ -42,13 +42,13 @@
 }
 
 /* Inner box is 4rem x 4rem excluding the 3px border (content-box).
-   font-size matches so most emoji fill the slot; some will touch the walls. */
+   Glyphs are about 15% smaller than the slot so they are not clipped. */
 .mc-recipe td.mc-cell {
   box-sizing: content-box;
   width: 4rem;
   height: 4rem;
   padding: 0;
-  font-size: 4rem;
+  font-size: 3.4rem;
   line-height: 1;
   overflow: hidden;
   background: #8b8b8b;
@@ -64,29 +64,23 @@
   min-width: 1.6em;
 }
 
-/* Tinted silhouette for items that share a shape (ingot, dust pile, block).
-   Bram.us (2016) uses color:transparent and a zero-blur text-shadow. Color
-   emoji fonts ignore both, so the glyph is a mask: brightness(0) keeps its
-   alpha, and destination-in stamps --mc-tint through that shape. */
+/* Tinted silhouette. Same rule as Bram.us / codepen.io/bramus/pen/gwvOLY:
+   color transparent, text-shadow 0 0 0 <tint>, on the element that holds the glyph.
+   No background and no filter, or the tint becomes a square behind a black icon. */
 .mc-sil {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 1em;
-  height: 1em;
-  line-height: 1;
-  vertical-align: -0.2em;
-  background: var(--mc-tint, currentColor);
-  isolation: isolate;
+  display: inline;
+  background: none;
   font-size: 1.35em;
+  line-height: 1;
+  vertical-align: -0.15em;
 }
 
-.mc-mask {
-  display: block;
-  font-size: 1em;
-  line-height: 1;
-  filter: brightness(0) saturate(100%);
-  mix-blend-mode: destination-in;
+.mc-sil > .mc-mask {
+  color: transparent;
+  text-shadow: 0 0 0 var(--mc-tint);
+  background: none;
+  filter: none;
+  mix-blend-mode: normal;
 }
 
 .mc-cell .mc-sil {
