@@ -1782,3 +1782,14 @@ The ingot should be scaled down slightly.
 - 2026-12-20
 
 If possible, scale the dust horizontally to 75%, and the takeout to 50% vertically.
+
+- 2026-12-20
+
+ok, we can make ingot closer to normal size now that they are half height. Try keeping the half height scaling but reverting the previous downsize.
+
+I don't think it is a good idea to delete a class we are still using. Just for explicitness, restore:
+```
+.mc-cell .mc-emoji.mc-ingot {
+}
+```
+and put whatever is the normal font size in there. We may need it later--having explicit controls over ingot is a good idea.
