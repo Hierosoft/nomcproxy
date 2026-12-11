@@ -11,27 +11,27 @@ The version used in Tekxit 4 is the Fabric 1.19.2 build (around 2.1.x). Exact nu
 ## Building a forge
 
 An Alloy Forge is a multiblock shaped like a short chimney. <br>
-It has a 3×3 base and walls that rise around a central controller. The controller is crafted from the forge’s material plus a blast furnace and is placed in the front face. <br>
+It has a 3×3 base and walls that rise around a central controller. The controller is placed in the front face. <br>
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🔥</td>
-    <td class="mc-cell">🧱</td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell">🏭</td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
   </tr>
 </table>
 
-**Emoji key:** 🧱 Forge material (bricks, stone bricks, etc.) · 🔥 Blast Furnace
+**Emoji key:** <span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span> Forge material (bricks, stone bricks, etc.) · 🏭 Blast Furnace
 
 
 The surrounding blocks must match the material of that forge type (bricks with a brick controller, deepslate bricks with a deepslate controller, etc.). You can usually leave the top open or cover it; the structure check only needs the required material blocks in the right places. <br>

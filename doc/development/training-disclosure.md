@@ -1752,3 +1752,13 @@ When I said an extra row was rendering, I meant 4 rows. Maybe I didn't perceive 
 The html tables came through, but the CSS file did not: https://example.com/player-player-help-125
 
 It turned out I forgot to update the plugin and disable/enable. Revert the manual embedding and go back to the css file.
+
+- 2026-12-10
+
+Look over the accuracy of recipes, and don't describe them if the recipe is clear. For example, you say "6 sticks in two vertical columns" in the 1.2.5 guide. Also, the recipe is wrong. It should be two horizontal rows of sticks (after one blank row to be more memorable--looks more grounded like a fence). Also, be more creative with the emojis. For the fence gate you use the same emoji for stick and plank. Never use the same symbol for different items--even if they aren't named similarly, use a visually similar emoji, preferably close in concept (such as pencil instead of pen for stick) (See https://www.unicode.org/emoji/charts/full-emoji-list.html) to the thing. Fox example, the one you used for stick and plank looks like a log in practice, so use https://www.unicode.org/emoji/charts/full-emoji-list.html#270f for stick, https://www.unicode.org/emoji/charts/full-emoji-list.html#1f4e6 for planks. Go over other recipes and verify them (based on our jar dumps, or relevant wikis--if missing from relevant wikis, mention them on a relevant/new mod/other md here). Update AGENTS.md with these directives.
+
+Use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9f6 for string. If we can only find one good shape but there are multiple variants with generally the same shape the in the game, such as for Covalence Dust, and silohuette is communicative enough (or removing the surface details is actually helpful such as using https://www.unicode.org/emoji/charts/full-emoji-list.html#1f961 for ingot), use a tinted silohuette (See https://www.bram.us/2016/10/06/emoji-silhouettes-and-emoji-outlines-with-css/. Do that with the proper tint for:
+- https://www.unicode.org/emoji/charts/full-emoji-list.html#1f961 for any kind of ingot such as refined iron or nether brick
+- https://www.unicode.org/emoji/charts/full-emoji-list.html#2601 for any dust/powder pile such as Covalence Dust types
+- https://www.unicode.org/emoji/charts/full-emoji-list.html#1f4e6 for any block, such as nether brick block
+And any others as appropriate (tinted as appropriate for each variant; but if there is a more clear image like yarn for string, use the yarn since the foreground details in the normal image are helpful). Add this policy to AGENTS.md.

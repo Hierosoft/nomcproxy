@@ -10,29 +10,28 @@ The version used in Tekxit 4 supports Fabric 1.19.2. Features and stats below ma
 ## Steel (core material)
 
 Steel is not mined. Smelt an **Iron Ingot** in a **Blast Furnace** (not a normal furnace) to get a Steel Ingot. The process is fast (about 2 seconds). <br>
-Steel Ingots can be crafted into 9 Steel Nuggets (and vice versa). Nuggets are used for rings and small plates that go into chainmail and some armor. <br>
-
-Ingot → 9 Nuggets (fill the grid):
+Steel Ingots craft into 9 nuggets. Nuggets are used for rings and small plates that go into chainmail and some armor. <br>
+Nine nuggets in a full grid make one ingot again.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"><span class="mc-sil mc-steel"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
   </tr>
 </table>
 
-**Emoji key:** 🔩 Steel Nugget (or place one Steel Ingot in the center to reverse it)
+**Emoji key:** <span class="mc-sil mc-steel"><span class="mc-mask">🥡</span></span> Steel Ingot
 
 
 Most mid- and high-tier armor, weapons, and shields in the mod require steel (or are upgraded with it). Iron gear from the mod exists but is generally weaker and less specialized than the steel versions.

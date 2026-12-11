@@ -34,50 +34,50 @@ Ore distribution in this era is described in older references; the modern [Ore](
 ## Fences and gates
 
 ### Wooden fence
-6 sticks in two vertical columns. Connects to other fences and fence gates. <br>
-Mobs cannot jump over a single fence.
+Connects to other fences and fence gates. <br>
+Mobs cannot jump over a single fence. Makes 2.
 
 <table class="mc-recipe mc-craft">
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"></td>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">✏️</td>
+    <td class="mc-cell">✏️</td>
+    <td class="mc-cell">✏️</td>
   </tr>
   <tr>
-    <td class="mc-cell"></td>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">✏️</td>
+    <td class="mc-cell">✏️</td>
+    <td class="mc-cell">✏️</td>
   </tr>
 </table>
 
 ### Nether brick fence
-6 nether bricks. Fireproof and stronger. Generates in nether fortresses.
+Fireproof and stronger. Generates in nether fortresses. Makes 6.
 
 <table class="mc-recipe mc-craft">
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"></td>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
+    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell"></td>
-    <td class="mc-cell">🧱</td>
-    <td class="mc-cell">🧱</td>
+    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
   </tr>
 </table>
 
 ### Fence gate
-4 sticks + 2 wooden planks. Opens by right-click or redstone. <br>
+Opens by right-click or redstone. <br>
 Connects to both wooden and nether brick fences.
 
 <table class="mc-recipe mc-craft">
@@ -87,18 +87,18 @@ Connects to both wooden and nether brick fences.
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">✏️</td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell">✏️</td>
   </tr>
   <tr>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell">✏️</td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell">✏️</td>
   </tr>
 </table>
 
-**Emoji key (vanilla):** 🪵 Stick or Wooden Planks · 🧱 Nether Brick
+**Emoji key:** ✏️ Stick · <span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span> Wooden Planks · <span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span> Nether Brick
 
 See [Fence – Minecraft Wiki](https://minecraft.wiki/w/Fence) and [Fence Gate – Minecraft Wiki](https://minecraft.wiki/w/Fence_Gate).
 
@@ -141,7 +141,7 @@ For everyday play, hunting hostile mobs is the practical way to gain levels for 
 
 ## Book
 
-In Minecraft 1.2.5 a book is crafted with 3 paper in a vertical column (no leather). <br>
+In Minecraft 1.2.5 a book needs no leather. <br>
 The leather requirement and shapeless recipe arrived in 1.3.1 (snapshot 12w17a).
 
 <table class="mc-recipe mc-craft">
@@ -189,23 +189,23 @@ More than a decorative fence. <br>
 - Stack them to make a pole. Hold crouch to slide down quickly (no fall damage).
 - With a Magnetizer and Magnetic Boots (Iron/Gold/Nano/Quantum), standing near a powered Iron Fence pole lifts you upward.
 
-6 Refined Iron (top two rows):
+Makes 12.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell"></td>
-    <td class="mc-cell"></td>
-    <td class="mc-cell"></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
   </tr>
 </table>
 
@@ -230,23 +230,23 @@ An Equivalent Exchange item that repairs tools and armor before they break. <br>
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🟢</td>
-    <td class="mc-cell">🧵</td>
-    <td class="mc-cell">🔴</td>
+    <td class="mc-cell"><span class="mc-sil mc-low"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-med"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-high"><span class="mc-mask">☁</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔵</td>
+    <td class="mc-cell">🧶</td>
     <td class="mc-cell">📄</td>
-    <td class="mc-cell">🔵</td>
+    <td class="mc-cell">🧶</td>
   </tr>
   <tr>
-    <td class="mc-cell">🔴</td>
-    <td class="mc-cell">🧵</td>
-    <td class="mc-cell">🟢</td>
+    <td class="mc-cell"><span class="mc-sil mc-high"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-med"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-low"><span class="mc-mask">☁</span></span></td>
   </tr>
 </table>
 
-**Emoji key (EE):** 🟢 Low Covalence Dust · 🔵 Medium Covalence Dust · 🔴 High Covalence Dust · 🧵 String · 📄 Paper
+**Emoji key:** <span class="mc-sil mc-low"><span class="mc-mask">☁</span></span> Low Covalence Dust · <span class="mc-sil mc-med"><span class="mc-mask">☁</span></span> Medium Covalence Dust · <span class="mc-sil mc-high"><span class="mc-mask">☁</span></span> High Covalence Dust · 🧶 String · 📄 Paper
 
 Recipe and full list: [Talisman of Repair – Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Talisman_of_Repair).
 
@@ -257,23 +257,22 @@ Refined Iron is made by smelting a normal Iron Ingot again. <br>
 Always use a Wrench to pick up machines that contain a Machine Block.
 
 #### Machine Block
-8 Refined Iron in a ring:
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
-    <td class="mc-cell">🔩</td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
   </tr>
 </table>
 
@@ -283,18 +282,18 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 <table class="mc-recipe mc-craft">
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell"></td>
-    <td class="mc-cell"></td>
-  </tr>
-  <tr>
-    <td class="mc-cell">🪙</td>
     <td class="mc-cell">🔌</td>
-    <td class="mc-cell">🪙</td>
+    <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"></td>
-    <td class="mc-cell">🔴</td>
-    <td class="mc-cell"></td>
+    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
   </tr>
 </table>
 
@@ -309,12 +308,12 @@ Always use a Wrench to pick up machines that contain a Machine Block.
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">⬛</td>
+    <td class="mc-cell"><span class="mc-sil mc-machine"><span class="mc-mask">📦</span></span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🔥</td>
+    <td class="mc-cell"><span class="mc-sil mc-furnace"><span class="mc-mask">📦</span></span></td>
     <td class="mc-cell"></td>
   </tr>
 </table>
@@ -324,9 +323,9 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
     <td class="mc-cell">🔌</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
   </tr>
   <tr>
     <td class="mc-cell">🔋</td>
@@ -334,9 +333,9 @@ Always use a Wrench to pick up machines that contain a Machine Block.
     <td class="mc-cell">🔋</td>
   </tr>
   <tr>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
-    <td class="mc-cell">🪵</td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
   </tr>
 </table>
 
@@ -345,18 +344,18 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🪨</td>
-    <td class="mc-cell">🪨</td>
-    <td class="mc-cell">🪨</td>
+    <td class="mc-cell">🔘</td>
+    <td class="mc-cell">🔘</td>
+    <td class="mc-cell">🔘</td>
   </tr>
   <tr>
-    <td class="mc-cell">🪨</td>
-    <td class="mc-cell">⬛</td>
-    <td class="mc-cell">🪨</td>
+    <td class="mc-cell"><span class="mc-sil mc-cobble"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-machine"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-cobble"><span class="mc-mask">📦</span></span></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🔌</td>
+    <td class="mc-cell">📟</td>
     <td class="mc-cell"></td>
   </tr>
 </table>
@@ -366,23 +365,23 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">✨</td>
-    <td class="mc-cell">🔴</td>
-    <td class="mc-cell">✨</td>
+    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔴</td>
+    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
     <td class="mc-cell">💎</td>
-    <td class="mc-cell">🔴</td>
+    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
   </tr>
   <tr>
-    <td class="mc-cell">✨</td>
-    <td class="mc-cell">🔴</td>
-    <td class="mc-cell">✨</td>
+    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
   </tr>
 </table>
 
-**Emoji key:** 🔩 Refined Iron · 🪙 Tin · 🔌 Insulated Copper Cable / Electronic Circuit · 🔴 Redstone · 🔋 RE Battery · ⬛ Machine Block · 🔥 Furnace · 🪵 Wooden Planks · 🪨 Flint or Cobblestone · ✨ Glowstone Dust · 💎 Diamond
+**Emoji key:** <span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span> Refined Iron · <span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span> Tin · 🔌 Insulated Copper Cable · 📟 Electronic Circuit · <span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span> Redstone · 🔋 RE Battery · <span class="mc-sil mc-machine"><span class="mc-mask">📦</span></span> Machine Block · <span class="mc-sil mc-furnace"><span class="mc-mask">📦</span></span> Furnace · <span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span> Wooden Planks · 🔘 Flint · <span class="mc-sil mc-cobble"><span class="mc-mask">📦</span></span> Cobblestone · <span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span> Glowstone Dust · 💎 Diamond
 
 Full recipes and more machines: [Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Main_Page) (search for the item).
 

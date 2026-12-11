@@ -63,3 +63,54 @@
   border: none;
   min-width: 1.6em;
 }
+
+/* Tinted silhouette for items that share a shape (ingot, dust pile, block).
+   Bram.us (2016) uses color:transparent and a zero-blur text-shadow. Color
+   emoji fonts ignore both, so the glyph is a mask: brightness(0) keeps its
+   alpha, and destination-in stamps --mc-tint through that shape. */
+.mc-sil {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  vertical-align: -0.2em;
+  background: var(--mc-tint, currentColor);
+  isolation: isolate;
+  font-size: 1.35em;
+}
+
+.mc-mask {
+  display: block;
+  font-size: 1em;
+  line-height: 1;
+  filter: brightness(0) saturate(100%);
+  mix-blend-mode: destination-in;
+}
+
+.mc-cell .mc-sil {
+  font-size: 1em;
+  vertical-align: middle;
+}
+
+.mc-cell .mc-nugget {
+  font-size: 0.62em;
+}
+
+.mc-iron { --mc-tint: #d8d8d8; }
+.mc-refined { --mc-tint: #f4f7f8; }
+.mc-tin { --mc-tint: #8eb4c9; }
+.mc-steel { --mc-tint: #3e4c59; }
+.mc-nether { --mc-tint: #a33b32; }
+.mc-low { --mc-tint: #3ddc4a; }
+.mc-med { --mc-tint: #3a74f0; }
+.mc-high { --mc-tint: #ff4c4c; }
+.mc-redstone { --mc-tint: #b00000; }
+.mc-glow { --mc-tint: #ffd24a; }
+.mc-planks { --mc-tint: #c6a664; }
+.mc-cobble { --mc-tint: #4f4f4f; }
+.mc-andesite { --mc-tint: #c5c8cc; }
+.mc-machine { --mc-tint: #1e1e1e; }
+.mc-furnace { --mc-tint: #6a625c; }
+.mc-bricks { --mc-tint: #b55239; }

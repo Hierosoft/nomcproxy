@@ -18,19 +18,17 @@ This is independent of Tech Reborn’s energy system and of vanilla redstone.
 ## Getting started
 
 The entry material is **Andesite Alloy**. <br>
-Craft it from andesite + iron nuggets (or zinc nuggets). A mechanical mixer later makes it more efficiently. <br>
-
-Shaped (2×2 checkerboard works; shown here as a 3×3 with the extras empty):
+A mechanical mixer makes it from one andesite and one nugget, which is cheaper than the craft below. A zinc nugget can replace the iron nugget. <br>
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🪨</td>
-    <td class="mc-cell">🟡</td>
+    <td class="mc-cell"><span class="mc-sil mc-iron mc-nugget"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-andesite"><span class="mc-mask">📦</span></span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">🟡</td>
-    <td class="mc-cell">🪨</td>
+    <td class="mc-cell"><span class="mc-sil mc-andesite"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-sil mc-iron mc-nugget"><span class="mc-mask">🥡</span></span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
@@ -40,7 +38,7 @@ Shaped (2×2 checkerboard works; shown here as a 3×3 with the extras empty):
   </tr>
 </table>
 
-**Emoji key:** 🪨 Andesite · 🟡 Iron Nugget (or Zinc Nugget)
+**Emoji key:** <span class="mc-sil mc-andesite"><span class="mc-mask">📦</span></span> Andesite · <span class="mc-sil mc-iron mc-nugget"><span class="mc-mask">🥡</span></span> Iron Nugget
 
 
 Andesite Alloy is used for shafts, cogwheels, and andesite casing (the casing that turns many machines into Create machines). <br>
