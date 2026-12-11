@@ -1803,3 +1803,7 @@ Look over the pages again to see where there are recipes that are not yet conver
 The Tekxit 4 page should not say "Tekxit 4 (Official)". It is called "Tekxit 4 (Official)" in the launcher and possibly the website because they are the official source. We are not.
 
 For clarity, in any forge/furnace device, make a second row in the table with all borderless cells, and in the first cell place https://www.unicode.org/emoji/charts/full-emoji-list.html#1f525
+
+- 2026-12-10
+
+I said "For flint use https://www.unicode.org/emoji/charts/full-emoji-list.html#1faa8 (not tinted)." but you are still using some different one in player help 1.2.5.

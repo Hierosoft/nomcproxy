@@ -344,9 +344,9 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji">🔘</span></td>
-    <td class="mc-cell"><span class="mc-emoji">🔘</span></td>
-    <td class="mc-cell"><span class="mc-emoji">🔘</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🪨</span></td>
   </tr>
   <tr>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-cobble">📦</span></td>
@@ -381,7 +381,7 @@ Always use a Wrench to pick up machines that contain a Machine Block.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span> Refined Iron · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin · <span class="mc-emoji">🔌</span> Insulated Copper Cable · <span class="mc-emoji">📟</span> Electronic Circuit · <span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span> Redstone · <span class="mc-emoji">🔋</span> RE Battery · <span class="mc-emoji mc-sil mc-machine">📦</span> Machine Block · <span class="mc-emoji mc-sil mc-furnace">📦</span> Furnace · <span class="mc-emoji mc-sil mc-planks">📦</span> Wooden Planks · <span class="mc-emoji">🔘</span> Flint · <span class="mc-emoji mc-sil mc-cobble">📦</span> Cobblestone · <span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span> Glowstone Dust · <span class="mc-emoji">💎</span> Diamond
+**Emoji key:** <span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span> Refined Iron · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin · <span class="mc-emoji">🔌</span> Insulated Copper Cable · <span class="mc-emoji">📟</span> Electronic Circuit · <span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span> Redstone · <span class="mc-emoji">🔋</span> RE Battery · <span class="mc-emoji mc-sil mc-machine">📦</span> Machine Block · <span class="mc-emoji mc-sil mc-furnace">📦</span> Furnace · <span class="mc-emoji mc-sil mc-planks">📦</span> Wooden Planks · <span class="mc-emoji">🪨</span> Flint · <span class="mc-emoji mc-sil mc-cobble">📦</span> Cobblestone · <span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span> Glowstone Dust · <span class="mc-emoji">💎</span> Diamond
 
 Full recipes and more machines: [Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Main_Page) (search for the item).
 
