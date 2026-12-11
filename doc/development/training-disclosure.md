@@ -1746,3 +1746,9 @@ Tables are difficult to follow due to vertical alignment middle and no separatio
 Let's make the cell (emoji) font size 4rem, and the width of each cell (excluding border of cell) 4rem (height 4rem if possible). Some emojis may end up touching the walls which is perfect since the same happens with certain Minecraft materials (advise if there is any way to predict whether my sizing directions will actually meet my expectations there). An emoji in the emoji key can be normal size.
 
 When I said an extra row was rendering, I meant 4 rows. Maybe I didn't perceive it correctly since we didn't have square cells yet. 3x3 is correct for crafting recipes. Make sure all have 3 rows and 3 columns unless they are recipes that are not crafting.
+
+- 2026-12-10
+
+The html tables came through, but the CSS file did not: https://example.com/player-player-help-125
+
+It turned out I forgot to update the plugin and disable/enable. Revert the manual embedding and go back to the css file.

@@ -225,6 +225,9 @@ class SyncCommand extends Command
 
     /**
      * Stylesheet link for recipe grids and table fixes.
+     *
+     * Served by Azuriom's plugin asset symlink, created when the plugin
+     * is enabled: public/assets/plugins/nomcproxy-docs -> plugin assets/.
      */
     protected static function cssLink(): string
     {
