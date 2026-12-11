@@ -21,7 +21,7 @@ See the mining chart below, or [Ore – Minecraft Wiki](https://minecraft.wiki/w
 
 Y levels are the height coordinate (press F3; the middle number). Sea level is Y=63. Overworld bottom is Y=-64 (bedrock). <br>
 Deepslate variants of most ores generate at lower Y levels within their range. Vein sizes and exact density follow vanilla generation rules. <br>
-For mod-added ores (Tech Reborn, etc.) see [Tekxit 4 (Official)](Tekxit-4.md).
+For mod-added ores (Tech Reborn, etc.) see [Tekxit 4](Tekxit-4.md).
 
 ### Overworld
 
@@ -60,7 +60,7 @@ Full changelogs: [Java Edition 1.16](https://minecraft.wiki/w/Java_Edition_1.16)
 ## Tekxit 4
 
 Tekxit 4 is a Fabric modpack on 1.19.2 that mixes tech and adventure. <br>
-See also [Tekxit 4 (Official)](Tekxit-4.md) and [Tekxit 4 for Classic Tekkit / Hexxit Players](Tekxit-4-for-classic-players.md).
+See also [Tekxit 4](Tekxit-4.md) and [Tekxit 4 for Classic Tekkit / Hexxit Players](Tekxit-4-for-classic-players.md).
 
 ### Additions / changes / removals vs Tekkit Classic
 

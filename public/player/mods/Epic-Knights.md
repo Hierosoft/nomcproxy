@@ -10,6 +10,24 @@ The version used in Tekxit 4 supports Fabric 1.19.2. Features and stats below ma
 ## Steel (core material)
 
 Steel is not mined. Smelt an **Iron Ingot** in a **Blast Furnace** (not a normal furnace) to get a Steel Ingot. The process is fast (about 2 seconds). <br>
+
+<table class="mc-recipe mc-smelt">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel Ingot
+
+Makes 1. Blast furnace only.
+
 Steel Ingots craft into 9 nuggets. Nuggets are used for rings and small plates that go into chainmail and some armor. <br>
 Nine nuggets in a full grid make one ingot again.
 

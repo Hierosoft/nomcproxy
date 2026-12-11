@@ -43,7 +43,7 @@ There is no direct BuildCraft quarry. Resource extraction is done with Create, T
 - **Power systems** — Tech Reborn uses its own energy (EU-like). Create uses rotational force. There is no single MJ/EU system like old Tekkit.
 - **Magic** — Botania and other nature/magic mods are included (more than classic Tekkit’s limited magic).
 - **Performance** — Modern packs are heavier. Client wants 5+ GB RAM allocated; server wants 8 GB for a small group with automation.
-- **Client install** — Use the Technic Launcher. Search for “Tekxit 4 (Official)”.
+- **Client install** — Use the Technic Launcher. Search for Tekxit 4.
 
 ## Quick start tips for classic players
 

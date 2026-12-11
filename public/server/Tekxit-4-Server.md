@@ -1,8 +1,8 @@
-# Tekxit 4 (Official) Pterodactyl install
+# Tekxit 4 Pterodactyl install
 
 Tekxit 4 is a Fabric modpack for Minecraft 1.19.2 (tech + adventure). <br>
 This page covers only the steps performed on the private server to install the official server pack via Pterodactyl. <br>
-Player-facing notes and high-level overview are in [Tekxit 4 (Official)](../Tekxit-4.md). <br>
+Player-facing notes and high-level overview are in [Tekxit 4](../Tekxit-4.md). <br>
 For players coming from classic Tekkit / Hexxit see [Tekxit 4 for Classic Tekkit / Hexxit Players](../Tekxit-4-for-classic-players.md).
 
 ## Requirements

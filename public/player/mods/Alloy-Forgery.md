@@ -60,16 +60,132 @@ Fuel is consumed per tick while the forge is running. Higher-tier forges burn mo
 ## Steel and manganese (Tekxit 4)
 
 Alloy Forgery itself includes simple steel recipes (iron + coal, iron ore + coal ore, or raw iron + coal) that prefer `techreborn:steel_ingot` when Tech Reborn is present. These do **not** use manganese. <br>
+Yields below are from the 1.19.2 recipe files. Check EMI/REI if a pack update changes them.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji">⚫</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot · <span class="mc-emoji">⚫</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel (Tech Reborn if present)
+
+Makes 2. Tier 1.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron-ore">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-coal">📦</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron-ore">📦</span> Iron Ore · <span class="mc-emoji mc-sil mc-coal">📦</span> Coal Ore · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel
+
+Makes 3. Tier 2 makes 4. Tier 3 makes 5.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji">⚫</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji">⚫</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel
+
+Makes 2. Tier 2+ makes 3.
+
 Mythic Metals adds its own Alloy Forge recipes that **do** use manganese to make Mythic Metals steel and durasteel. See [Mythic Metals (Tekxit 4)](Mythic-Metals.md). <br>
 Epic Knights steel is made by blasting iron and does not use an Alloy Forge or manganese. See [Epic Knights (Tekxit 4)](Epic-Knights.md).
 
 
 Alloy Forgery is the main way to get extra ingots from vanilla ores and from [Tech Reborn](Tech-Reborn.md) materials. <br>
-Typical early yields (check EMI/REI for the exact numbers in your pack):
+Typical early yields (from the 1.19.2 recipe files; check EMI/REI in your pack):
 
-- Iron and gold ores → 2 ingots. <br>
-- Raw iron, raw copper, and ore blocks → 3 ingots (higher tiers may improve this further). <br>
-- Diamond, emerald, lapis, and redstone ores can be processed without the usual losses. <br>
+<table class="mc-recipe mc-smelt">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron-ore">📦</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron-ore">📦</span> Iron Ore · <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot
+
+Makes 2. Tier 2 makes 3. Tier 3 makes 4. Gold ore follows the same counts.
+
+<table class="mc-recipe mc-smelt">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot
+
+Two raw iron make 3. Tier 2+ makes 4. Raw copper uses the same counts.
+
+Bronze is two copper and one tin:
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-copper mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-copper mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bronze mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-copper mc-ingot">🥡</span> Copper · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin · <span class="mc-emoji mc-sil mc-bronze mc-ingot">🥡</span> Bronze
+
+Makes 2. Prefers the Mythic Metals bronze ingot when that mod is present.
+
+Diamond, emerald, lapis, and redstone ores can be processed without the usual losses. <br>
 
 It does not add new ores of its own. Ores come from vanilla generation (see [Player help: Minecraft 1.19.2](player-help-1.19.2.md)) and from Tech Reborn. <br>
 Meteoric Chunks from [Oh My, Meteors!](Oh-My-Meteors.md) can be processed into raw iron (high yield) or used for Meteoric Alloy; the forge is one of the machines that can handle related processing once you have the materials.

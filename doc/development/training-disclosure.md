@@ -1793,3 +1793,13 @@ I don't think it is a good idea to delete a class we are still using. Just for e
 }
 ```
 and put whatever is the normal font size in there. We may need it later--having explicit controls over ingot is a good idea.
+
+- 2026-12-20
+
+Blocks and batteries (the standard) are a bit too high. Make the standard "top:-.1rem". Make ingots "top: .2rem".
+
+Look over the pages again to see where there are recipes that are not yet converted from descriptions to emoji grids, for example, the mythic metals mod page. For those using Alloy Forge use the one-row pattern I discussed: input cell (more input cell(s) for Alloy Forge, only one for regular-style furnaces etc), borderless right arrow emoji, output cell.
+
+The Tekxit 4 page should not say "Tekxit 4 (Official)". It is called "Tekxit 4 (Official)" in the launcher and possibly the website because they are the official source. We are not.
+
+For clarity, in any forge/furnace device, make a second row in the table with all borderless cells, and in the first cell place https://www.unicode.org/emoji/charts/full-emoji-list.html#1f525

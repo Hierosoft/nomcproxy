@@ -42,7 +42,27 @@ A mechanical mixer makes it from one andesite and one nugget, which is cheaper t
 
 
 Andesite Alloy is used for shafts, cogwheels, and andesite casing (the casing that turns many machines into Create machines). <br>
-Zinc ore is the main new underground resource. It is used for brass (copper + zinc) and can substitute for iron nuggets in Andesite Alloy. <br>
+Zinc ore is the main new underground resource. It is used for brass (copper + zinc, heated in a mixer or similar) and can substitute for iron nuggets in Andesite Alloy. <br>
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-copper mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-zinc mc-ingot">🥡</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-brass mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-copper mc-ingot">🥡</span> Copper · <span class="mc-emoji mc-sil mc-zinc mc-ingot">🥡</span> Zinc · <span class="mc-emoji mc-sil mc-brass mc-ingot">🥡</span> Brass
+
+Heated mixing, not an Alloy Forge. Makes 2.
+
 Vanilla iron, copper, and andesite are the other early materials. See the vanilla ore chart in [Player help: Minecraft 1.19.2](player-help-1.19.2.md).
 
 ## Core machines

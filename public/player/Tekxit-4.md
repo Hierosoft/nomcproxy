@@ -1,8 +1,8 @@
-# Tekxit 4 (Official)
+# Tekxit 4
 
 Tekxit 4 is a Fabric modpack for Minecraft 1.19.2 that mixes tech machines with exploration and adventure content. <br>
 It aims for the same mix of tech and exploration as classic Tekkit and Hexxit, using modern replacements. <br>
-Players install the matching version in the Technic Launcher (search for “Tekxit 4 (Official)”). Requires Java 17 (64-bit).
+Players install the matching version in the Technic Launcher (search for Tekxit 4). Requires Java 17 (64-bit).
 
 For players coming from classic Tekkit / Hexxit, see [Tekxit 4 for Classic Tekkit / Hexxit Players](Tekxit-4-for-classic-players.md). <br>
 Version-specific notes for Minecraft 1.19.2 are in [Player help: Minecraft 1.19.2](player-help-1.19.2.md). <br>
@@ -43,7 +43,7 @@ Full details (Tekxit 4 version, resources, lasers, commands) are in [Oh My, Mete
 ## Server notes
 
 - Recommended server RAM: **8 GB** for ~5 players with automation (factories, AE2, chunk-loaded mining). Light play can use 6 GB; heavy automation may need 10 GB+.
-- Official server pack and Pterodactyl installation steps are in [Tekxit 4 (Official) Pterodactyl install](install-on-target-only/Tekxit-4-Server.md).
+- Server pack and Pterodactyl installation steps are in [Tekxit 4 Pterodactyl install](install-on-target-only/Tekxit-4-Server.md).
 - Groups and permissions use LuckPerms (see [LuckPerms on Tekxit 4 (Fabric 1.19.2)](install-on-target-only/LuckPerms.md)).
 
 Pack site: https://tekxit.lol/ <br>

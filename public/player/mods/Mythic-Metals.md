@@ -9,27 +9,152 @@ The version used in Tekxit 4 is the Fabric 1.19.2 build (around 0.17.x). Exact r
 ## Manganese
 
 Manganese ore and raw manganese are added by Mythic Metals. <br>
-They can be smelted (or blasted) into a Manganese Ingot, or processed in an [Alloy Forge](Alloy-Forgery.md) for a higher yield.
+A furnace smelts either into a Manganese Ingot. An [Alloy Forge](Alloy-Forgery.md) gives a higher yield (ore: 2 at tier 1, 3 at tier 2, 4 at tier 3; two raw: 3, or 4 at tier 2+).
 
-Alloy Forgery compatibility recipes (present in the Tekxit 4 pack) turn manganese ore or raw manganese into manganese ingots and prefer the Mythic Metals item when both are available.
+<table class="mc-recipe mc-smelt">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese-ore">📦</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-manganese-ore">📦</span> Manganese Ore · <span class="mc-emoji mc-sil mc-manganese mc-ingot">🥡</span> Manganese Ingot
+
+Makes 1 in a furnace. Raw manganese uses the same furnace row.
 
 ## Steel (Mythic Metals)
 
 Mythic Metals steel is made in an Alloy Forge and **requires manganese**. <br>
 This is different from the simpler iron + coal steel recipes that Alloy Forgery itself provides (those prefer Tech Reborn steel).
 
-In the Tekxit 4 pack the Mythic Metals recipes are:
+In the Tekxit 4 pack (from the 1.19.2 recipe files; check EMI/REI if a pack update changes them):
 
-- Iron Ingot + Manganese Ingot → 1 Mythic Metals Steel Ingot (tier 1 forge). <br>
-- Iron Ore + Manganese Ore → 2 Mythic Metals Steel Ingots (3 at higher tiers). <br>
-- Similar recipes exist for raw ores.
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese mc-ingot">🥡</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot · <span class="mc-emoji mc-sil mc-manganese mc-ingot">🥡</span> Manganese Ingot · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Mythic Metals Steel
+
+Makes 1. Tier 1 forge.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron-ore">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese-ore">📦</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron-ore">📦</span> Iron Ore · <span class="mc-emoji mc-sil mc-manganese-ore">📦</span> Manganese Ore · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Mythic Metals Steel
+
+Makes 2. Tier 2+ makes 3.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese">🪨</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji mc-sil mc-manganese">🪨</span> Raw Manganese · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Mythic Metals Steel
+
+Makes 1. Tier 2+ makes 2.
 
 The resulting `mythicmetals:steel_ingot` can be turned into Mythic Metals steel armor, tools, and blocks.
 
 ## Durasteel
 
 Durasteel is a higher-tier alloy that also uses manganese (with quadrillum). <br>
-It requires a tier 2 or higher Alloy Forge and produces more ingots.
+It requires a tier 2 or higher Alloy Forge.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-quadrillum mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese mc-ingot">🥡</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-quadrillum mc-ingot">🥡</span> Quadrillum Ingot · <span class="mc-emoji mc-sil mc-manganese mc-ingot">🥡</span> Manganese Ingot · <span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span> Durasteel
+
+Makes 1. Tier 2+.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-quadrillum-ore">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese-ore">📦</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-quadrillum-ore">📦</span> Quadrillum Ore · <span class="mc-emoji mc-sil mc-manganese-ore">📦</span> Manganese Ore · <span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span> Durasteel
+
+Makes 6. Tier 3 makes 7.
+
+<table class="mc-recipe mc-alloy">
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-quadrillum">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese">🪨</span></td>
+    <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span></td>
+  </tr>
+  <tr>
+    <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+    <td class="mc-fuel"></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-quadrillum">🪨</span> Raw Quadrillum · <span class="mc-emoji mc-sil mc-manganese">🪨</span> Raw Manganese · <span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span> Durasteel
+
+Makes 3. Tier 3 makes 4.
 
 ## Integration notes (Tekxit 4)
 

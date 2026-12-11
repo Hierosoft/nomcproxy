@@ -42,7 +42,8 @@
 }
 
 /* Inner box is 4rem x 4rem excluding the 3px border (content-box).
-   The glyph sits in .mc-emoji: 3.3rem, nudged up so the bottom is not clipped. */
+   The glyph sits in .mc-emoji: 3.3rem, nudged up 0.1rem so the bottom is not clipped.
+   Ingots sit 0.2rem lower. */
 .mc-recipe td.mc-cell {
   box-sizing: content-box;
   width: 4rem;
@@ -64,19 +65,43 @@
   min-width: 1.6em;
 }
 
+.mc-arrow .mc-emoji {
+  font-size: 2.5rem;
+  position: relative;
+  top: -0.1rem;
+  line-height: 1;
+}
+
+/* Fuel row under a forge or furnace: borderless, fire in the first cell. */
+.mc-recipe td.mc-fuel {
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.mc-fuel .mc-emoji {
+  font-size: 2.5rem;
+  position: relative;
+  top: -0.1rem;
+  line-height: 1;
+}
+
 /* Every recipe glyph is a .mc-emoji span. In a cell it is 3.3rem and
-   shifted up so the picture is centered and the bottom is not clipped.
-   Tinted silhouettes add .mc-sil and a tint class on that same span
-   (Bram.us: color transparent, text-shadow 0 0 0 <tint>). */
+   shifted up 0.1rem so the picture is centered and the bottom is not clipped.
+   Ingots sit 0.2rem lower. Tinted silhouettes add .mc-sil and a tint class on
+   that same span (Bram.us: color transparent, text-shadow 0 0 0 <tint>). */
 .mc-cell .mc-emoji {
   font-size: 3.3rem;
   position: relative;
-  top: -0.3rem;
+  top: -0.1rem;
   line-height: 1;
 }
 
 .mc-cell .mc-emoji.mc-ingot {
   font-size: 3.3rem;
+  top: 0.2rem;
 }
 
 .mc-cell .mc-emoji.mc-nugget {
@@ -108,6 +133,18 @@
 }
 
 .mc-iron { --mc-tint: #d8d8d8; }
+.mc-iron-ore { --mc-tint: #8a6a4f; }
+.mc-manganese { --mc-tint: #8a4bb5; }
+.mc-manganese-ore { --mc-tint: #5c2d7a; }
+.mc-coal { --mc-tint: #1a1a1a; }
+.mc-quadrillum { --mc-tint: #3ecf9a; }
+.mc-quadrillum-ore { --mc-tint: #1f8a62; }
+.mc-durasteel { --mc-tint: #1f4d4a; }
+.mc-copper { --mc-tint: #e07a3d; }
+.mc-bronze { --mc-tint: #b87333; }
+.mc-zinc { --mc-tint: #b8c4c8; }
+.mc-brass { --mc-tint: #d4a017; }
+.mc-gold { --mc-tint: #f0d060; }
 .mc-refined { --mc-tint: #f4f7f8; }
 .mc-tin { --mc-tint: #8eb4c9; }
 .mc-steel { --mc-tint: #3e4c59; }
