@@ -230,9 +230,9 @@ An Equivalent Exchange item that repairs tools and armor before they break. <br>
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-low">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-med">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-high">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-low mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-med mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-high mc-dust">🗻</span></td>
   </tr>
   <tr>
     <td class="mc-cell"><span class="mc-emoji">🧶</span></td>
@@ -240,13 +240,13 @@ An Equivalent Exchange item that repairs tools and armor before they break. <br>
     <td class="mc-cell"><span class="mc-emoji">🧶</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-high">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-med">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-low">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-high mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-med mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-low mc-dust">🗻</span></td>
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-low">🗻</span> Low Covalence Dust · <span class="mc-emoji mc-sil mc-med">🗻</span> Medium Covalence Dust · <span class="mc-emoji mc-sil mc-high">🗻</span> High Covalence Dust · <span class="mc-emoji">🧶</span> String · <span class="mc-emoji">📄</span> Paper
+**Emoji key:** <span class="mc-emoji mc-sil mc-low mc-dust">🗻</span> Low Covalence Dust · <span class="mc-emoji mc-sil mc-med mc-dust">🗻</span> Medium Covalence Dust · <span class="mc-emoji mc-sil mc-high mc-dust">🗻</span> High Covalence Dust · <span class="mc-emoji">🧶</span> String · <span class="mc-emoji">📄</span> Paper
 
 Recipe and full list: [Talisman of Repair – Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Talisman_of_Repair).
 
@@ -287,12 +287,12 @@ Always use a Wrench to pick up machines that contain a Machine Block.
   </tr>
   <tr>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
   </tr>
   <tr>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
   </tr>
 </table>
@@ -365,23 +365,23 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span></td>
     <td class="mc-cell"><span class="mc-emoji">💎</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span></td>
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span> Refined Iron · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin · <span class="mc-emoji">🔌</span> Insulated Copper Cable · <span class="mc-emoji">📟</span> Electronic Circuit · <span class="mc-emoji mc-sil mc-redstone">🗻</span> Redstone · <span class="mc-emoji">🔋</span> RE Battery · <span class="mc-emoji mc-sil mc-machine">📦</span> Machine Block · <span class="mc-emoji mc-sil mc-furnace">📦</span> Furnace · <span class="mc-emoji mc-sil mc-planks">📦</span> Wooden Planks · <span class="mc-emoji">🔘</span> Flint · <span class="mc-emoji mc-sil mc-cobble">📦</span> Cobblestone · <span class="mc-emoji mc-sil mc-glow">🗻</span> Glowstone Dust · <span class="mc-emoji">💎</span> Diamond
+**Emoji key:** <span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span> Refined Iron · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin · <span class="mc-emoji">🔌</span> Insulated Copper Cable · <span class="mc-emoji">📟</span> Electronic Circuit · <span class="mc-emoji mc-sil mc-redstone mc-dust">🗻</span> Redstone · <span class="mc-emoji">🔋</span> RE Battery · <span class="mc-emoji mc-sil mc-machine">📦</span> Machine Block · <span class="mc-emoji mc-sil mc-furnace">📦</span> Furnace · <span class="mc-emoji mc-sil mc-planks">📦</span> Wooden Planks · <span class="mc-emoji">🔘</span> Flint · <span class="mc-emoji mc-sil mc-cobble">📦</span> Cobblestone · <span class="mc-emoji mc-sil mc-glow mc-dust">🗻</span> Glowstone Dust · <span class="mc-emoji">💎</span> Diamond
 
 Full recipes and more machines: [Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Main_Page) (search for the item).
 

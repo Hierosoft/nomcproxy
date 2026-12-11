@@ -1778,3 +1778,7 @@ Lets make the takeout box upside-down as well to look more like an ingot.
 Just for cobbled blocks (not more solid-looking blocks like metal etc) instead of the box use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9ca (still tinted though). For flint use https://www.unicode.org/emoji/charts/full-emoji-list.html#1faa8 (not tinted).
 
 The ingot should be scaled down slightly.
+
+- 2026-12-20
+
+If possible, scale the dust horizontally to 75%, and the takeout to 50% vertically.

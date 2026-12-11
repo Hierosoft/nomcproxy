@@ -83,9 +83,19 @@
   font-size: 2.05rem;
 }
 
-/* Ingot (takeout box) and nugget (droplet) are flipped upside down
-   (GeeksforGeeks scale(-1, -1)) so the shape reads as the item. */
-.mc-emoji.mc-ingot,
+/* Dust is squeezed to 75% width. Ingot (takeout box) and nugget (droplet)
+   are flipped upside down (GeeksforGeeks scale(-1, -1)); the ingot is also
+   scaled to 50% height. */
+.mc-emoji.mc-dust {
+  display: inline-block;
+  transform: scaleX(0.75);
+}
+
+.mc-emoji.mc-ingot {
+  display: inline-block;
+  transform: scale(-1, -0.5);
+}
+
 .mc-emoji.mc-nugget {
   display: inline-block;
   transform: scale(-1, -1);
