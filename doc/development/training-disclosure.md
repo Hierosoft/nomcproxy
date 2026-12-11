@@ -1817,3 +1817,7 @@ For cobbled blocks (not more solid-looking blocks like metal etc) instead of the
 For electronic circuit use https://www.unicode.org/emoji/charts/full-emoji-list.html#25fb at 50% height (2:1 ratio) and make clicking it there or the name of it in the key go to https://tekkitclassic.fandom.com/wiki/Electronic_Circuit. For machine block go to https://tekkitclassic.fandom.com/wiki/Machine_Block. When making emoji grid items clickable, make sure no underline, coloration, etc is added that changes the appearance from our untinted or tinted ones. For coal such as on alloy furnace page, use the rock emoji, tinted very dark (maybe 10%) gray.
 
 Update AGENTS.md as necessary and provide it as an attachment.
+
+For raw iron and other lumps (only minecraft versions with lumps like in our [Tekxit 4] alloy furnace page; not minecraft versions where ores were dropped as-is (cube-shaped)) use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f954 (tinted) rotated 180 degrees. Update AGENTS.md and attach it again.
+
+Make sure our version-specific pages account for the changes to the Nether Brick Fence recipe since the previous md file's MC version. When we get to the disambiguation of the Nether Brick Fence and Wall recipes, show both recipes. See https://minecraft.wiki/w/Nether_Brick_Fence

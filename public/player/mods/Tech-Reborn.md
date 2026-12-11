@@ -54,7 +54,7 @@ Deepslate tin exists in the lower part of its range.
 
 <table class="mc-recipe mc-smelt">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-lump">🥔</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
   </tr>
@@ -65,7 +65,7 @@ Deepslate tin exists in the lower part of its range.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-tin">🪨</span> Raw Tin · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin Ingot
+**Emoji key:** <span class="mc-emoji mc-sil mc-tin mc-lump">🥔</span> Raw Tin · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin Ingot
 
 Makes 1. Bronze (two copper and one tin) is on [Alloy Forgery (Tekxit 4)](Alloy-Forgery.md).
 

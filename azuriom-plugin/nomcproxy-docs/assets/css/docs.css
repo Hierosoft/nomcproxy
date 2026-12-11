@@ -132,6 +132,12 @@
   transform: scaleY(0.5);
 }
 
+/* Raw metal lump (1.17+): potato rotated 180 degrees. */
+.mc-emoji.mc-lump {
+  display: inline-block;
+  transform: rotate(180deg);
+}
+
 .mc-emoji.mc-sil {
   color: transparent;
   text-shadow: 0 0 0 var(--mc-tint);

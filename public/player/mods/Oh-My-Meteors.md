@@ -24,7 +24,7 @@ Meteoric Rock has heat states (hot, mid, normal). Hot rock can damage like magma
   <tr>
     <td class="mc-cell"><span class="mc-emoji">☄️</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span></td>
   </tr>
   <tr>
     <td class="mc-fuel"><span class="mc-emoji">🔥</span></td>
@@ -33,7 +33,7 @@ Meteoric Rock has heat states (hot, mid, normal). Hot rock can damage like magma
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji">☄️</span> Meteoric Chunk · <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron
+**Emoji key:** <span class="mc-emoji">☄️</span> Meteoric Chunk · <span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span> Raw Iron
 
 Typically 9 chunks make 9 raw iron.
 

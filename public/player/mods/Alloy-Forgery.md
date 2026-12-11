@@ -102,7 +102,7 @@ Makes 3. Tier 2 makes 4. Tier 3 makes 5.
 
 <table class="mc-recipe mc-alloy">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-coal">🪨</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
@@ -115,7 +115,7 @@ Makes 3. Tier 2 makes 4. Tier 3 makes 5.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji mc-sil mc-coal">🪨</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span> Raw Iron · <span class="mc-emoji mc-sil mc-coal">🪨</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel
 
 Makes 2. Tier 2+ makes 3.
 
@@ -145,8 +145,8 @@ Makes 2. Tier 2 makes 3. Tier 3 makes 4. Gold ore follows the same counts.
 
 <table class="mc-recipe mc-smelt">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
   </tr>
@@ -158,7 +158,7 @@ Makes 2. Tier 2 makes 3. Tier 3 makes 4. Gold ore follows the same counts.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span> Raw Iron · <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot
 
 Two raw iron make 3. Tier 2+ makes 4. Raw copper uses the same counts.
 

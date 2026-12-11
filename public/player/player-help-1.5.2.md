@@ -7,6 +7,8 @@ For full details follow the wiki links. This page is not a complete guide.
 Many core mechanics (build height, mining depths, fences and gates, basic XP sources before later additions) are the same as in 1.2.5. <br>
 See [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md) for those sections. The notes below cover only what is different or pack-specific.
 
+The nether brick fence recipe is unchanged from 1.2.5 (six nether brick items, bottom two rows, makes 6). There is no nether brick wall yet.
+
 ## Other notable vanilla differences
 
 - Stairs do not automatically form modern-style corners.

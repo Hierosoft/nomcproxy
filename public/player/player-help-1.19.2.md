@@ -41,6 +41,57 @@ For mod-added ores (Tech Reborn, etc.) see [Tekxit 4](Tekxit-4.md).
 Nether Gold and Nether Quartz generate Y ~10–117 (common throughout). <br>
 Ancient Debris (for netherite) generates Y 8–119, most common ~Y 15–16 (needs diamond pickaxe; rare).
 
+## Fences and walls
+
+In 1.14 (18w43a) the nether brick fence recipe changed so it would not clash with the new nether brick wall. <br>
+The old six-item pattern from [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md) is gone. The wall uses the old shape, but with nether brick blocks.
+
+### Nether brick fence
+Four nether brick blocks and two nether brick items. Makes 6. <br>
+See [Nether Brick Fence – Minecraft Wiki](https://minecraft.wiki/w/Nether_Brick_Fence).
+
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+  </tr>
+</table>
+
+### Nether brick wall
+Six nether brick blocks. Makes 6. <br>
+See [Nether Brick Wall – Minecraft Wiki](https://minecraft.wiki/w/Nether_Brick_Wall).
+
+<table class="mc-recipe mc-craft">
+  <tr>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+    <td class="mc-cell"></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+  </tr>
+  <tr>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether">📦</span></td>
+  </tr>
+</table>
+
+**Emoji key:** <span class="mc-emoji mc-sil mc-nether">📦</span> Nether Brick Block · <span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span> Nether Brick
+
 ## Combat
 
 Modern combat (since 1.9): attack cooldown based on weapon attack speed. Spam-clicking deals reduced damage. <br>

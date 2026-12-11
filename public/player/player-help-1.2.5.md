@@ -56,7 +56,9 @@ Mobs cannot jump over a single fence. Makes 2.
 </table>
 
 ### Nether brick fence
-Fireproof and stronger. Generates in nether fortresses. Makes 6.
+Fireproof and stronger. Generates in nether fortresses. <br>
+Six nether brick items (not the block). Makes 6. <br>
+This recipe stays the same through 1.8.9. In 1.14 it changed so it would not clash with the new nether brick wall. See [Player help: Minecraft 1.19.2](player-help-1.19.2.md).
 
 <table class="mc-recipe mc-craft">
   <tr>

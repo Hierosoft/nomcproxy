@@ -7,6 +7,8 @@ For full details follow the wiki links. This page is not a complete guide.
 Many core mechanics (build height, basic mining depths for classic ores, fences and gates, XP sources after the 1.3 additions) remain close to earlier versions. <br>
 See [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md) and [Player help: Minecraft 1.5.2, Hexxit, and Blightfall](player-help-1.5.2.md) for overlapping sections. The notes below cover what stands out in 1.7.10.
 
+The nether brick fence recipe is still the 1.2.5 one (six nether brick items). There is no nether brick wall yet.
+
 ## World generation (“The Update that Changed the World”)
 
 1.7.2 (with 1.7.10 as the final patch in the series) overhauled terrain and biomes. <br>

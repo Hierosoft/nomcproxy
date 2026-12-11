@@ -8,6 +8,8 @@ For full details follow the wiki links. This page is not a complete guide.
 Many core mechanics (build height still 256, classic ore distribution, fences/gates) overlap with earlier versions. <br>
 See [Player help: Minecraft 1.2.5 and Tekkit Classic](player-help-1.2.5.md), [Player help: Minecraft 1.5.2, Hexxit, and Blightfall](player-help-1.5.2.md), and [Player help: Minecraft 1.7.10](player-help-1.7.10.md) for overlapping sections.
 
+The nether brick fence recipe is still the 1.2.5 one (six nether brick items). There is no nether brick wall yet. That changes in 1.14.
+
 ## Combat (pre-1.9)
 
 No attack cooldown. Hits deal full damage as fast as you can click (limited by the short invulnerability window after damage). <br>

@@ -75,8 +75,8 @@ Makes 2. Tier 2+ makes 3.
 
 <table class="mc-recipe mc-alloy">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese mc-lump">🥔</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
   </tr>
@@ -88,7 +88,7 @@ Makes 2. Tier 2+ makes 3.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji mc-sil mc-manganese">🪨</span> Raw Manganese · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Mythic Metals Steel
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-lump">🥔</span> Raw Iron · <span class="mc-emoji mc-sil mc-manganese mc-lump">🥔</span> Raw Manganese · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Mythic Metals Steel
 
 Makes 1. Tier 2+ makes 2.
 
@@ -139,8 +139,8 @@ Makes 6. Tier 3 makes 7.
 
 <table class="mc-recipe mc-alloy">
   <tr>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-quadrillum">🪨</span></td>
-    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese">🪨</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-quadrillum mc-lump">🥔</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-manganese mc-lump">🥔</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span></td>
   </tr>
@@ -152,7 +152,7 @@ Makes 6. Tier 3 makes 7.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-quadrillum">🪨</span> Raw Quadrillum · <span class="mc-emoji mc-sil mc-manganese">🪨</span> Raw Manganese · <span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span> Durasteel
+**Emoji key:** <span class="mc-emoji mc-sil mc-quadrillum mc-lump">🥔</span> Raw Quadrillum · <span class="mc-emoji mc-sil mc-manganese mc-lump">🥔</span> Raw Manganese · <span class="mc-emoji mc-sil mc-durasteel mc-ingot">🥡</span> Durasteel
 
 Makes 3. Tier 3 makes 4.
 
