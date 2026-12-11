@@ -126,10 +126,30 @@
   transform: scale(-1, -1);
 }
 
+/* Electronic circuit: white square at 50% height (2:1). */
+.mc-emoji.mc-circuit {
+  display: inline-block;
+  transform: scaleY(0.5);
+}
+
 .mc-emoji.mc-sil {
   color: transparent;
   text-shadow: 0 0 0 var(--mc-tint);
   background: none;
+}
+
+/* Item links must not restyle the glyph or the key name. */
+a.mc-item,
+a.mc-item:hover,
+a.mc-item:visited,
+a.mc-item:active,
+a.mc-item:focus {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.mc-item .mc-emoji.mc-sil {
+  color: transparent;
 }
 
 .mc-iron { --mc-tint: #d8d8d8; }

@@ -1811,3 +1811,9 @@ I said "For flint use https://www.unicode.org/emoji/charts/full-emoji-list.html#
 - 2026-12-10
 
 For cobbled blocks (not more solid-looking blocks like metal etc) instead of the box I wanted to use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9ca (still tinted though) (any cobble/cobbled block-style item, not other block-style items) but on player help 1.2.5 you are using the box for Cobblestone.
+
+- 2026-12-10
+
+For electronic circuit use https://www.unicode.org/emoji/charts/full-emoji-list.html#25fb at 50% height (2:1 ratio) and make clicking it there or the name of it in the key go to https://tekkitclassic.fandom.com/wiki/Electronic_Circuit. For machine block go to https://tekkitclassic.fandom.com/wiki/Machine_Block. When making emoji grid items clickable, make sure no underline, coloration, etc is added that changes the appearance from our untinted or tinted ones. For coal such as on alloy furnace page, use the rock emoji, tinted very dark (maybe 10%) gray.
+
+Update AGENTS.md as necessary and provide it as an attachment.

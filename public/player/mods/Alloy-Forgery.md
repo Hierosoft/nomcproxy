@@ -65,7 +65,7 @@ Yields below are from the 1.19.2 recipe files. Check EMI/REI if a pack update ch
 <table class="mc-recipe mc-alloy">
   <tr>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
-    <td class="mc-cell"><span class="mc-emoji">⚫</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-coal">🪨</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
   </tr>
@@ -77,7 +77,7 @@ Yields below are from the 1.19.2 recipe files. Check EMI/REI if a pack update ch
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot · <span class="mc-emoji">⚫</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel (Tech Reborn if present)
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot · <span class="mc-emoji mc-sil mc-coal">🪨</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel (Tech Reborn if present)
 
 Makes 2. Tier 1.
 
@@ -103,7 +103,7 @@ Makes 3. Tier 2 makes 4. Tier 3 makes 5.
 <table class="mc-recipe mc-alloy">
   <tr>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron">🪨</span></td>
-    <td class="mc-cell"><span class="mc-emoji">⚫</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-coal">🪨</span></td>
     <td class="mc-arrow"><span class="mc-emoji">➡️</span></td>
     <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
   </tr>
@@ -115,7 +115,7 @@ Makes 3. Tier 2 makes 4. Tier 3 makes 5.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji">⚫</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel
+**Emoji key:** <span class="mc-emoji mc-sil mc-iron">🪨</span> Raw Iron · <span class="mc-emoji mc-sil mc-coal">🪨</span> Coal · <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel
 
 Makes 2. Tier 2+ makes 3.
 
