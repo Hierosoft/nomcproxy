@@ -1763,4 +1763,18 @@ Use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9f6 for string. 
 - https://www.unicode.org/emoji/charts/full-emoji-list.html#1f4e6 for any block, such as nether brick block
 And any others as appropriate (tinted as appropriate for each variant; but if there is a more clear image like yarn for string, use the yarn since the foreground details in the normal image are helpful). Add this policy to AGENTS.md.
 
+- 2026-12-20
+
 We need to decrease the font size of the emojis by about 15% so they don't get cut off. Also, somehow we are tinting the background of the silohuette instead--We end up with a colored square with a black item on it. Look at the original code (that allegedly works) again: https://www.bram.us/2016/10/06/emoji-silhouettes-and-emoji-outlines-with-css/.
+
+- 2026-12-20
+
+It fits better if we do font-size: 3.3rem; position:relative; top:-.3rem; for the span containing an emoji (box ends up vertically centered and bottom is not cut off; and it looks like others could benefit from that as well, so make a span class used for every emoji, so they will all need a span)
+
+You've used takeout box for ingot-like items and nugget-like items, but it should only be used for ingot-like items. Nugget-like items are a distinctively different shape, so use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f4a7 but upside-down (See https://www.geeksforgeeks.org/css/flip-the-text-using-css/). I decided we should use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f5fb for dusts and powders instead of using the cloud emoji for those.
+
+Lets make the takeout box upside-down as well to look more like an ingot.
+
+Just for cobbled blocks (not more solid-looking blocks like metal etc) instead of the box use https://www.unicode.org/emoji/charts/full-emoji-list.html#1f9ca (still tinted though). For flint use https://www.unicode.org/emoji/charts/full-emoji-list.html#1faa8 (not tinted).
+
+The ingot should be scaled down slightly.

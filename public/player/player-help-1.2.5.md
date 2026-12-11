@@ -44,14 +44,14 @@ Mobs cannot jump over a single fence. Makes 2.
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">✏️</td>
-    <td class="mc-cell">✏️</td>
-    <td class="mc-cell">✏️</td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
   </tr>
   <tr>
-    <td class="mc-cell">✏️</td>
-    <td class="mc-cell">✏️</td>
-    <td class="mc-cell">✏️</td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
   </tr>
 </table>
 
@@ -65,14 +65,14 @@ Fireproof and stronger. Generates in nether fortresses. Makes 6.
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span></td>
   </tr>
 </table>
 
@@ -87,18 +87,18 @@ Connects to both wooden and nether brick fences.
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">✏️</td>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell">✏️</td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
   </tr>
   <tr>
-    <td class="mc-cell">✏️</td>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell">✏️</td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji">✏️</span></td>
   </tr>
 </table>
 
-**Emoji key:** ✏️ Stick · <span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span> Wooden Planks · <span class="mc-sil mc-nether"><span class="mc-mask">🥡</span></span> Nether Brick
+**Emoji key:** <span class="mc-emoji">✏️</span> Stick · <span class="mc-emoji mc-sil mc-planks">📦</span> Wooden Planks · <span class="mc-emoji mc-sil mc-nether mc-ingot">🥡</span> Nether Brick
 
 See [Fence – Minecraft Wiki](https://minecraft.wiki/w/Fence) and [Fence Gate – Minecraft Wiki](https://minecraft.wiki/w/Fence_Gate).
 
@@ -147,22 +147,22 @@ The leather requirement and shapeless recipe arrived in 1.3.1 (snapshot 12w17a).
 <table class="mc-recipe mc-craft">
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">📄</td>
+    <td class="mc-cell"><span class="mc-emoji">📄</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">📄</td>
+    <td class="mc-cell"><span class="mc-emoji">📄</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">📄</td>
+    <td class="mc-cell"><span class="mc-emoji">📄</span></td>
     <td class="mc-cell"></td>
   </tr>
 </table>
 
-**Emoji key:** 📄 Paper
+**Emoji key:** <span class="mc-emoji">📄</span> Paper
 
 ## Animals
 
@@ -198,14 +198,14 @@ Makes 12.
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
   </tr>
 </table>
 
@@ -230,23 +230,23 @@ An Equivalent Exchange item that repairs tools and armor before they break. <br>
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-low"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-med"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-high"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-low">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-med">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-high">🗻</span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🧶</td>
-    <td class="mc-cell">📄</td>
-    <td class="mc-cell">🧶</td>
+    <td class="mc-cell"><span class="mc-emoji">🧶</span></td>
+    <td class="mc-cell"><span class="mc-emoji">📄</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🧶</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-high"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-med"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-low"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-high">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-med">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-low">🗻</span></td>
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-sil mc-low"><span class="mc-mask">☁</span></span> Low Covalence Dust · <span class="mc-sil mc-med"><span class="mc-mask">☁</span></span> Medium Covalence Dust · <span class="mc-sil mc-high"><span class="mc-mask">☁</span></span> High Covalence Dust · 🧶 String · 📄 Paper
+**Emoji key:** <span class="mc-emoji mc-sil mc-low">🗻</span> Low Covalence Dust · <span class="mc-emoji mc-sil mc-med">🗻</span> Medium Covalence Dust · <span class="mc-emoji mc-sil mc-high">🗻</span> High Covalence Dust · <span class="mc-emoji">🧶</span> String · <span class="mc-emoji">📄</span> Paper
 
 Recipe and full list: [Talisman of Repair – Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Talisman_of_Repair).
 
@@ -260,19 +260,19 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
     <td class="mc-cell"></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span></td>
   </tr>
 </table>
 
@@ -282,18 +282,18 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 <table class="mc-recipe mc-craft">
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🔌</td>
+    <td class="mc-cell"><span class="mc-emoji">🔌</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span></td>
   </tr>
 </table>
 
@@ -303,17 +303,17 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 <table class="mc-recipe mc-craft">
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">🔋</td>
+    <td class="mc-cell"><span class="mc-emoji">🔋</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell"><span class="mc-sil mc-machine"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-machine">📦</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell"><span class="mc-sil mc-furnace"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-furnace">📦</span></td>
     <td class="mc-cell"></td>
   </tr>
 </table>
@@ -323,19 +323,19 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell">🔌</td>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🔌</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
   </tr>
   <tr>
-    <td class="mc-cell">🔋</td>
-    <td class="mc-cell">🔋</td>
-    <td class="mc-cell">🔋</td>
+    <td class="mc-cell"><span class="mc-emoji">🔋</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🔋</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🔋</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-planks">📦</span></td>
   </tr>
 </table>
 
@@ -344,18 +344,18 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">🔘</td>
-    <td class="mc-cell">🔘</td>
-    <td class="mc-cell">🔘</td>
+    <td class="mc-cell"><span class="mc-emoji">🔘</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🔘</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🔘</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-cobble"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-machine"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-cobble"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-cobble">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-machine">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-cobble">📦</span></td>
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell">📟</td>
+    <td class="mc-cell"><span class="mc-emoji">📟</span></td>
     <td class="mc-cell"></td>
   </tr>
 </table>
@@ -365,23 +365,23 @@ Always use a Wrench to pick up machines that contain a Machine Block.
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell">💎</td>
-    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji">💎</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-redstone">🗻</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-glow">🗻</span></td>
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-sil mc-refined"><span class="mc-mask">🥡</span></span> Refined Iron · <span class="mc-sil mc-tin"><span class="mc-mask">🥡</span></span> Tin · 🔌 Insulated Copper Cable · 📟 Electronic Circuit · <span class="mc-sil mc-redstone"><span class="mc-mask">☁</span></span> Redstone · 🔋 RE Battery · <span class="mc-sil mc-machine"><span class="mc-mask">📦</span></span> Machine Block · <span class="mc-sil mc-furnace"><span class="mc-mask">📦</span></span> Furnace · <span class="mc-sil mc-planks"><span class="mc-mask">📦</span></span> Wooden Planks · 🔘 Flint · <span class="mc-sil mc-cobble"><span class="mc-mask">📦</span></span> Cobblestone · <span class="mc-sil mc-glow"><span class="mc-mask">☁</span></span> Glowstone Dust · 💎 Diamond
+**Emoji key:** <span class="mc-emoji mc-sil mc-refined mc-ingot">🥡</span> Refined Iron · <span class="mc-emoji mc-sil mc-tin mc-ingot">🥡</span> Tin · <span class="mc-emoji">🔌</span> Insulated Copper Cable · <span class="mc-emoji">📟</span> Electronic Circuit · <span class="mc-emoji mc-sil mc-redstone">🗻</span> Redstone · <span class="mc-emoji">🔋</span> RE Battery · <span class="mc-emoji mc-sil mc-machine">📦</span> Machine Block · <span class="mc-emoji mc-sil mc-furnace">📦</span> Furnace · <span class="mc-emoji mc-sil mc-planks">📦</span> Wooden Planks · <span class="mc-emoji">🔘</span> Flint · <span class="mc-emoji mc-sil mc-cobble">📦</span> Cobblestone · <span class="mc-emoji mc-sil mc-glow">🗻</span> Glowstone Dust · <span class="mc-emoji">💎</span> Diamond
 
 Full recipes and more machines: [Tekkit Classic Wiki](https://tekkitclassic.fandom.com/wiki/Main_Page) (search for the item).
 

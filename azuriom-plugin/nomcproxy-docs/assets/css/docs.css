@@ -42,13 +42,13 @@
 }
 
 /* Inner box is 4rem x 4rem excluding the 3px border (content-box).
-   Glyphs are about 15% smaller than the slot so they are not clipped. */
+   The glyph sits in .mc-emoji: 3.3rem, nudged up so the bottom is not clipped. */
 .mc-recipe td.mc-cell {
   box-sizing: content-box;
   width: 4rem;
   height: 4rem;
   padding: 0;
-  font-size: 3.4rem;
+  font-size: 3.3rem;
   line-height: 1;
   overflow: hidden;
   background: #8b8b8b;
@@ -64,32 +64,37 @@
   min-width: 1.6em;
 }
 
-/* Tinted silhouette. Same rule as Bram.us / codepen.io/bramus/pen/gwvOLY:
-   color transparent, text-shadow 0 0 0 <tint>, on the element that holds the glyph.
-   No background and no filter, or the tint becomes a square behind a black icon. */
-.mc-sil {
-  display: inline;
-  background: none;
-  font-size: 1.35em;
+/* Every recipe glyph is a .mc-emoji span. In a cell it is 3.3rem and
+   shifted up so the picture is centered and the bottom is not clipped.
+   Tinted silhouettes add .mc-sil and a tint class on that same span
+   (Bram.us: color transparent, text-shadow 0 0 0 <tint>). */
+.mc-cell .mc-emoji {
+  font-size: 3.3rem;
+  position: relative;
+  top: -0.3rem;
   line-height: 1;
-  vertical-align: -0.15em;
 }
 
-.mc-sil > .mc-mask {
+.mc-cell .mc-emoji.mc-ingot {
+  font-size: 2.8rem;
+}
+
+.mc-cell .mc-emoji.mc-nugget {
+  font-size: 2.05rem;
+}
+
+/* Ingot (takeout box) and nugget (droplet) are flipped upside down
+   (GeeksforGeeks scale(-1, -1)) so the shape reads as the item. */
+.mc-emoji.mc-ingot,
+.mc-emoji.mc-nugget {
+  display: inline-block;
+  transform: scale(-1, -1);
+}
+
+.mc-emoji.mc-sil {
   color: transparent;
   text-shadow: 0 0 0 var(--mc-tint);
   background: none;
-  filter: none;
-  mix-blend-mode: normal;
-}
-
-.mc-cell .mc-sil {
-  font-size: 1em;
-  vertical-align: middle;
-}
-
-.mc-cell .mc-nugget {
-  font-size: 0.62em;
 }
 
 .mc-iron { --mc-tint: #d8d8d8; }

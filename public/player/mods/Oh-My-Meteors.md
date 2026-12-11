@@ -22,13 +22,13 @@ Meteoric Rock has heat states (hot, mid, normal). Hot rock can damage like magma
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell">☄️</td>
-    <td class="mc-cell"><span class="mc-sil mc-iron"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji">☄️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell">☄️</td>
-    <td class="mc-cell"><span class="mc-sil mc-iron"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji">☄️</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
@@ -38,7 +38,7 @@ Meteoric Rock has heat states (hot, mid, normal). Hot rock can damage like magma
   </tr>
 </table>
 
-**Emoji key:** ☄️ Meteoric Chunk · <span class="mc-sil mc-iron"><span class="mc-mask">🥡</span></span> Iron Ingot
+**Emoji key:** <span class="mc-emoji">☄️</span> Meteoric Chunk · <span class="mc-emoji mc-sil mc-iron mc-ingot">🥡</span> Iron Ingot
 
 
 

@@ -15,23 +15,23 @@ It has a 3×3 base and walls that rise around a central controller. The controll
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell">🏭</td>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji">🏭</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-bricks">📦</span></td>
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-sil mc-bricks"><span class="mc-mask">📦</span></span> Forge material (bricks, stone bricks, etc.) · 🏭 Blast Furnace
+**Emoji key:** <span class="mc-emoji mc-sil mc-bricks">📦</span> Forge material (bricks, stone bricks, etc.) · <span class="mc-emoji">🏭</span> Blast Furnace
 
 
 The surrounding blocks must match the material of that forge type (bricks with a brick controller, deepslate bricks with a deepslate controller, etc.). You can usually leave the top open or cover it; the structure check only needs the required material blocks in the right places. <br>

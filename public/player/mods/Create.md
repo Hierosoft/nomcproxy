@@ -22,13 +22,13 @@ A mechanical mixer makes it from one andesite and one nugget, which is cheaper t
 
 <table class="mc-recipe mc-craft">
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-iron mc-nugget"><span class="mc-mask">🥡</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-andesite"><span class="mc-mask">📦</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-nugget">💧</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-andesite">📦</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
-    <td class="mc-cell"><span class="mc-sil mc-andesite"><span class="mc-mask">📦</span></span></td>
-    <td class="mc-cell"><span class="mc-sil mc-iron mc-nugget"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-andesite">📦</span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-iron mc-nugget">💧</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
@@ -38,7 +38,7 @@ A mechanical mixer makes it from one andesite and one nugget, which is cheaper t
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-sil mc-andesite"><span class="mc-mask">📦</span></span> Andesite · <span class="mc-sil mc-iron mc-nugget"><span class="mc-mask">🥡</span></span> Iron Nugget
+**Emoji key:** <span class="mc-emoji mc-sil mc-andesite">📦</span> Andesite · <span class="mc-emoji mc-sil mc-iron mc-nugget">💧</span> Iron Nugget
 
 
 Andesite Alloy is used for shafts, cogwheels, and andesite casing (the casing that turns many machines into Create machines). <br>

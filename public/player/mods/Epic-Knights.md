@@ -21,7 +21,7 @@ Nine nuggets in a full grid make one ingot again.
   </tr>
   <tr>
     <td class="mc-cell"></td>
-    <td class="mc-cell"><span class="mc-sil mc-steel"><span class="mc-mask">🥡</span></span></td>
+    <td class="mc-cell"><span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span></td>
     <td class="mc-cell"></td>
   </tr>
   <tr>
@@ -31,7 +31,7 @@ Nine nuggets in a full grid make one ingot again.
   </tr>
 </table>
 
-**Emoji key:** <span class="mc-sil mc-steel"><span class="mc-mask">🥡</span></span> Steel Ingot
+**Emoji key:** <span class="mc-emoji mc-sil mc-steel mc-ingot">🥡</span> Steel Ingot
 
 
 Most mid- and high-tier armor, weapons, and shields in the mod require steel (or are upgraded with it). Iron gear from the mod exists but is generally weaker and less specialized than the steel versions.
